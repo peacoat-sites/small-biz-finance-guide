@@ -4,7 +4,6 @@
     "url": "/business-structure-comparison/",
     "icon": "🧮",
     "match": [
-      "business",
       "structure"
     ],
     "desc": "Compare LLC, S-corp, and sole proprietor side by side for your business."
@@ -14,8 +13,6 @@
     "url": "/small-business-benchmarks/",
     "icon": "📈",
     "match": [
-      "small",
-      "business",
       "benchmarks"
     ],
     "desc": "Benchmark your revenue and costs against typical businesses in your industry."
