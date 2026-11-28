@@ -39,5 +39,20 @@
       "loan"
     ],
     "desc": "Estimate your SBA loan payments and total cost before you apply."
+  },
+  {
+    "label": "Bookkeeping Checklist",
+    "url": "/small-business-bookkeeping-checklist/",
+    "icon": "✅",
+    "match": [
+      "bookkeeping",
+      "accounting",
+      "payroll",
+      "estimated tax",
+      "1099",
+      "cash flow",
+      "quickbooks"
+    ],
+    "desc": "Weekly to year-end bookkeeping tasks and federal deadlines, with a free PDF."
   }
 ]
