@@ -1,0 +1,160 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "SBA Lender Match",
+   "url": "https://www.sba.gov/loans/lender-match/",
+   "note": "Get matched with SBA-participating lenders in about two days.",
+   "match": [
+    "loan",
+    "financing",
+    "fund",
+    "sba",
+    "lender",
+    "capital",
+    "borrow",
+    "credit line",
+    "line of credit"
+   ],
+   "default": true
+  },
+  {
+   "name": "Find free business mentoring (SCORE)",
+   "url": "https://www.score.org/",
+   "note": "Free one-on-one mentoring from experienced business owners.",
+   "match": [
+    "start",
+    "strategy",
+    "plan",
+    "mentor",
+    "grow",
+    "startup"
+   ],
+   "default": true
+  },
+  {
+   "name": "Find your Small Business Development Center",
+   "url": "https://americassbdc.org/find-your-sbdc/",
+   "note": "Free local advising on financing, planning and cash flow.",
+   "match": [
+    "startup",
+    "planning",
+    "cash flow",
+    "advis",
+    "local",
+    "financial"
+   ]
+  },
+  {
+   "name": "IRS Small Business and Self-Employed Tax Center",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed",
+   "note": "Official IRS hub for business tax forms, deadlines and rules.",
+   "match": [
+    "tax",
+    "irs",
+    "filing",
+    "return"
+   ],
+   "default": true
+  },
+  {
+   "name": "Guide to business expense resources (IRS)",
+   "url": "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources",
+   "note": "IRS publications on which business expenses you can deduct.",
+   "match": [
+    "deduct",
+    "write off",
+    "expense",
+    "home office",
+    "vehicle",
+    "mileage"
+   ]
+  },
+  {
+   "name": "Estimated taxes (IRS)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
+   "note": "Who must pay quarterly taxes, when, and how to calculate them.",
+   "match": [
+    "self employed",
+    "quarterly",
+    "estimated",
+    "freelanc",
+    "1099",
+    "side hustle",
+    "gig"
+   ]
+  },
+  {
+   "name": "Choose a business structure (SBA)",
+   "url": "https://www.sba.gov/counseling/launch-your-business/#business-structure",
+   "note": "Compare sole proprietorships, LLCs, S corps and C corps.",
+   "match": [
+    "llc",
+    "structure",
+    "s corp",
+    "sole propriet",
+    "incorporat",
+    "entity"
+   ]
+  },
+  {
+   "name": "Get an EIN (IRS)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "note": "Apply for a free employer ID number online.",
+   "match": [
+    "ein",
+    "llc",
+    "banking",
+    "bank account",
+    "register",
+    "start a business",
+    "start business"
+   ]
+  },
+  {
+   "name": "Recordkeeping for small businesses (IRS)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping",
+   "note": "What records to keep and for how long.",
+   "match": [
+    "accounting",
+    "bookkeeping",
+    "records",
+    "receipts",
+    "cash flow",
+    "audit"
+   ]
+  },
+  {
+   "name": "Get business insurance (SBA)",
+   "url": "https://www.sba.gov/counseling/launch-your-business/#business-insurance",
+   "note": "Which business insurance types you may need and how to buy them.",
+   "match": [
+    "insurance",
+    "liability",
+    "coverage",
+    "workers comp"
+   ]
+  },
+  {
+   "name": "Write your business plan (SBA)",
+   "url": "https://www.sba.gov/counseling/plan-your-business/#business-plan",
+   "note": "Templates and examples for a lender-ready business plan.",
+   "match": [
+    "business plan",
+    "investor",
+    "pitch",
+    "startup",
+    "planning"
+   ]
+  },
+  {
+   "name": "Federal grants for small businesses (SBA)",
+   "url": "https://www.sba.gov/loans/additional-funding-opportunities/grants/",
+   "note": "The federal grant programs that actually exist, and grant scams to avoid.",
+   "match": [
+    "grant"
+   ]
+  }
+ ]
+}
