@@ -29,7 +29,7 @@ faqs:
 
 Most small business owners I talk to have already made up their mind before they even ask the question. They've read somewhere that S-corps are "better for taxes" or that C-corps are "only for big companies," and they want me to confirm what they've already decided. I'll be honest: that's usually the wrong starting point, and getting this choice wrong can cost you real money over a period of years, not a rounding error.
 
-I spent a good chunk of time last year going back through client files, specifically looking at cases where the entity choice turned out to be the wrong one. What surprised me was how often the mistake wasn't made out of ignorance. It was made with incomplete information from someone who understood part of the picture but not all of it.
+Mistakes in entity choice often aren't made out of ignorance. They typically happen when someone understands part of the picture but not all of it. The gap between partial knowledge and complete information is where these errors occur.
 
 So let's actually look at this, from the inside out.
 

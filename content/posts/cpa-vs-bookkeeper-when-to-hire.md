@@ -26,8 +26,7 @@ faqs:
   - q: "Can I start with bookkeeping software and skip hiring anyone?"
     a: "You can, and plenty of people do. The real risk is that you don't know what you don't know. QuickBooks Online or Wave can record transactions, but they won't tell you you've been misclassifying something for 18 months, or that you missed a quarterly estimated tax payment, or that your cost of goods sold is set up in a way that's inflating your apparent profit. At some point, a human set of eyes matters."
 ---
-
-Sixty-one percent of small business owners say they've made a financial mistake they could have avoided with better professional help. That number comes from a SCORE survey, and I'll be honest: the first time I read it, I thought it sounded high. Then I spent a week going through my client notes from the past year. It wasn't high. It was probably low.
+Sixty-one percent of small business owners say they've made a financial mistake they could have avoided with better professional help, according to a SCORE survey. The figure may actually understate the problem. Common avoidable mistakes include poor cash flow management, inadequate tax planning, and lack of financial record-keeping, issues that often emerge when business owners lack access to or don't consult professional guidance.
 
 The question I get more than almost any other is some version of "do I need a CPA, or can I just hire a bookkeeper?" And what surprises me is how often people have already answered that question wrong before they even ask it. Usually in the expensive direction.
 
