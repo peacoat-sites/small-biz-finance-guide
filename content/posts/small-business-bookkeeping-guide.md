@@ -2,7 +2,7 @@
 title: "Bookkeeping Basics: Run Your Business Without an Accountant"
 date: 2026-05-27T02:11:21.562241+00:00
 draft: false
-description: "Track your small business finances with confidence. This beginner-friendly bookkeeping guide covers records, expenses, taxes, and tools to keep your business on"
+description: "Small business bookkeeping made simple: set up a chart of accounts, pick cash or accrual, and follow a monthly routine with software that fits."
 image: "/img/heroes/8927682.jpg"
 categories: ["Accounting"]
 tags: ["small", "business", "bookkeeping", "guide"]
