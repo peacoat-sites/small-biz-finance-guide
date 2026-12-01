@@ -1,0 +1,572 @@
+{
+ "title": "SBA 7(a) Loans by State, Fiscal 2026",
+ "source": "U.S. Small Business Administration 7(a) FOIA loan data",
+ "source_url": "https://data.sba.gov/dataset/7a-504-foia",
+ "as_of": "Fiscal 2026 loans, SBA data as of 2026-09-30, retrieved 2026-11-30",
+ "findings": [
+  "SBA approved 56,130 7(a) loans worth $32B in fiscal 2026, down from 78,078 loans in fiscal 2025.",
+  "The typical (median) 7(a) loan was $220,000, and the median starting interest rate was 9.50%.",
+  "Most SBA lending per resident: New Hampshire (35 loans per 100k), Idaho (32 loans per 100k), Utah (30 loans per 100k).",
+  "Of 7(a) loans approved in fiscal 2020 to 2022, 8.2% have been charged off (written off as unpaid) so far. New businesses (2 years old or less) defaulted at 12.0%, versus 7.1% for established businesses.",
+  "Most active 7(a) lenders in fiscal 2026 by loan count: Newtek Bank, National Association, Northeast Bank, The Huntington National Bank."
+ ],
+ "bars": {
+  "title": "SBA 7(a) loans per 100,000 residents, fiscal 2026",
+  "items": [
+   {
+    "label": "New Hampshire",
+    "value": 34.8,
+    "display": "35"
+   },
+   {
+    "label": "Idaho",
+    "value": 31.9,
+    "display": "32"
+   },
+   {
+    "label": "Utah",
+    "value": 29.7,
+    "display": "30"
+   },
+   {
+    "label": "Colorado",
+    "value": 24.5,
+    "display": "25"
+   },
+   {
+    "label": "Vermont",
+    "value": 23.4,
+    "display": "23"
+   },
+   {
+    "label": "Oregon",
+    "value": 23.3,
+    "display": "23"
+   },
+   {
+    "label": "District of Columbia",
+    "value": 23.2,
+    "display": "23"
+   },
+   {
+    "label": "Washington",
+    "value": 23.1,
+    "display": "23"
+   },
+   {
+    "label": "Connecticut",
+    "value": 23.0,
+    "display": "23"
+   },
+   {
+    "label": "New Jersey",
+    "value": 21.2,
+    "display": "21"
+   },
+   {
+    "label": "Massachusetts",
+    "value": 20.8,
+    "display": "21"
+   },
+   {
+    "label": "Delaware",
+    "value": 20.8,
+    "display": "21"
+   }
+  ]
+ },
+ "note": "Fiscal 2026 runs Oct 1, 2025 to Sep 30, 2026. State = project state where reported, else borrower state. Per-100k uses Census Bureau population estimates. Median rate is the initial interest rate at approval. Small loans = $150,000 or less.",
+ "search_placeholder": "Search your state…",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "n",
+   "label": "Loans"
+  },
+  {
+   "key": "per100k",
+   "label": "Per 100k residents"
+  },
+  {
+   "key": "total",
+   "label": "Total approved"
+  },
+  {
+   "key": "median",
+   "label": "Median loan"
+  },
+  {
+   "key": "rate",
+   "label": "Median rate"
+  },
+  {
+   "key": "small",
+   "label": "Loans ≤ $150k"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Alabama",
+   "n": "395",
+   "per100k": "7.6",
+   "total": "$289.6M",
+   "median": "$300,000",
+   "rate": "9.50%",
+   "small": "33.9%"
+  },
+  {
+   "state": "Alaska",
+   "n": "89",
+   "per100k": "12.1",
+   "total": "$70.5M",
+   "median": "$325,000",
+   "rate": "9.50%",
+   "small": "38.2%"
+  },
+  {
+   "state": "Arizona",
+   "n": "1,223",
+   "per100k": "16.0",
+   "total": "$814.7M",
+   "median": "$300,000",
+   "rate": "9.50%",
+   "small": "35.7%"
+  },
+  {
+   "state": "Arkansas",
+   "n": "327",
+   "per100k": "10.5",
+   "total": "$259.6M",
+   "median": "$267,600",
+   "rate": "8.75%",
+   "small": "35.8%"
+  },
+  {
+   "state": "California",
+   "n": "6,890",
+   "per100k": "17.5",
+   "total": "$4,160.2M",
+   "median": "$250,000",
+   "rate": "9.50%",
+   "small": "41.1%"
+  },
+  {
+   "state": "Colorado",
+   "n": "1,474",
+   "per100k": "24.5",
+   "total": "$893.1M",
+   "median": "$263,250",
+   "rate": "9.50%",
+   "small": "38.5%"
+  },
+  {
+   "state": "Connecticut",
+   "n": "850",
+   "per100k": "23.0",
+   "total": "$298.4M",
+   "median": "$100,000",
+   "rate": "9.75%",
+   "small": "58.6%"
+  },
+  {
+   "state": "Delaware",
+   "n": "220",
+   "per100k": "20.8",
+   "total": "$91.1M",
+   "median": "$115,500",
+   "rate": "9.75%",
+   "small": "56.8%"
+  },
+  {
+   "state": "District of Columbia",
+   "n": "161",
+   "per100k": "23.2",
+   "total": "$80.5M",
+   "median": "$200,000",
+   "rate": "9.75%",
+   "small": "43.5%"
+  },
+  {
+   "state": "Florida",
+   "n": "4,559",
+   "per100k": "19.4",
+   "total": "$2,765.0M",
+   "median": "$250,000",
+   "rate": "9.75%",
+   "small": "38.4%"
+  },
+  {
+   "state": "Georgia",
+   "n": "1,599",
+   "per100k": "14.1",
+   "total": "$1,213.5M",
+   "median": "$340,000",
+   "rate": "9.50%",
+   "small": "29.9%"
+  },
+  {
+   "state": "Hawaii",
+   "n": "103",
+   "per100k": "7.2",
+   "total": "$25.2M",
+   "median": "$107,400",
+   "rate": "10.00%",
+   "small": "63.1%"
+  },
+  {
+   "state": "Idaho",
+   "n": "648",
+   "per100k": "31.9",
+   "total": "$283.4M",
+   "median": "$150,000",
+   "rate": "9.25%",
+   "small": "53.1%"
+  },
+  {
+   "state": "Illinois",
+   "n": "1,746",
+   "per100k": "13.7",
+   "total": "$1,058.6M",
+   "median": "$249,150",
+   "rate": "9.25%",
+   "small": "41.7%"
+  },
+  {
+   "state": "Indiana",
+   "n": "935",
+   "per100k": "13.4",
+   "total": "$546.3M",
+   "median": "$200,000",
+   "rate": "9.00%",
+   "small": "45.3%"
+  },
+  {
+   "state": "Iowa",
+   "n": "308",
+   "per100k": "9.5",
+   "total": "$181.0M",
+   "median": "$201,000",
+   "rate": "9.00%",
+   "small": "42.9%"
+  },
+  {
+   "state": "Kansas",
+   "n": "383",
+   "per100k": "12.9",
+   "total": "$237.1M",
+   "median": "$250,000",
+   "rate": "8.50%",
+   "small": "38.4%"
+  },
+  {
+   "state": "Kentucky",
+   "n": "483",
+   "per100k": "10.5",
+   "total": "$267.9M",
+   "median": "$186,900",
+   "rate": "9.00%",
+   "small": "46.2%"
+  },
+  {
+   "state": "Louisiana",
+   "n": "439",
+   "per100k": "9.5",
+   "total": "$264.1M",
+   "median": "$272,000",
+   "rate": "9.50%",
+   "small": "38.0%"
+  },
+  {
+   "state": "Maine",
+   "n": "253",
+   "per100k": "17.9",
+   "total": "$89.3M",
+   "median": "$104,000",
+   "rate": "8.74%",
+   "small": "56.9%"
+  },
+  {
+   "state": "Maryland",
+   "n": "1,236",
+   "per100k": "19.7",
+   "total": "$551.8M",
+   "median": "$128,250",
+   "rate": "9.75%",
+   "small": "55.7%"
+  },
+  {
+   "state": "Massachusetts",
+   "n": "1,485",
+   "per100k": "20.8",
+   "total": "$500.3M",
+   "median": "$117,400",
+   "rate": "9.00%",
+   "small": "60.9%"
+  },
+  {
+   "state": "Michigan",
+   "n": "1,486",
+   "per100k": "14.7",
+   "total": "$845.6M",
+   "median": "$240,500",
+   "rate": "9.25%",
+   "small": "40.1%"
+  },
+  {
+   "state": "Minnesota",
+   "n": "1,062",
+   "per100k": "18.2",
+   "total": "$572.7M",
+   "median": "$249,350",
+   "rate": "8.75%",
+   "small": "40.8%"
+  },
+  {
+   "state": "Mississippi",
+   "n": "297",
+   "per100k": "10.1",
+   "total": "$227.3M",
+   "median": "$349,900",
+   "rate": "8.75%",
+   "small": "35.7%"
+  },
+  {
+   "state": "Missouri",
+   "n": "821",
+   "per100k": "13.1",
+   "total": "$543.7M",
+   "median": "$250,000",
+   "rate": "9.50%",
+   "small": "41.5%"
+  },
+  {
+   "state": "Montana",
+   "n": "166",
+   "per100k": "14.5",
+   "total": "$124.5M",
+   "median": "$271,850",
+   "rate": "8.88%",
+   "small": "39.8%"
+  },
+  {
+   "state": "Nebraska",
+   "n": "281",
+   "per100k": "13.9",
+   "total": "$147.7M",
+   "median": "$200,000",
+   "rate": "8.50%",
+   "small": "44.1%"
+  },
+  {
+   "state": "Nevada",
+   "n": "614",
+   "per100k": "18.7",
+   "total": "$352.4M",
+   "median": "$202,500",
+   "rate": "9.50%",
+   "small": "44.1%"
+  },
+  {
+   "state": "New Hampshire",
+   "n": "493",
+   "per100k": "34.8",
+   "total": "$171.2M",
+   "median": "$97,000",
+   "rate": "8.75%",
+   "small": "64.1%"
+  },
+  {
+   "state": "New Jersey",
+   "n": "2,021",
+   "per100k": "21.2",
+   "total": "$1,018.3M",
+   "median": "$200,000",
+   "rate": "9.75%",
+   "small": "45.8%"
+  },
+  {
+   "state": "New Mexico",
+   "n": "222",
+   "per100k": "10.4",
+   "total": "$99.2M",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "small": "50.5%"
+  },
+  {
+   "state": "New York",
+   "n": "3,613",
+   "per100k": "18.1",
+   "total": "$1,487.0M",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "small": "54.9%"
+  },
+  {
+   "state": "North Carolina",
+   "n": "1,444",
+   "per100k": "12.9",
+   "total": "$1,059.2M",
+   "median": "$325,000",
+   "rate": "9.50%",
+   "small": "33.2%"
+  },
+  {
+   "state": "North Dakota",
+   "n": "89",
+   "per100k": "11.1",
+   "total": "$65.4M",
+   "median": "$180,000",
+   "rate": "8.24%",
+   "small": "46.1%"
+  },
+  {
+   "state": "Ohio",
+   "n": "1,983",
+   "per100k": "16.7",
+   "total": "$1,071.7M",
+   "median": "$175,500",
+   "rate": "9.25%",
+   "small": "49.0%"
+  },
+  {
+   "state": "Oklahoma",
+   "n": "461",
+   "per100k": "11.2",
+   "total": "$333.3M",
+   "median": "$300,000",
+   "rate": "8.75%",
+   "small": "34.5%"
+  },
+  {
+   "state": "Oregon",
+   "n": "995",
+   "per100k": "23.3",
+   "total": "$508.5M",
+   "median": "$120,000",
+   "rate": "9.75%",
+   "small": "55.8%"
+  },
+  {
+   "state": "Pennsylvania",
+   "n": "1,873",
+   "per100k": "14.3",
+   "total": "$988.8M",
+   "median": "$200,000",
+   "rate": "9.50%",
+   "small": "45.8%"
+  },
+  {
+   "state": "Rhode Island",
+   "n": "175",
+   "per100k": "15.7",
+   "total": "$56.4M",
+   "median": "$100,000",
+   "rate": "9.24%",
+   "small": "68.6%"
+  },
+  {
+   "state": "South Carolina",
+   "n": "678",
+   "per100k": "12.2",
+   "total": "$458.9M",
+   "median": "$295,500",
+   "rate": "9.50%",
+   "small": "36.3%"
+  },
+  {
+   "state": "South Dakota",
+   "n": "115",
+   "per100k": "12.3",
+   "total": "$60.7M",
+   "median": "$264,000",
+   "rate": "8.35%",
+   "small": "37.4%"
+  },
+  {
+   "state": "Tennessee",
+   "n": "842",
+   "per100k": "11.5",
+   "total": "$559.2M",
+   "median": "$300,000",
+   "rate": "9.50%",
+   "small": "39.7%"
+  },
+  {
+   "state": "Texas",
+   "n": "4,698",
+   "per100k": "14.8",
+   "total": "$3,692.4M",
+   "median": "$335,000",
+   "rate": "9.50%",
+   "small": "32.1%"
+  },
+  {
+   "state": "Utah",
+   "n": "1,052",
+   "per100k": "29.7",
+   "total": "$543.2M",
+   "median": "$210,000",
+   "rate": "9.25%",
+   "small": "44.1%"
+  },
+  {
+   "state": "Vermont",
+   "n": "151",
+   "per100k": "23.4",
+   "total": "$42.5M",
+   "median": "$60,000",
+   "rate": "9.00%",
+   "small": "71.5%"
+  },
+  {
+   "state": "Virginia",
+   "n": "1,122",
+   "per100k": "12.6",
+   "total": "$607.8M",
+   "median": "$245,000",
+   "rate": "9.50%",
+   "small": "42.5%"
+  },
+  {
+   "state": "Washington",
+   "n": "1,846",
+   "per100k": "23.1",
+   "total": "$1,118.7M",
+   "median": "$200,000",
+   "rate": "9.25%",
+   "small": "46.5%"
+  },
+  {
+   "state": "West Virginia",
+   "n": "146",
+   "per100k": "8.3",
+   "total": "$59.9M",
+   "median": "$150,000",
+   "rate": "9.25%",
+   "small": "52.1%"
+  },
+  {
+   "state": "Wisconsin",
+   "n": "861",
+   "per100k": "14.4",
+   "total": "$513.8M",
+   "median": "$221,500",
+   "rate": "8.75%",
+   "small": "42.9%"
+  },
+  {
+   "state": "Wyoming",
+   "n": "102",
+   "per100k": "17.3",
+   "total": "$58.3M",
+   "median": "$203,100",
+   "rate": "9.50%",
+   "small": "43.1%"
+  }
+ ]
+}

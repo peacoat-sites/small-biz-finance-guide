@@ -1,0 +1,658 @@
+{
+ "title": "SBA 7(a) Loans by Industry, Fiscal 2026",
+ "source": "U.S. Small Business Administration 7(a) FOIA loan data",
+ "source_url": "https://data.sba.gov/dataset/7a-504-foia",
+ "as_of": "Fiscal 2026 loans, SBA data as of 2026-09-30, retrieved 2026-11-30",
+ "findings": [],
+ "note": "Industries with at least 150 loans in fiscal 2026, by NAICS description. Charge-off rate = share of loans approved in fiscal 2020 to 2022 that were charged off by the data date (\"n/a\" where fewer than 150 loans in that cohort). Loans from that period include pandemic-era approvals.",
+ "search_placeholder": "Search an industry…",
+ "columns": [
+  {
+   "key": "industry",
+   "label": "Industry",
+   "primary": true,
+   "wide": true
+  },
+  {
+   "key": "n",
+   "label": "Loans FY2026"
+  },
+  {
+   "key": "median",
+   "label": "Median loan"
+  },
+  {
+   "key": "rate",
+   "label": "Median rate"
+  },
+  {
+   "key": "co",
+   "label": "Charge-off rate"
+  }
+ ],
+ "rows": [
+  {
+   "industry": "Full-Service Restaurants",
+   "n": "2,797",
+   "median": "$260,900",
+   "rate": "9.50%",
+   "co": "9.3%"
+  },
+  {
+   "industry": "Limited-Service Restaurants",
+   "n": "1,859",
+   "median": "$350,000",
+   "rate": "9.25%",
+   "co": "9.3%"
+  },
+  {
+   "industry": "Fitness and Recreational Sports Centers",
+   "n": "1,382",
+   "median": "$300,000",
+   "rate": "9.25%",
+   "co": "9.5%"
+  },
+  {
+   "industry": "Residential Remodelers",
+   "n": "1,148",
+   "median": "$100,000",
+   "rate": "9.75%",
+   "co": "15.2%"
+  },
+  {
+   "industry": "Plumbing, Heating, and Air-Conditioning Contractors",
+   "n": "1,082",
+   "median": "$218,100",
+   "rate": "9.50%",
+   "co": "6.8%"
+  },
+  {
+   "industry": "Snack and Nonalcoholic Beverage Bars",
+   "n": "1,074",
+   "median": "$300,000",
+   "rate": "9.25%",
+   "co": "7.6%"
+  },
+  {
+   "industry": "All Other Specialty Trade Contractors",
+   "n": "931",
+   "median": "$225,500",
+   "rate": "9.50%",
+   "co": "5.4%"
+  },
+  {
+   "industry": "General Automotive Repair",
+   "n": "921",
+   "median": "$221,000",
+   "rate": "9.25%",
+   "co": "7.3%"
+  },
+  {
+   "industry": "Landscaping Services",
+   "n": "916",
+   "median": "$143,400",
+   "rate": "9.50%",
+   "co": "8.4%"
+  },
+  {
+   "industry": "Child Care Services",
+   "n": "869",
+   "median": "$427,300",
+   "rate": "9.00%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Beauty Salons",
+   "n": "816",
+   "median": "$86,000",
+   "rate": "9.75%",
+   "co": "11.9%"
+  },
+  {
+   "industry": "Hotels (except Casino Hotels) and Motels",
+   "n": "814",
+   "median": "$2,784,800",
+   "rate": "8.00%",
+   "co": "0.6%"
+  },
+  {
+   "industry": "Electrical Contractors and Other Wiring Installation Contractors",
+   "n": "714",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "9.1%"
+  },
+  {
+   "industry": "Insurance Agencies and Brokerages",
+   "n": "687",
+   "median": "$200,000",
+   "rate": "9.75%",
+   "co": "4.8%"
+  },
+  {
+   "industry": "Other Personal Care Services",
+   "n": "652",
+   "median": "$225,000",
+   "rate": "9.50%",
+   "co": "9.9%"
+  },
+  {
+   "industry": "Offices of Physicians (except Mental Health Specialists)",
+   "n": "638",
+   "median": "$275,000",
+   "rate": "9.25%",
+   "co": "5.1%"
+  },
+  {
+   "industry": "Offices of Dentists",
+   "n": "631",
+   "median": "$350,000",
+   "rate": "9.24%",
+   "co": "1.6%"
+  },
+  {
+   "industry": "All Other Amusement and Recreation Industries",
+   "n": "628",
+   "median": "$374,250",
+   "rate": "9.25%",
+   "co": "9.0%"
+  },
+  {
+   "industry": "Pet Care (except Veterinary) Services",
+   "n": "581",
+   "median": "$250,000",
+   "rate": "9.25%",
+   "co": "5.7%"
+  },
+  {
+   "industry": "Janitorial Services",
+   "n": "564",
+   "median": "$142,000",
+   "rate": "9.75%",
+   "co": "15.8%"
+  },
+  {
+   "industry": "Gasoline Stations with Convenience Stores",
+   "n": "560",
+   "median": "$1,552,000",
+   "rate": "8.25%",
+   "co": "0.9%"
+  },
+  {
+   "industry": "Offices of All Other Miscellaneous Health Practitioners",
+   "n": "549",
+   "median": "$191,800",
+   "rate": "9.50%",
+   "co": "8.2%"
+  },
+  {
+   "industry": "Home Health Care Services",
+   "n": "535",
+   "median": "$232,200",
+   "rate": "9.50%",
+   "co": "8.9%"
+  },
+  {
+   "industry": "Beer, Wine, and Liquor Retailers",
+   "n": "529",
+   "median": "$592,000",
+   "rate": "8.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Administrative Management and General Management Consulting Services",
+   "n": "519",
+   "median": "$100,000",
+   "rate": "9.75%",
+   "co": "18.3%"
+  },
+  {
+   "industry": "Offices of Lawyers",
+   "n": "506",
+   "median": "$151,100",
+   "rate": "9.75%",
+   "co": "6.5%"
+  },
+  {
+   "industry": "All Other Professional, Scientific, and Technical Services",
+   "n": "462",
+   "median": "$200,000",
+   "rate": "9.75%",
+   "co": "6.8%"
+  },
+  {
+   "industry": "Offices of Mental Health Practitioners (except Physicians)",
+   "n": "454",
+   "median": "$110,000",
+   "rate": "9.75%",
+   "co": "6.6%"
+  },
+  {
+   "industry": "All Other Personal Services",
+   "n": "444",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "9.8%"
+  },
+  {
+   "industry": "Offices of Chiropractors",
+   "n": "444",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "8.6%"
+  },
+  {
+   "industry": "General Freight Trucking, Local",
+   "n": "413",
+   "median": "$98,000",
+   "rate": "9.50%",
+   "co": "12.2%"
+  },
+  {
+   "industry": "New Single-Family Housing Construction (except For-Sale Builders)",
+   "n": "409",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "11.2%"
+  },
+  {
+   "industry": "Sports and Recreation Instruction",
+   "n": "397",
+   "median": "$205,000",
+   "rate": "9.50%",
+   "co": "7.0%"
+  },
+  {
+   "industry": "Clothing and Clothing Accessories Retailers",
+   "n": "396",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+   "n": "384",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "3.7%"
+  },
+  {
+   "industry": "General Freight Trucking, Long-Distance, Truckload",
+   "n": "367",
+   "median": "$90,000",
+   "rate": "9.75%",
+   "co": "15.0%"
+  },
+  {
+   "industry": "Offices of Certified Public Accountants",
+   "n": "366",
+   "median": "$260,300",
+   "rate": "9.00%",
+   "co": "3.4%"
+  },
+  {
+   "industry": "Supermarkets and Other Grocery Retailers (except Convenience Retailers)",
+   "n": "357",
+   "median": "$350,000",
+   "rate": "9.05%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Other Accounting Services",
+   "n": "351",
+   "median": "$135,000",
+   "rate": "9.75%",
+   "co": "6.0%"
+  },
+  {
+   "industry": "Site Preparation Contractors",
+   "n": "349",
+   "median": "$100,000",
+   "rate": "9.50%",
+   "co": "4.1%"
+  },
+  {
+   "industry": "Commercial and Institutional Building Construction",
+   "n": "336",
+   "median": "$200,000",
+   "rate": "9.50%",
+   "co": "8.2%"
+  },
+  {
+   "industry": "Automotive Body, Paint, and Interior Repair and Maintenance",
+   "n": "334",
+   "median": "$250,000",
+   "rate": "9.50%",
+   "co": "4.7%"
+  },
+  {
+   "industry": "Roofing Contractors",
+   "n": "323",
+   "median": "$200,000",
+   "rate": "9.50%",
+   "co": "8.5%"
+  },
+  {
+   "industry": "Nail Salons",
+   "n": "322",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "11.2%"
+  },
+  {
+   "industry": "Painting and Wall Covering Contractors",
+   "n": "322",
+   "median": "$100,000",
+   "rate": "9.75%",
+   "co": "15.0%"
+  },
+  {
+   "industry": "Other Services to Buildings and Dwellings",
+   "n": "309",
+   "median": "$183,700",
+   "rate": "9.50%",
+   "co": "9.4%"
+  },
+  {
+   "industry": "Drinking Places (Alcoholic Beverages)",
+   "n": "293",
+   "median": "$282,800",
+   "rate": "9.25%",
+   "co": "4.7%"
+  },
+  {
+   "industry": "Custom Computer Programming Services",
+   "n": "273",
+   "median": "$179,900",
+   "rate": "9.75%",
+   "co": "7.7%"
+  },
+  {
+   "industry": "Engineering Services",
+   "n": "258",
+   "median": "$250,000",
+   "rate": "9.50%",
+   "co": "2.0%"
+  },
+  {
+   "industry": "Convenience Retailers",
+   "n": "256",
+   "median": "$350,000",
+   "rate": "9.00%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Marketing Consulting Services",
+   "n": "249",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "15.9%"
+  },
+  {
+   "industry": "Mobile Food Services",
+   "n": "246",
+   "median": "$50,000",
+   "rate": "9.75%",
+   "co": "13.9%"
+  },
+  {
+   "industry": "Offices of Real Estate Agents and Brokers",
+   "n": "244",
+   "median": "$80,000",
+   "rate": "10.00%",
+   "co": "11.0%"
+  },
+  {
+   "industry": "Pharmacies and Drug Retailers",
+   "n": "239",
+   "median": "$500,000",
+   "rate": "9.00%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Tax Preparation Services",
+   "n": "232",
+   "median": "$103,300",
+   "rate": "9.75%",
+   "co": "13.5%"
+  },
+  {
+   "industry": "Veterinary Services",
+   "n": "231",
+   "median": "$575,000",
+   "rate": "7.89%",
+   "co": "0.6%"
+  },
+  {
+   "industry": "All Other Miscellaneous Retailers",
+   "n": "229",
+   "median": "$190,000",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Assisted Living Facilities for the Elderly",
+   "n": "228",
+   "median": "$784,900",
+   "rate": "8.75%",
+   "co": "1.1%"
+  },
+  {
+   "industry": "Computer Systems Design Services",
+   "n": "216",
+   "median": "$200,000",
+   "rate": "9.50%",
+   "co": "7.9%"
+  },
+  {
+   "industry": "Other Computer Related Services",
+   "n": "214",
+   "median": "$277,500",
+   "rate": "9.50%",
+   "co": "9.7%"
+  },
+  {
+   "industry": "Residential Property Managers",
+   "n": "212",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "14.7%"
+  },
+  {
+   "industry": "Finish Carpentry Contractors",
+   "n": "205",
+   "median": "$125,200",
+   "rate": "9.75%",
+   "co": "11.8%"
+  },
+  {
+   "industry": "Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance",
+   "n": "204",
+   "median": "$250,000",
+   "rate": "9.25%",
+   "co": "7.0%"
+  },
+  {
+   "industry": "Sporting Goods Retailers",
+   "n": "202",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Advertising Agencies",
+   "n": "201",
+   "median": "$250,000",
+   "rate": "9.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Used Car Dealers",
+   "n": "201",
+   "median": "$350,000",
+   "rate": "9.75%",
+   "co": "15.6%"
+  },
+  {
+   "industry": "Vending Machine Operators",
+   "n": "199",
+   "median": "$150,000",
+   "rate": "9.75%",
+   "co": "5.8%"
+  },
+  {
+   "industry": "Poured Concrete Foundation and Structure Contractors",
+   "n": "198",
+   "median": "$150,000",
+   "rate": "9.60%",
+   "co": "7.7%"
+  },
+  {
+   "industry": "Flooring Contractors",
+   "n": "197",
+   "median": "$108,000",
+   "rate": "9.50%",
+   "co": "13.6%"
+  },
+  {
+   "industry": "All Other General Merchandise Retailers",
+   "n": "192",
+   "median": "$105,000",
+   "rate": "9.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Car Washes",
+   "n": "192",
+   "median": "$460,000",
+   "rate": "8.75%",
+   "co": "3.5%"
+  },
+  {
+   "industry": "Coin-Operated Laundries and Drycleaners",
+   "n": "190",
+   "median": "$540,800",
+   "rate": "8.50%",
+   "co": "5.6%"
+  },
+  {
+   "industry": "Retail Bakeries",
+   "n": "187",
+   "median": "$185,000",
+   "rate": "9.25%",
+   "co": "5.6%"
+  },
+  {
+   "industry": "Private Mail Centers",
+   "n": "187",
+   "median": "$306,000",
+   "rate": "9.00%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Hobby, Toy, and Game Retailers",
+   "n": "184",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Services for the Elderly and Persons with Disabilities",
+   "n": "183",
+   "median": "$166,000",
+   "rate": "9.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Other Personal and Household Goods Repair and Maintenance",
+   "n": "181",
+   "median": "$125,100",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Remediation Services",
+   "n": "181",
+   "median": "$325,000",
+   "rate": "9.25%",
+   "co": "16.6%"
+  },
+  {
+   "industry": "Other Miscellaneous Durable Goods Merchant Wholesalers",
+   "n": "179",
+   "median": "$250,000",
+   "rate": "9.50%",
+   "co": "11.5%"
+  },
+  {
+   "industry": "Drycleaning and Laundry Services (except Coin-Operated)",
+   "n": "178",
+   "median": "$316,050",
+   "rate": "9.00%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Couriers and Express Delivery Services",
+   "n": "177",
+   "median": "$406,800",
+   "rate": "9.00%",
+   "co": "17.2%"
+  },
+  {
+   "industry": "Interior Design Services",
+   "n": "176",
+   "median": "$127,500",
+   "rate": "9.75%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Machine Shops",
+   "n": "175",
+   "median": "$350,000",
+   "rate": "9.00%",
+   "co": "3.6%"
+  },
+  {
+   "industry": "Caterers",
+   "n": "173",
+   "median": "$150,000",
+   "rate": "9.50%",
+   "co": "10.8%"
+  },
+  {
+   "industry": "Commercial Printing (except Screen and Books)",
+   "n": "170",
+   "median": "$266,650",
+   "rate": "9.25%",
+   "co": "4.7%"
+  },
+  {
+   "industry": "Automotive Parts and Accessories Retailers",
+   "n": "168",
+   "median": "$283,650",
+   "rate": "9.72%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Other Building Finishing Contractors",
+   "n": "166",
+   "median": "$207,500",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "Portfolio Management and Investment Advice",
+   "n": "165",
+   "median": "$225,000",
+   "rate": "9.50%",
+   "co": "n/a"
+  },
+  {
+   "industry": "All Other Specialty Food Retailers",
+   "n": "152",
+   "median": "$172,900",
+   "rate": "9.50%",
+   "co": "n/a"
+  }
+ ]
+}

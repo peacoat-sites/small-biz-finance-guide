@@ -4,7 +4,7 @@ slug: "llc-cost-by-state"
 date: 2026-07-18
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
-author_title: "CPA & Lead Editor"
+author_title: "Accounting and Tax"
 description: "Every state's LLC filing fee and annual report cost for 2026, plus a computed 5-year total so you can compare what an LLC actually costs to keep alive, from $50 to $4,110."
 categories: ["Business Structure"]
 featured_depth: true
