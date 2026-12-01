@@ -18,7 +18,7 @@ faqs:
  - q: "How do real estate and equipment affect my valuation?"
    a: "If your business owns real property or significant equipment, it complicates the picture. Some buyers want to purchase the real estate along with the business. Others prefer a lease arrangement. The income approach typically values the business operations separately from the real estate, since a buyer might finance them differently. Get the real property appraised independently. Make sure you're not conflating the two, or you'll struggle to communicate the value clearly."
  - q: "When should I get a valuation if I'm not planning to sell?"
-   a: "Honestly? Now. I've had clients come to me saying they just need a quick valuation because they're about to take on a partner, apply for an SBA loan, or draft a buy-sell agreement, and they had no idea what their business was worth. A buy-sell agreement without an agreed valuation method is a lawsuit waiting to happen. A partnership deal without knowing your starting value is a recipe for resentment. Getting a baseline valuation, even a rough one, while there's no pressure is far better than scrambling when there is. If you want to go deeper on the subject, Shannon Pratt's Valuing a Business i"
+   a: "Honestly? Now. Owners often realize they need a number only when they are about to take on a partner, apply for an SBA loan, or draft a buy-sell agreement, and by then they have no idea what the business is worth. A buy-sell agreement without an agreed valuation method is a lawsuit waiting to happen. A partnership deal without knowing your starting value is a recipe for resentment. Getting a baseline valuation, even a rough one, while there's no pressure is far better than scrambling when there is. If you want to go deeper on the subject, Shannon Pratt's Valuing a Business i"
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"
@@ -129,7 +129,7 @@ If you're not planning to sell for five years, start building these factors now,
 
 ---
 
-Sit down right now and run your numbers through at least two of these methods. See where they land. Then ask yourself honestly: what are the two or three things that would hurt my valuation most, and what can I actually do about them? That question has made more clients meaningful money than any other single exercise. You built this business. Make sure you get paid fairly for it.
+Sit down right now and run your numbers through at least two of these methods. See where they land. Then ask yourself honestly: what are the two or three things that would hurt your valuation most, and what can you actually do about them? Write those factors down, put a date next to each one, and pick the one you can fix first, whether that is documenting processes, reducing reliance on a single customer, or cleaning up your books. Fixing a single weakness before a sale does more for your price than any amount of negotiating afterward. You built this business. Make sure you get paid fairly for it.
 
 ---
 

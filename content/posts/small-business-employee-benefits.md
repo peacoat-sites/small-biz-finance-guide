@@ -62,7 +62,7 @@ Paid parental leave is increasingly expected, even from small businesses. You do
 
 Here's the take that might push back: stop buying pizza and calling it culture.
 
-Foosball tables, team lunches, "fun" office perks, these are not benefits. They're nice, occasionally, but employees don't mention them when they leave. They leave because of bad management, low pay, or no health insurance. I've never once had an exit interview where someone said they quit because of the snack budget.
+Foosball tables, team lunches, "fun" office perks, these are not benefits. They're nice, occasionally, but employees don't mention them when they leave. They leave because of bad management, low pay, or no health insurance. To check this in your own business, ask departing employees why they left and look for patterns. If nobody ever cites the snack budget, that money is better spent elsewhere.
 
 The practical implication: before you spend $3,600 a year on a catered lunch program, ask yourself if that money would better serve one employee's partial health premium contribution. Almost always the answer is yes.
 

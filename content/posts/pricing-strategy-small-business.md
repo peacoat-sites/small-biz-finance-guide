@@ -39,7 +39,7 @@ Cost-plus pricing works like this: you calculate what it costs to deliver the se
 
 Competitor pricing is the other trap. You glance at what everyone else charges, pick a number in that range, and call it a day. Seems logical until you realize you're basing your price on decisions made by businesses you know nothing about. Their margins. Their target clients. Their cost structure. Their strategic goals. None of that's visible to you. You're copying a guess.
 
-What struck me was how many legitimately differentiated services were still priced like commodities. A web designer who actually increases client revenue is not the same product as a freelancer who makes things look nice. But if they're both charging $2,500 for a website, the market can't tell them apart.
+Many legitimately differentiated services still end up priced like commodities. A web designer who actually increases client revenue is not the same product as a freelancer who makes things look nice. But if they're both charging $2,500 for a website, the market can't tell them apart. If your work produces a measurable result, put that result in your proposal and let it set the price.
 
 ---
 
@@ -77,7 +77,7 @@ Here's a practical framework:
 
 ## The Psychology of Price: What Buyers Are Actually Thinking
 
-This is where pricing gets genuinely fascinating. The research surprised me the most here.
+This is where pricing gets genuinely interesting, because buyers often react to price in ways that have little to do with the numbers themselves.
 
 Buyers don't evaluate price in a vacuum. They evaluate it against a reference point, and that reference is often the first number they see. Economists call this anchoring, and it's one of the most reliable findings in behavioral economics. Show someone an expensive option first, and the mid-tier option suddenly looks reasonable by comparison. This is why pricing pages list the premium tier first.
 
@@ -85,13 +85,13 @@ Odd numbers versus round numbers also shifts perception. $997 reads differently 
 
 The number of tiers you offer matters too. Barry Schwartz's work on the "paradox of choice" shows that too many options create friction and indecision. Most service businesses do well with two or three tiers. More than four and you start losing people.
 
-I've recommended *Pricing Strategy* by Tim Smith and *The Psychology of Price* by Leigh Caldwell to clients. Both are dense but genuinely useful if you want to dig into the research. You can find them [on Amazon](https://www.amazon.com) (the site may earn a small commission on purchases through links). For something more practical and immediate, *The Win Without Pitching Manifesto* by Blair Enns is specific to service businesses and completely reframes how you think about pricing confidence.
+Three books are worth reading if you want to dig into the research. *Pricing Strategy* by Tim Smith and *The Psychology of Price* by Leigh Caldwell are dense but useful. You can find them [on Amazon](https://www.amazon.com) (the site may earn a small commission on purchases through links). For something more practical and immediate, *The Win Without Pitching Manifesto* by Blair Enns is specific to service businesses and reframes how you think about pricing confidence.
 
 ---
 
 ## When to Raise Your Prices (And How to Do It Without Losing Clients)
 
-This is the question I get asked more than any other. The short answer: raise your prices more often than feels comfortable, and less dramatically than you fear.
+This is the question owners ask most often. The short answer: raise your prices more often than feels comfortable, and less dramatically than you fear.
 
 Here's when it's time. You're turning away work consistently. You're getting yes on almost every proposal with zero pushback. Your costs have risen and your rates haven't moved in more than 18 months. Any one of these is enough.
 
@@ -107,7 +107,7 @@ Raising rates by 25-40% often means losing a few accounts, typically the most de
 
 ## Packaging and Bundling: The Underused Lever
 
-One shift that transformed my pricing conversations with clients is getting them to stop thinking about price as a single number and start thinking about what's inside the offer.
+One shift that changes pricing conversations is to stop thinking about price as a single number and start thinking about what's inside the offer. Ask clients what they want to get, not just what they want to spend.
 
 Packaging does two things. It shifts the conversation from "how much does this cost" to "what do I get." And it lets you create your own price anchors instead of letting the market set them for you.
 

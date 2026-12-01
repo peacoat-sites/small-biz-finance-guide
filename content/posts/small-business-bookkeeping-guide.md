@@ -51,7 +51,7 @@ A chart of accounts is simply a list of all the financial "buckets" where transa
 4. **Revenue** - Money coming in from sales or services
 5. **Expenses** - Money going out to operate the business
 
-Most small businesses don't need a complex chart of accounts. A service-based business with 30 to 50 accounts is usually plenty. The mistake I see constantly is over-complicating it. Someone creates 12 different expense categories for marketing, five categories for travel, and then can't figure out why pulling a simple profit and loss report takes an hour. Keep it simple enough that you can actually use it.
+Most small businesses don't need a complex chart of accounts. A service-based business with 30 to 50 accounts is usually plenty. The most common mistake is over-complicating it. Say a business creates 12 different expense categories for marketing and five for travel. Every transaction now needs a judgment call, similar items end up split across categories, and a simple profit and loss report becomes slow to read and hard to trust. A good test: if two categories would never lead you to a different decision, merge them. Keep it simple enough that you can actually use it.
 
 If you're using QuickBooks, Xero, or Wave, these platforms give you a default chart of accounts when you set up. You can customize it, but don't gut the structure entirely. The defaults exist for good reason.
 

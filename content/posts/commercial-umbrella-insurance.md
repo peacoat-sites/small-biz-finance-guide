@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most small business owners I talk to have general liability insurance and think they're covered. They're not wrong, exactly. But they're leaving a significant gap open, and it's the kind of gap that doesn't matter until it suddenly matters enormously.
+Many small business owners have general liability insurance and assume they're covered. They're not wrong, exactly. But a significant gap stays open, and it's the kind of gap that doesn't matter until it suddenly matters enormously.
 
 Commercial umbrella insurance is the policy that sits on top of your existing coverage and kicks in when those underlying policies hit their limits. That's the standard definition. What people miss is *why* those limits get hit more easily than they expect, and what the cost of not having umbrella coverage actually looks like when a serious claim comes in.
 
@@ -45,7 +45,7 @@ Think of your existing policies as buckets. Your general liability policy might 
 
 A commercial umbrella policy is that something. It typically adds $1 million to $5 million in additional coverage, layered over your general liability, employer's liability, and commercial auto policies. Some carriers write umbrella policies that sit over hired and non-owned auto coverage too.
 
-What surprised me digging into this is how frequently businesses find themselves in excess-limit situations. A single serious bodily injury claim, a multi-vehicle accident involving a company truck, a slip-and-fall with long-term disability consequences, these aren't freak events in industries like construction, food service, or transportation. They're foreseeable. The U.S. Small Business Administration consistently flags inadequate insurance coverage as one of the top risk factors for small business failure, and the umbrella gap is a meaningful part of that story.
+Excess-limit situations are more common than most owners expect. A single serious bodily injury claim, a multi-vehicle accident involving a company truck, a slip-and-fall with long-term disability consequences: these aren't freak events in industries like construction, food service, or transportation. They're foreseeable. Inadequate insurance coverage is a risk factor for small business failure, and the umbrella gap is a meaningful part of that. To test your own exposure, ask what a worst-case injury claim in your line of work could cost, then compare that figure to your general liability and commercial auto limits.
 
 One thing to get straight: commercial umbrella is *not* the same as commercial excess liability. They're close cousins and people use the terms interchangeably, but technically they're different. Excess liability coverage extends the limits of one specific underlying policy. A true umbrella policy is broader, it can sometimes cover gaps in underlying policies or types of incidents that your base policies might have excluded, depending on carrier and policy language. Always ask your broker which one you're actually being quoted.
 

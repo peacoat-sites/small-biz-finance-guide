@@ -81,7 +81,7 @@ The flip side: the death benefit is generally received income-tax-free by the bu
 
 Talk to your CPA before setting up any key man policy. This is not the area to DIY.
 
-## Shopping for a Policy: What I'd Actually Do
+## Shopping for a Policy: What to Actually Do
 
 Current as of July 2026, the term life market for key man purposes is competitive. Most healthy applicants under 60 can get 10- or 20-year term coverage from carriers like Pacific Life, Protective, or Banner Life at rates that won't strain a small business budget. A $1M, 20-year term policy on a 45-year-old non-smoker in good health typically runs in the range of $150-$250 per month, though your actual quote will vary based on underwriting.
 

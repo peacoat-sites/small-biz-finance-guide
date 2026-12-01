@@ -18,7 +18,7 @@ Something most people assumed about SBA loans turned out to be completely wrong.
 
 For decades, lawful permanent residents, the 12.8 million green card holders working and paying taxes in the U.S., could access the SBA's flagship lending programs. That ended on March 1, 2026. The SBA now requires 100% citizenship or national status for all direct and indirect business owners to qualify for 7(a) and 504 loans. Not 51%. Not a controlling stake. Every single owner at every layer. A business where one partner holds a 1% stake and has a green card gets disqualified completely. In April 2026, the SBA extended the same rule to microloans and Surety Bond Guarantees, essentially closing off every lending channel the agency operates.
 
-This is the first time in 72 years that lawful permanent residents have been categorically blocked. And based on what I've dug into over the past few weeks, plenty of business owners, lenders, and even accountants still don't fully understand what changed or what it means.
+This is the first time in 72 years that lawful permanent residents have been categorically blocked. Confusion is likely to persist among business owners, lenders, and even accountants, because the rule changed what many assumed was settled. If you work with any of them, ask directly whether they have checked every owner's status under the March 1, 2026 rule.
 
 ## The Scale of This Is Bigger Than Most People Realize
 
@@ -39,7 +39,7 @@ The average SBA 7(a) loan in FY2024 was $443,097. A 504 loan averaged $1.1 milli
 
 The SBA's official announcement from March 9, 2026 is blunt: all owners, direct and indirect, must be U.S. citizens or nationals. The indirect ownership piece trips most people up. If your business has investors, silent partners, or sits inside a holding company structure, every natural person with an ownership stake traces through those layers. One green card holder anywhere breaks eligibility.
 
-I'll be honest. I was surprised this extended to indirect ownership so broadly. Most SBA rules focus on controlling interest or majority stakes. This draws a harder line than almost anything in the program's history.
+The reach into indirect ownership is the surprising part. Most SBA rules focus on controlling interest or majority stakes. This draws a harder line than almost anything in the program's history. To check your own exposure, list every natural person who holds any share of the business, including through holding companies, trusts, or investor entities, and confirm each person's citizenship or national status before you apply.
 
 What caught me in the Nolo analysis from April 29, 2026 was the clarity on microloans. Some advocates thought microloans, which cap at $50,000 and serve very early-stage and underserved entrepreneurs, might escape the initial rule. They didn't. The April expansion removed that possibility entirely.
 

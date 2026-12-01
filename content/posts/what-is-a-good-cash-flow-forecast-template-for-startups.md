@@ -65,7 +65,7 @@ What you do know is your assumptions. Write them down. Everywhere.
 
 Put your key assumptions in one obvious section, ideally at the top of each tab or on its own "Inputs" tab. Average new customers per month. Average revenue per customer. Payment terms (30 days or 90?). Monthly headcount cost. Expected burn rate. When an assumption flips, you change one cell and the whole thing updates. When assumptions hide in formulas, your model breaks and you have no idea why.
 
-Here's what I tell founders: build best case, base case, worst case. Not separate tabs. Three columns for revenue assumptions, three columns for month 12 cash balance. Fifteen extra minutes of setup prevents weeks of panic.
+Build three cases: best, base, and worst. Not separate tabs. Use three columns for revenue assumptions and three columns for month 12 cash balance. For example, if base case revenue is $20,000 a month, you might set the worst case at $14,000 (30% lower) and the best case at $26,000 (30% higher). Those figures are only an illustration, so use your own. Fifteen extra minutes of setup can spare you weeks of panic.
 
 The [U.S. Small Business Administration](https://www.sba.gov/) has planning resources and a business plan tool with basic cash flow structure. It won't give you a founder-specific template, but it grounds you on how the pieces connect.
 
@@ -83,7 +83,7 @@ Google Sheets has a few built-in templates under "Business." Better than nothing
 
 The ones worth your time, as of 2026:
 
-**SCORE's cash flow template** (free at score.org) is the most practically built free option I've found for startups. It's not designed to win awards. It's logically correct and doesn't hide assumptions.
+**SCORE's cash flow template** (free at score.org) is a practical free option for startups. It's not designed to win awards. It's logically structured and doesn't hide assumptions. Before you rely on any template, check that every input sits in a visible cell and that the closing balance of one period becomes the opening balance of the next.
 
 **Finmark** (now part of Jirav) is a SaaS tool, not a spreadsheet. You're funded with real complexity? Worth the cost. Pre-revenue or under $500K ARR? Overkill.
 

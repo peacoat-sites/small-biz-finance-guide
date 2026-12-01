@@ -14,7 +14,7 @@ faqs:
  - q: "What's the difference between a bookkeeper and an accountant, and do I need both?"
    a: "A bookkeeper handles the day-to-day recording of transactions, reconciliation, and keeping the books current. An accountant (especially a CPA) interprets the financials, handles tax strategy and filing, and advises on bigger decisions. Many small businesses use a part-time bookkeeper for the ongoing work and a CPA for tax prep and quarterly strategy. You don't have to choose one or the other. In fact, the combination is often the most cost-effective setup."
  - q: "How often should I be looking at my financials?"
-   a: "Monthly is the minimum for a functioning business. Weekly is better if you're tight on cash or growing quickly. What I often see is business owners who look at their numbers once a year, right before taxes. By then you've already made every decision without good information. Monthly reviews catch problems early, when you can still do something about them."
+   a: "Monthly is the minimum for a functioning business. Weekly is better if you're tight on cash or growing quickly. Many owners look at their numbers only once a year, right before taxes, which means every decision in between was made without good information. Monthly reviews catch problems early, when you can still do something about them, such as chasing a late invoice or trimming a bill before cash runs short."
  - q: "What expenses can I deduct as a small business?"
    a: "Ordinary and necessary business expenses are generally deductible. That includes things like office supplies, software subscriptions, business travel, home office (under specific IRS rules), marketing costs, professional services, and business meals at 50%. The IRS small business tax center has detailed guidance on deductibility, and the rules have nuances depending on your business structure. I'd strongly recommend working with a CPA rather than guessing, especially on categories like vehicle use, home office, and meals. Getting these wrong is one of the most common audit triggers."
  - q: "What should I do if my books are already a mess?"
@@ -64,7 +64,7 @@ When you open QuickBooks, Wave, or FreshBooks, they'll give you a default chart 
 
 This accounting choice trips up more small business owners than almost anything else. You need to make it, and you need to know what you're choosing.
 
-**Cash basis accounting** records income when you receive payment and expenses when you actually pay them. Simple. Intuitive. Matches your bank account. Most small businesses with under $25 million in annual gross receipts can use this method, and it's what I recommend to most clients starting out.
+**Cash basis accounting** records income when you receive payment and expenses when you actually pay them. Simple. Intuitive. Matches your bank account. Most small businesses with under $25 million in annual gross receipts can use this method, and it's usually the easiest starting point for a new business with simple finances.
 
 **Accrual basis accounting** records income when you earn it (invoice goes out, check doesn't matter) and expenses when they're incurred (bill arrives, payment date doesn't matter). More accurate picture of profitability over time. Problem is your profit on paper can look wildly different from your cash on hand.
 
@@ -84,7 +84,7 @@ Most business owners have heard of a profit and loss statement. Fewer can explai
 
 If you're running financials on any decent software, these reports generate automatically once your books are current. The problem is most small business owners glance at them quarterly at best, or only when something breaks. Pull them monthly. Spend twenty minutes with them. It will change how you make decisions.
 
-For a practical explanation of how these statements connect, [*Financial Intelligence for Entrepreneurs* by Karen Berman and Joe Knight](https://www.amazon.com/Financial-Intelligence-Entrepreneurs-Knowing-Numbers/dp/1422119157?tag=contentportfo-20) is the most readable deep-dive I've found. (Affiliate link, this site may earn a small commission.)
+For a practical explanation of how these statements connect, [*Financial Intelligence for Entrepreneurs* by Karen Berman and Joe Knight](https://www.amazon.com/Financial-Intelligence-Entrepreneurs-Knowing-Numbers/dp/1422119157?tag=contentportfo-20) is a readable deep-dive written for non-accountants. (Affiliate link, this site may earn a small commission.)
 
 ## Separating Personal and Business Finances (Non-Negotiable)
 

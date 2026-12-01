@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You opened your personal checking account last month and spent twenty minutes trying to figure out which Amazon charge was a business supply order and which one was the birthday gift you bought your nephew. If that sounds familiar, you're not alone. And the problem is costing you way more than just time.
 
-Mixing business and personal finances is one of the most common habits I see among small business owners. It's also one of the most damaging. It creates tax nightmares, makes it nearly impossible to know if your business is actually profitable, and can destroy legal protections you didn't even know you had. The fix isn't complicated. But it does require some deliberate action. Here's how to do it.
+Mixing business and personal finances is one of the most common habits among small business owners. It's also one of the most damaging. It creates tax nightmares, makes it nearly impossible to know if your business is actually profitable, and can destroy legal protections you didn't even know you had. The fix isn't complicated. But it does require some deliberate action. Here's how to do it.
 
 ## Why Commingling Money Is Riskier Than You Think
 

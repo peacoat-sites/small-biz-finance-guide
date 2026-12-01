@@ -50,7 +50,7 @@ To actually qualify, the IRS wants you to pass two tests:
 
 **Principal place of business.** Either your home office is where you run the entire operation, or it's where you regularly meet with clients, customers, or patients. The first scenario is straightforward. The second one gets messy fast. If you have a separate commercial office and you also work from home sometimes, you'd need to prove that you use the home office strictly for managing the administrative side and have nowhere else to do it.
 
-I've watched clients [lose this deduction in audits](/small-business-audit-risk-factors/) simply because they had a second desk at a co-working space they were paying for. Document your situation carefully.
+A second workspace can [cost you this deduction in an audit](/small-business-audit-risk-factors/). For example, if you pay for a desk at a co-working space, an examiner can argue your home office is not your principal place of business or that you have somewhere else to do the work. Before you claim it, write down why the home office is still where you do your administrative work, and keep proof such as a lease or membership terms showing how limited the other space is. Document your situation carefully.
 
 ---
 

@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most small business owners I talk to think PCI compliance is an IT problem. Something for their web developer to handle, or a checkbox their payment processor already took care of. I'll be honest: I believed a version of that myself until I sat with a restaurant owner in 2019 whose processor had quietly shifted liability onto him after a card data breach. He owed over $40,000 in fines and card replacement costs. That was the moment I went deep on this topic, and what I found was messier and more important than I'd expected.
+Many small business owners think PCI compliance is an IT problem. They assume it is something for a web developer to handle, or a checkbox their payment processor already took care of. It is neither. Compliance is a contractual obligation that sits with the merchant. Say a restaurant owner suffers a card data breach and the processor's contract passes the costs to the business: fines, card replacement fees, and forensic investigation bills can add up to tens of thousands of dollars. The reality is messier and more important than the common assumption.
 
 PCI DSS, the Payment Card Industry Data Security Standard, is a set of security requirements created and enforced by a private body called the PCI Security Standards Council, which is run by Visa, Mastercard, American Express, Discover, and JCB. Not a government regulation. A contractual standard baked into your merchant agreement. That distinction matters more than most people realize, because it means the penalties aren't fines from a regulator, they're fees and liabilities your payment processor can assess against you based on a contract you probably skimmed through.
 
@@ -41,7 +41,7 @@ What surprises most business owners is how many of the requirements are operatio
 - How often you change passwords on systems that touch payment data
 - Whether you inspect your card readers for tampering monthly
 
-If you're using a fully hosted checkout (where a customer clicks a link and pays on your processor's page, never on your site), your scope is dramatically reduced. That's the situation most small e-commerce stores should engineer themselves into. Stripe Checkout, Square's hosted payment page, PayPal-hosted checkout, these tools exist partly to keep your PCI scope as small as possible. I recommend this to almost every small business owner I work with who sells online.
+If you're using a fully hosted checkout (where a customer clicks a link and pays on your processor's page, never on your site), your scope is dramatically reduced. That's the situation most small e-commerce stores should aim for. Stripe Checkout, Square's hosted payment page, PayPal-hosted checkout, these tools exist partly to keep your PCI scope as small as possible. If you sell online, ask yourself whether card numbers ever touch your own website or servers. If they do, look at moving to a hosted option.
 
 The more dangerous setup is when card data touches your own systems in any way. A checkout form on your own website. A terminal that connects to your own network. A phone order that gets typed into a spreadsheet. Each of those scenarios expands your scope and your risk.
 
@@ -73,7 +73,7 @@ What Square will tell you, and what's technically true, is that they're "PCI com
 
 The research here is genuinely mixed on average costs, and any specific number I give you would be misleading because it depends heavily on your transaction volume, which card brands were affected, whether you were compliant at the time, and your processor's specific contract terms. What I can tell you is that the cost structure typically includes per-card replacement fees (assessed by the card brands), forensic investigation costs (which you pay for), potential fines from your processor, and in some cases legal liability from affected cardholders.
 
-For a small business processing a moderate volume of transactions, a breach can easily run into the tens of thousands of dollars. The restaurant owner I mentioned at the start wasn't a high-volume operation. He ran two locations. That didn't protect him.
+For a small business processing a moderate volume of transactions, a breach can easily run into the tens of thousands of dollars. Size does not protect you. Say a business runs two locations with modest sales. Replacement fees are assessed per card, and forensic investigation costs are a flat burden regardless of volume, so even a low-volume operation can face a bill it cannot absorb.
 
 Cyber liability insurance can cover some of this. Not all carriers cover PCI-related fines specifically, so if you're shopping policies, ask directly whether PCI assessments are covered. It's a worth-having conversation with your broker.
 
@@ -83,7 +83,7 @@ If you're feeling overwhelmed, here's the short version of what actually matters
 
 Use a fully hosted payment solution wherever possible, and keep card data off your own systems entirely. Segment your payment network from the rest of your business network (your IT person can set this up in an afternoon with a decent router). Complete your annual SAQ honestly, don't just click through. Inspect your card readers regularly for tampering (there's a photo-based inspection checklist from the PCI Council that's actually helpful). And train whoever handles payments on basic security hygiene.
 
-If you want to go deeper on the technical side, the PCI SSC's own published guidance documents are free on their website. For the business and compliance management side, [Evan Schuman's writing on compliance](https://www.amazon.com/s?k=PCI+compliance+small+business&tag=contentportfo-20) and resources like "PCI Compliance" by Branden Williams and Anton Chuvakin (available on Amazon, and the site may earn a commission from that link) are the most practically useful I've found.
+If you want to go deeper on the technical side, the PCI SSC's own published guidance documents are free on their website. For the business and compliance management side, [Evan Schuman's writing on compliance](https://www.amazon.com/s?k=PCI+compliance+small+business&tag=contentportfo-20) and resources like "PCI Compliance" by Branden Williams and Anton Chuvakin (available on Amazon, and the site may earn a commission from that link) are practical places to start.
 
 ---
 

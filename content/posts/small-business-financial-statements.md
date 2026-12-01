@@ -75,7 +75,7 @@ The [balance sheet](/reading-a-balance-sheet-basics/) doesn't cover a period of 
 
 **Owner's Equity** is the difference between the two. It represents your actual stake in the business. If you liquidated everything today and paid off all the debts, owner's equity is what you'd walk away with.
 
-Here's what I tell people who feel confused by the balance sheet: it's a measure of solvency. If your liabilities are growing faster than your assets, that's a warning sign worth taking seriously. If your equity is growing over time, that's a sign the business is building real value.
+If the balance sheet feels confusing, start with one idea: it measures solvency, meaning whether the business owns more than it owes. If your liabilities are growing faster than your assets, that's a warning sign worth taking seriously. If your equity is growing over time, that's a sign the business is building real value. To check, compare total assets, total liabilities, and owner's equity at the end of each month and note which direction each one is moving.
 
 A healthy balance sheet is also what lenders look at when you apply for a loan. The Consumer Financial Protection Bureau's small business resources note that lenders commonly evaluate a business's overall financial position, not just revenue, when assessing creditworthiness. A strong balance sheet gives you options. A weak one limits them.
 

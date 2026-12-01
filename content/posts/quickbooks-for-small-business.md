@@ -26,13 +26,13 @@ faqs:
     a: "You can export your data as a file before canceling, but access to the live software ends. Intuit gives you a read-only period of about one year for Online accounts after cancellation. Don't assume your data is portable forever; export it before you close the account."
 ---
 
-Most of the QuickBooks advice out there reads like it was written by someone who demoed the software once and called it research. Let me give you the version you'd get if you sat down with me for an hour.
+Most of the QuickBooks advice out there reads like it was written by someone who demoed the software once and called it research. This guide covers the decisions that matter most: which plan to buy, how to set up your accounts, and which habits keep your books accurate.
 
 QuickBooks is a tool that works well when it fits your needs and poorly when it doesn't. Business owners sometimes pay for unused features, set up their chart of accounts carelessly so books become unreliable by month three, and find their "profit" doesn't match their bank balance. Most of that is avoidable with a little upfront clarity.
 
 ## Which Version You Actually Need
 
-Here's where I'd start, because the upsell pressure from Intuit is real and relentless.
+Start with the plan decision, because the upsell pressure from Intuit is real and relentless.
 
 As of July 2026, QuickBooks offers four main tiers for small businesses. The pricing has crept up significantly over the past few years, so lock these down before you buy:
 
@@ -81,7 +81,7 @@ The Profit and Loss report is table stakes. But the ones that change how owners 
 - Profit and Loss by Class (Plus tier): profit margin by service line, location, or department
 - Cash Flow Statement: the report most owners ignore until they're in trouble
 
-Run the cash flow statement monthly. Your profit number can look fine while you're running out of cash, because profit is an accounting concept and cash is what pays your rent. This is the most common misunderstanding I encounter, and the SBA's own resources on cash flow management back this up.
+Run the cash flow statement monthly. Your profit number can look fine while you're running out of cash, because profit is an accounting concept and cash is what pays your rent. This is one of the most common misunderstandings in small business finance. For example, if you invoice $20,000 in March but your customers don't pay until May, March shows a profit while your bank balance may not cover rent. The SBA's own resources on cash flow management back this up.
 
 **Payroll Integration**
 
@@ -91,7 +91,7 @@ QuickBooks Payroll is a separate add-on, currently ranging from about $45 to $12
 
 Desktop still exists, and some accountants still swear by it for manufacturing or job-costing scenarios. But for the vast majority of small businesses reading this article? Go with Online.
 
-The real-time access, the bank feed connections, the accountant collaboration features: these aren't gimmicks. When I need to review a client's books remotely, not having to wait for a backup file emailed to me saves hours per quarter.
+The real-time access, the bank feed connections, the accountant collaboration features: these aren't gimmicks. With Online, your accountant can review your books remotely at any time, so nobody has to wait for a backup file to be emailed back and forth, which saves hours per quarter.
 
 Desktop is harder to mess up if you're going it alone, I'll grant that. But the industry has moved to Online, your future bookkeeper or CPA will expect Online, and Intuit's own product development is concentrated there.
 

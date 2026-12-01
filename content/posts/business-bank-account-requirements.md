@@ -101,7 +101,7 @@ Many banks advertise "free" business checking but charge per-transaction fees on
 
 Cash-intensive businesses should specifically ask about cash deposit limits and fees per $1,000 deposited. Some banks charge 25 to 35 cents per $100 in cash, which can quietly cost hundreds per month.
 
-For businesses without cash, online-first banks have gotten remarkably good. [Mercury and Relay](/best-business-checking-account-for-llc-no-monthly-fee/) both offer free business checking with solid integrations to QuickBooks and other accounting tools. I've recommended them to early-stage clients who want clean financial systems without big-bank overhead.
+For businesses without cash, online-first banks have gotten remarkably good. [Mercury and Relay](/best-business-checking-account-for-llc-no-monthly-fee/) both offer free business checking with solid integrations to QuickBooks and other accounting tools. They suit early-stage businesses that want clean financial systems without big-bank overhead. Before choosing one, confirm that it connects to your accounting software, that it can handle the ACH and wire transfers you expect to use, and that it has a plan for any cash deposits you may need later.
 
 ---
 

@@ -22,13 +22,13 @@ faqs:
  - q: "What happens to my HELOC if my home value drops?"
    a: "Lenders can freeze or reduce your line if your home value falls enough to push your loan-to-value ratio above their threshold. This happened to a lot of business owners in 2008-2009 who were mid-draw when lenders pulled lines with little warning. It's a real risk, not a theoretical one."
  - q: "Is a HELOC better than an SBA loan for small business funding?"
-   a: "Depends entirely on your situation. SBA loans often have longer terms and don't put your home at direct risk in the same immediate way, but they're slower, require more documentation, and aren't accessible to brand-new businesses. A HELOC is faster and more flexible but carries personal collateral risk. Many business owners I've worked with use both at different stages, and the SBA's own website has a solid loan comparison tool worth checking before you decide."
+   a: "Depends entirely on your situation. SBA loans often have longer terms and don't put your home at direct risk in the same immediate way, but they're slower, require more documentation, and aren't accessible to brand-new businesses. A HELOC is faster and more flexible but carries personal collateral risk. Many business owners use both at different stages, for example a HELOC to get started and an SBA loan once the business has a revenue history, and the SBA's own website has a solid loan comparison tool worth checking before you decide."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most small business owners I talk to have never seriously considered the equity in their home as a funding source. They think of HELOCs as something you use to remodel a kitchen. I'll be honest: I used to think the same thing, until I watched a client of mine use a $120,000 HELOC to fund her first year of inventory and working capital for a retail business that's now doing over $800K annually. That reframed the whole question for me.
+Most small business owners never seriously consider the equity in their home as a funding source. They think of HELOCs as something you use to remodel a kitchen. But the same line of credit can pay for inventory and working capital. Say a retail startup owner draws $120,000 (a hypothetical example) to stock shelves and cover the first year of operating costs. That kind of use is why the question deserves a serious look.
 
-So I went deep on this. I talked to lenders, reviewed the SBA's own guidance on alternative funding structures, and looked hard at where HELOCs make sense for business owners and where they're genuinely dangerous. Here's what I found.
+This guide looks at where HELOCs make sense for business owners and where they're genuinely dangerous. Before you decide, compare lender terms, read the SBA's guidance on loan options, and weigh the risks covered below.
 
 ## What You're Actually Doing When You Use a HELOC for Business
 
@@ -38,7 +38,7 @@ When you use that line for business purposes, you're doing something that's conc
 
 That's not a reason to avoid it. It's a reason to think carefully.
 
-What surprised me was how often this structure actually makes more sense than a traditional business loan, especially for early-stage companies. A brand-new LLC with no revenue history can't get an [SBA 7(a) loan](/sba-7a-loan-explained/). It usually can't get a business line of credit either. But if the owner has $200,000 in home equity and a solid personal credit score, a HELOC is accessible in a way that most business financing simply isn't.
+This structure often makes more sense than a traditional business loan, especially for early-stage companies. A brand-new LLC with no revenue history can't get an [SBA 7(a) loan](/sba-7a-loan-explained/). It usually can't get a business line of credit either. But if the owner has $200,000 in home equity and a solid personal credit score, a HELOC is accessible in a way that most business financing simply isn't.
 
 ## The Rate Advantage Is Real (But Variable)
 
@@ -71,7 +71,7 @@ It gets risky when you're using it to fund a business that has no defined path t
 
 The Consumer Financial Protection Bureau's small business resources are worth reading before you commit, particularly around understanding adjustable rate products and what happens during the repayment phase if business income drops.
 
-A book I've recommended to several clients is [Profit First by Mike Michalowicz](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X?tag=contentportfo-20) (affiliate link, the site may earn a small commission). Not because it's specifically about HELOC funding, but because the cash management discipline it builds is exactly what you need if you're using a personal credit line to run a business. If you don't have that discipline before you open the line, you're going to use it like an ATM.
+One book worth reading is [Profit First by Mike Michalowicz](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X?tag=contentportfo-20) (affiliate link, the site may earn a small commission). It isn't specifically about HELOC funding, but the cash management discipline it teaches is exactly what you need if you're using a personal credit line to run a business. If you don't have that discipline before you open the line, you're likely to use it like an ATM. A simple test: can you name a repayment source and a monthly cap on draws before the first one?
 
 ## Keeping the Books Straight
 

@@ -35,7 +35,7 @@ Accounts receivable (AR) is the total amount of money customers owe you for good
 
 The core problem: timing. You've done the work and incurred the costs. You've paid your employees, your vendors, maybe your own overhead. But your client is sitting on a 30, 60, or 90-day payment window, and that gap is being funded entirely by you. You're essentially acting as a short-term lender to every single one of your customers.
 
-For product-based businesses, this is obvious. Service businesses often underestimate how brutal this can be. A consulting firm, marketing agency, contractor, or staffing company carries enormous AR balances relative to revenue. I worked with a 12-person marketing agency that had over $200,000 sitting in unpaid invoices at any given time. They looked successful on paper and were chronically broke in practice.
+For product-based businesses, this is obvious. Service businesses often underestimate how brutal this can be. A consulting firm, marketing agency, contractor, or staffing company carries enormous AR balances relative to revenue. For example, say a 12-person marketing agency bills $100,000 a month on Net 60 terms. At any given time it has roughly two months of work, about $200,000, sitting in unpaid invoices. On paper it looks successful, yet it may be chronically short on cash because payroll and vendors still have to be paid every month. To see whether you are in the same position, compare your total open invoices to your monthly revenue. If the balance is more than about two months of billings, your cash is tied up in receivables.
 
 The metric you want to track obsessively is Days Sales Outstanding, or DSO. It measures the average number of days it takes you to collect payment after a sale:
 

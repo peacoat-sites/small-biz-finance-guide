@@ -44,7 +44,7 @@ But here's what that transition didn't change: the DUNS number still matters eno
 
 Your D&B profile and DUNS number are the foundation of your Dun & Bradstreet [business credit file](/business-credit-building-tips/). Suppliers, lenders, and corporate clients use D&B's database to check on businesses before extending credit terms or entering contracts. Net-30 accounts, vendor credit lines, corporate purchasing agreements, some bank products. All of these may pull your D&B profile.
 
-I've seen small manufacturers lose net-60 payment terms with a major supplier because they had no D&B profile at all. The supplier's credit department ran the check, found nothing, and defaulted to "cash in advance." That's not a hypothetical. That cost the business real cash flow.
+A missing D&B profile can cost a small manufacturer its payment terms. Say a manufacturer asks a major supplier for net-60 terms. The supplier's credit department runs a D&B check, finds no file, and defaults to "cash in advance." The business then has to pay up front for materials it used to pay for two months later, which squeezes cash flow. Before you ask any supplier for credit terms, search D&B for your business and confirm a profile exists.
 
 A few concrete examples of where a DUNS number still comes up:
 
@@ -52,7 +52,7 @@ Scenario: A new LLC in Atlanta, two years old, wants to open a wholesale account
 
 Scenario: A consulting firm applies for a private foundation grant. The grant application requires a DUNS number as part of the nonprofit verification process (this was still common with many foundations even after the federal transition). Action taken: Firm already had a DUNS from prior vendor relationships. Provided it immediately, application moved forward without delay. Competing applicants without a DUNS had to wait 2-4 weeks for registration to process. Result: Clean timing advantage, fully funded grant.
 
-The second example is one I see overlooked constantly. Nonprofit and private grant applications are a remaining home for DUNS requirements that doesn't get nearly enough attention.
+The second example is easy to overlook. Nonprofit and private grant applications are one of the remaining places DUNS requirements still show up, so check the application requirements of any foundation you plan to approach before the deadline gets close.
 
 ## Getting Your DUNS Number: The Actual Process
 

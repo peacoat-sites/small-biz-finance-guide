@@ -30,7 +30,7 @@ Section 179 is capped, flexible, and requires existing taxable income to work. Y
 
 Bonus depreciation has no annual dollar cap. It's applied automatically to all qualifying property unless you elect out, and unlike Section 179, it can push your federal taxable income below zero, creating a net operating loss that carries forward to offset up to 80% of future taxable income per year. That's a powerful tool if you expect higher income in coming years.
 
-What surprised me when I worked through this is how often business owners apply one when they should be using the other, or use both without thinking about the order. The IRS requires Section 179 to be applied first, before bonus depreciation. That sequencing matters a lot in practice.
+Business owners often apply one tool when they should be using the other, or use both without thinking about the order. The IRS requires Section 179 to be applied first, before bonus depreciation. That sequencing matters a lot in practice. Before you finalize a purchase, ask your tax preparer two questions: how much Section 179 do you want to claim on each asset, and is bonus depreciation meant to cover the remainder? Settling both up front keeps you from creating a loss you did not plan for or leaving a deduction unused.
 
 ## When Section 179 Should Come First
 

@@ -23,7 +23,7 @@ faqs:
     a: "Yes. Formation filing fees are startup or organizational costs (generally deductible up to $5,000 in year one if your total startup costs stay under $50,000, amortized beyond that), and annual report fees and franchise taxes are ordinary deductible business expenses."
 ---
 
-Clients ask me what an LLC costs, and the honest answer is that the filing fee is the least interesting number on the page. Kentucky will form your LLC for $40. Massachusetts wants $500. But the fee you pay once matters far less than the fee you pay every year, forever, which ranges from nothing at all to California's $800 franchise tax. So this table shows all three numbers for every state: the filing fee, the ongoing fee, and the total you will actually send the state across your first five years.
+When you price an LLC, the filing fee is the least interesting number on the page. Kentucky will form your LLC for $40. Massachusetts wants $500. But the fee you pay once matters far less than the fee you pay every year, forever, which ranges from nothing at all to California's $800 franchise tax. So this table shows all three numbers for every state: the filing fee, the ongoing fee, and the total you will actually send the state across your first five years.
 
 {{< datatable "llc_costs" >}}
 
@@ -31,11 +31,11 @@ Clients ask me what an LLC costs, and the honest answer is that the filing fee i
 
 Sorted by five-year total, the spread is stark: Missouri, New Mexico, Mississippi, and Arizona keep an LLC alive for about $50 total, while California costs $4,110, Massachusetts $3,000, Nevada $2,175, Delaware $2,110, and Tennessee $1,800 at the minimum. That is an 80x difference for the identical legal wrapper.
 
-Two things the totals deliberately exclude, because they depend on choices you make: registered agent service (free if you list yourself, which most single-member LLCs safely can, or $100 to $150 a year hired) and income taxes, which follow where you earn, not where you file. Which leads to the mistake I see most.
+Two things the totals deliberately exclude, because they depend on choices you make: registered agent service (free if you list yourself, which most single-member LLCs safely can, or $100 to $150 a year hired) and income taxes, which follow where you earn, not where you file. That distinction is behind the most common formation mistake.
 
 ## The out-of-state LLC trap
 
-At least once a quarter someone tells me they are forming in Wyoming or Delaware "for the fees" or "for privacy" while living and working somewhere else. Here is what actually happens: your home state considers you to be doing business where you physically operate, so you must register the out-of-state LLC there as a foreign LLC. Foreign registration usually costs as much as forming domestically, and then you pay both states' annual fees for the life of the company. A Californian with a Wyoming LLC pays Wyoming $60 a year for nothing, because California still collects its $800.
+Many owners consider forming in Wyoming or Delaware "for the fees" or "for privacy" while living and working somewhere else. Here is what actually happens: your home state considers you to be doing business where you physically operate, so you must register the out-of-state LLC there as a foreign LLC. Foreign registration usually costs as much as forming domestically, and then you pay both states' annual fees for the life of the company. A Californian with a Wyoming LLC pays Wyoming $60 a year for nothing, because California still collects its $800.
 
 The exceptions are narrow: businesses genuinely operating in multiple states, real estate held in the property's state, and startups raising institutional money (investors do prefer Delaware, but they prefer Delaware corporations, not LLCs). If none of those describe you, form at home. Our [LLC versus sole proprietorship comparison](/llc-vs-sole-proprietorship-taxes/) covers whether you need the LLC at all, and the [business structure comparison tool](/business-structure-comparison/) puts the options side by side.
 
@@ -52,7 +52,7 @@ The table's "watch out for" column flags the traps, but a few deserve a sentence
 
 State fees are usually under 10% of what it costs to get a business running; the rest is equipment, inventory, insurance, and working capital. Once the LLC exists, the decisions that actually move your tax bill are [how you pay yourself](/how-to-pay-yourself-from-an-llc/) and whether an S corp election makes sense, which our LLC versus S corp breakdown walks through with real numbers.
 
-Fees in this table change when legislatures meet, usually in small increments and usually upward. I verify the full table against Secretary of State fee schedules when states publish changes, and the note at the top of the table carries the as-of date.
+Fees in this table change when legislatures meet, usually in small increments and usually upward. The table is checked against Secretary of State fee schedules when states publish changes, and the note at the top of the table carries the as-of date. Before you file, confirm the current amount on your state's own fee schedule.
 
 ## Sources
 

@@ -91,7 +91,7 @@ For key person: there's no universal formula, but one common approach is to esti
 
 A second worked example: A 38-year-old founder draws $180,000 annually, owns 60% of a $3 million business, and has a key employee who generates roughly $400K in annual revenue. Rough coverage needs: $1.8M personal term + $1.8M to fund the buy-sell on her 60% stake + $750K key person policy on the revenue-producing employee. Total: $4.35M in coverage across multiple policy types. That sounds like a lot until you realize the business itself is worth $3M and her family would inherit the liability.
 
-## Common Mistakes I See Over and Over
+## The Most Common Mistakes
 
 Not updating beneficiary designations after a divorce or business restructuring. Policies pay whoever is named on the form, not whoever you intended.
 

@@ -14,7 +14,7 @@ slug: "business-credit-building-tips"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most business owners I talk to find out they have no business credit the hard way. They go to apply for a line of credit, or try to get better payment terms with a supplier, and someone on the other end of the phone tells them their business "has no credit profile." That moment is frustrating and a little embarrassing, and it's completely unnecessary, because building business credit isn't complicated. It just requires doing a handful of unglamorous things in the right order.
+Many business owners find out they have no business credit the hard way. They go to apply for a line of credit, or try to get better payment terms with a supplier, and someone on the other end of the phone tells them their business "has no credit profile." That moment is frustrating and a little embarrassing, and it's completely unnecessary, because building business credit isn't complicated. It just requires doing a handful of unglamorous things in the right order.
 
 You might be wondering whether any of this actually matters if your business is profitable and you've been getting by fine. Fair question. Here's my honest answer: it matters a lot once it matters. Business credit determines whether you can get funding without personally guaranteeing everything, whether you pay deposit premiums with vendors, and whether a bank will even look at you during a rough quarter. Solid businesses can get caught flat-footed when the owner hasn't separated their financial identity from the company's, making it harder to secure funding or weather rough quarters.
 
@@ -36,7 +36,7 @@ Get your EIN from the IRS if you haven't already. The [IRS small business tax ce
 
 ## Start With Vendors Who Report to Commercial Bureaus
 
-Here's what I tell people when they're starting from zero: don't go straight to a bank. Go to your vendors.
+If you're starting from zero, don't go straight to a bank. Go to your vendors.
 
 Certain business suppliers offer what's called "net 30" accounts. You buy supplies or products, and you have 30 days to pay. When you pay, they report your payment history to the commercial credit bureaus. This is the quietest, least-risky way to start building a credit file.
 

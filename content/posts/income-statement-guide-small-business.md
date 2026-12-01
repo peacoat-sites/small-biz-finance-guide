@@ -62,7 +62,7 @@ What's left. This is the bottom line, the number everyone references when they a
 
 ## How to Read Your Income Statement for Real Insights
 
-Generating a P&L in QuickBooks or Wave takes about 30 seconds. Understanding what it's telling you takes more effort. Here's how I teach clients to actually read the thing.
+Generating a P&L in QuickBooks or Wave takes about 30 seconds. Understanding what it's telling you takes more effort. Here's a practical way to read the thing.
 
 **Compare periods, not just snapshots.** A single income statement is interesting. Three quarters of income statements side by side tell a story. Are your revenues trending up? Are your operating expenses growing faster than your revenue? That's a warning sign. Is your gross margin tightening even as revenue grows? That could indicate a pricing problem or rising supplier costs.
 

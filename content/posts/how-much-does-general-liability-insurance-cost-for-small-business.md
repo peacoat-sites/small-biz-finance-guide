@@ -25,9 +25,9 @@ author_title: "Business Lending"
 author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most small business owners I talk to walk in with a number already locked in their head: "I've heard it's like $500 a year, maybe $1,000 tops." Here's the problem. That assumption doesn't always sink you. But it does often enough that when reality hits, it hits hard.
+Many small business owners start with a number already locked in their head: "I've heard it's like $500 a year, maybe $1,000 tops." Here's the problem. That assumption doesn't always sink you. But it does often enough that when reality hits, it hits hard.
 
-General liability insurance is one of those topics where the internet cranks out "average cost" articles giving you a number ($500 to $1,500 per year, always that one) and then tells you almost nothing useful about where your actual business lands. So I went deeper. Got real quotes across industries, talked to business owners who'd actually filed claims, tried to reverse-engineer what the pricing logic actually is. What struck me was how much variation exists even within the same industry, based on factors most owners don't think about until they're already filling out the application.
+General liability insurance is one of those topics where the internet cranks out "average cost" articles giving you a number ($500 to $1,500 per year, always that one) and then tells you almost nothing useful about where your actual business lands. The more useful question is what drives the price. Premiums can vary a lot even within the same industry, based on factors most owners don't think about until they're already filling out the application.
 
 Let me give you the real picture.
 
@@ -58,7 +58,7 @@ These aren't guarantees. I'd be doing you a disservice to pretend they are. What
 
 ## The Variables That Drive Your Number
 
-Here's what I found when I got into the actual underwriting logic: insurers aren't just pricing your industry. They're pricing a profile. That profile comes from several inputs that interact in ways that aren't always obvious.
+Here's how the underwriting logic works: insurers aren't just pricing your industry. They're pricing a profile. That profile comes from several inputs that interact in ways that aren't always obvious.
 
 **Revenue.** Most people don't expect this one. GL policies are priced partly on your annual revenue because the insurer's thinking is that more revenue means more activity, more clients, more exposure. A freelancer doing $60K a year pays less than one doing $400K, even if the work is identical. Growing fast? Expect your premium to grow with it.
 
@@ -72,7 +72,7 @@ Here's what I found when I got into the actual underwriting logic: insurers aren
 
 **Deductible.** GL policies don't always have traditional deductibles the way health insurance does, but some structures (especially for higher-volume claims risks) include them. Worth asking about.
 
-What surprised me is how much "where you work" matters. Two interior designers with the same revenue might have wildly different premiums depending on whether one goes on-site to client homes regularly and the other works remotely doing digital mood boards.
+"Where you work" matters more than most owners expect. Two interior designers with the same revenue might have wildly different premiums depending on whether one goes on-site to client homes regularly and the other works remotely doing digital mood boards.
 
 ## How Insurers Actually Decide What to Charge You
 
@@ -98,7 +98,7 @@ Business Owner's Policies (BOPs) bundle GL with commercial property insurance an
 
 The [U.S. Small Business Administration](https://www.sba.gov/) has a general overview of business insurance types. Read it before talking to anyone trying to sell you something. It gives you a baseline.
 
-One specific recommendation: get at least three quotes before you buy anything. The spread can be significant. I've seen businesses quoted $1,100 from one carrier and $680 for comparable coverage from another. Same limits, similar exclusions, meaningfully different price.
+One specific recommendation: get at least three quotes before you buy anything. The spread can be significant. For example, one carrier might quote $1,100 while another quotes $680 for comparable coverage (hypothetical numbers). Compare limits and exclusions line by line, because the same limits and similar exclusions can still come with a meaningfully different price.
 
 ## The Coverage Gaps That Come Back to Bite People
 
@@ -112,7 +112,7 @@ It won't cover your employees' injuries. That's workers' compensation, which is 
 
 Cyber incidents are excluded. Data breach, ransomware, a client's data exposed. None of that falls under GL. Cyber liability is its own product.
 
-I flag these not to talk you into buying four policies at once. I've just seen business owners skip the add-ons thinking GL was all-in coverage, then face a situation where they're not protected in the specific way they needed. Figure out which gaps are real risks for your business.
+The point of listing these gaps isn't to talk you into buying four policies at once. It's that owners who skip the add-ons because they assume GL is all-in coverage can end up unprotected in the specific way they needed. Figure out which gaps are real risks for your business.
 
 ---
 

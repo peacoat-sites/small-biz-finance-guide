@@ -25,11 +25,11 @@ author_title: "Financial Systems"
 author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-Most small business owners I talk to don't think about cyber liability insurance until after something goes wrong. A client's credit card data gets lifted. A ransomware attack freezes the booking system for a week. An employee clicks a phishing email and suddenly the payroll account is drained. By then, it's too late to buy the policy you wish you'd had.
+Most small business owners don't think about cyber liability insurance until after something goes wrong. A client's credit card data gets lifted. A ransomware attack freezes the booking system for a week. An employee clicks a phishing email and suddenly the payroll account is drained. By then, it's too late to buy the policy you wish you'd had.
 
 So let's talk about this before you're in that chair.
 
-Cyber liability insurance covers your business when a data breach, cyberattack, or digital security failure causes financial damage, to you, to your customers, or both. It's not the same as your general liability policy, and it's not bundled into your BOP (business owner's policy) by default, even though a lot of people assume it is. That assumption has cost businesses I know real money.
+Cyber liability insurance covers your business when a data breach, cyberattack, or digital security failure causes financial damage, to you, to your customers, or both. It's not the same as your general liability policy, and it's not bundled into your BOP (business owner's policy) by default, even though a lot of people assume it is. That assumption can leave a business paying for a breach entirely out of pocket, so ask your agent in writing whether your current policies exclude cyber losses.
 
 <div class="value-module">
   <div class="vm-head">Cyber Policy Coverage Comparison Matrix</div>
@@ -42,7 +42,7 @@ Cyber liability insurance covers your business when a data breach, cyberattack, 
 
 ## What it actually covers (and what it doesn't)
 
-Here's what I tell people when they're first looking at these policies: the coverage splits into two buckets.
+When you first look at these policies, it helps to know the coverage splits into two buckets.
 
 First-party coverage goes directly to you when your business takes the hit. The cost of notifying customers after a breach (which can run $5 to $10 per person if you've got a decent-sized list). Forensic investigation to figure out how the attack happened. Data recovery. Business interruption losses while your systems are down. Sometimes even the ransom payment itself if you've been hit with ransomware. That last one's increasingly common, and I want to be honest: paying a ransom doesn't guarantee you get your data back, and some insurers are starting to add restrictions, so read the fine print carefully.
 
@@ -54,7 +54,7 @@ What won't it cover? Employee theft (that's a crime/fidelity bond situation). Ph
 
 For most small businesses with fewer than 50 employees and no massive customer data footprint, you're looking at $500 to $2,000 a year for a decent policy. Some simpler operations can get in around $400. If you're in healthcare, financial services, or holding sensitive personal data at scale, you'll push north of $3,000 to $5,000 or more. At that point you really need a broker who specializes in this.
 
-Is it worth it? The average data breach cost for a small business has run into the tens of thousands of dollars in recent years. That's before you even count lost customers or reputational damage. I know a boutique accounting firm, eight people, solid little practice, that got hit with ransomware and spent about $60,000 total across recovery costs, downtime, and client notification. They had general liability coverage. No cyber policy. They paid every penny out of pocket.
+Is it worth it? The average data breach cost for a small business has run into the tens of thousands of dollars in recent years. That's before you even count lost customers or reputational damage. Picture a hypothetical eight-person accounting firm hit with ransomware. Say it spends $60,000 across recovery costs, downtime, and client notification. If it carries general liability coverage but no cyber policy, it pays every penny out of pocket. That figure is only an example, but the gap is real, so compare your likely recovery costs to the annual premium before you decide.
 
 People argue they're "too small to be a target." That's not how it works anymore. Automated attacks don't discriminate by business size. You might be small, but you're connected to larger clients, and attackers know it.
 

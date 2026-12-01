@@ -73,7 +73,7 @@ That's not me cheerleading for PO financing. It's genuinely expensive, and you s
 
 The [U.S. Small Business Administration](https://www.sba.gov/) also maintains resources on working capital options that are worth reviewing before you commit to any financing structure, particularly if you're looking at a recurring need rather than a one-off order.
 
-If you want to build a stronger foundation for understanding trade finance and cash flow management, Mike Michalowicz's *Profit First* (available on [Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X), and yes, the site may earn a small commission) isn't specifically about PO financing, but it changed how I think about margin discipline, which is the whole ballgame here.
+If you want to build a stronger foundation for understanding trade finance and cash flow management, Mike Michalowicz's *Profit First* (available on [Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X), and yes, the site may earn a small commission) isn't specifically about PO financing, but it focuses on margin discipline, which is the whole ballgame here. Before you take on any financed order, check that your gross profit on the deal clears the financing cost with room to spare.
 
 ## Sources & References
 

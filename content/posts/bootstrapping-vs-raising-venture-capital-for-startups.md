@@ -18,7 +18,7 @@ faqs:
  - q: "What's a realistic amount to raise for a first-time founder?"
    a: "Pre-seed rounds today typically run between $250,000 and $1.5 million, depending heavily on your sector, location, and whether you have a working product. Seed rounds are usually $1 million to $4 million. These numbers move with market conditions, so treat them as rough guides rather than targets. I'd strongly recommend talking to a startup-experienced attorney before accepting any term sheet."
  - q: "Does bootstrapping mean I can never raise money later?"
-   a: "Not at all. Some of the most successful fundraises I've seen happened after founders had two or three years of organic growth to show. Coming to an investor with real revenue data and a proven model is genuinely advantageous. You're not closing a door by bootstrapping early."
+   a: "Not at all. Fundraises often go better after a founder has two or three years of organic growth to show. Coming to an investor with real revenue data and a proven model is genuinely advantageous, because the investor is pricing less risk. You're not closing a door by bootstrapping early."
  - q: "Should I talk to a CPA before deciding?"
    a: "Yes, actually, more than most founders expect to. The structure of how you take in investment, whether that's debt, equity, convertible notes, or SAFE agreements, has meaningful tax and legal implications. This is one area where spending $500 to $1,000 on a CPA and a startup attorney is easily worth it."
  - q: "What if I need money now but don't want to give up equity?"
@@ -27,9 +27,9 @@ lastmod: 2026-07-08
 ---
 Most people come to this question already leaning one way. Either they've watched too many TechCrunch headlines and think raising a seed round is what makes you a "real" startup, or they've heard some version of "control your destiny" so many times that bootstrapping feels like the only honorable path. Neither instinct is wrong, exactly. But both miss the actual question, which is: what does *your* business need, and what are you genuinely willing to trade?
 
-I've sat across from founders at every stage of this decision. Some were two weeks from launching. Some had already taken a meeting with a VC and were rattled by what they'd heard. The ones who made the best choice weren't necessarily the smartest people in the room. They were the ones who understood the real tradeoffs before committing.
+Founders face this decision at every stage. Some are two weeks from launching. Some have already taken a meeting with a VC and are rattled by what they heard. The ones who make the best choice aren't necessarily the smartest people in the room. They understand the real tradeoffs before committing.
 
-Let me try to give you what I'd give them.
+Here is a plain account of those tradeoffs, so you can weigh them before you commit.
 
 ## What you're actually choosing between
 
@@ -45,7 +45,7 @@ I'll be direct: for the majority of small businesses, bootstrapping is the right
 
 The real advantage of bootstrapping isn't "control," even though that gets all the press. The real advantage is that it forces you to build something people will actually pay for right now. You can't survive on narrative. Revenue discipline gets baked into the culture early, and that tends to build more durable businesses.
 
-I have a client who runs a B2B SaaS company for trade contractors. She launched in 2021, took no outside money, and today she has 22 employees and comfortable margins. She's never once had to justify her roadmap to a board. She runs the business to serve her customers and her team. That's not a small thing.
+Picture a hypothetical B2B SaaS company that serves trade contractors. The founder launches in 2021, takes no outside money, and grows through customer revenue. Years later she has a sizable team and comfortable margins, and she never has to justify her roadmap to a board. She runs the business to serve her customers and her team. That's not a small thing.
 
 Bootstrapping also keeps your options open in ways people underestimate. You can sell at a number that actually makes you wealthy without needing to return a $50 million fund first. You can slow down if life demands it. You can pivot without a consensus vote.
 
@@ -71,7 +71,7 @@ Fundraising takes longer than you think. A real seed round, done properly, can c
 
 The psychological pressure of raised capital is different from the pressure of a tight budget. Both are real. But founders who've raised often describe a specific kind of anxiety that comes from knowing people gave you money on the basis of a vision you now have to execute. Some people are energized by that. Others find it quietly paralyzing.
 
-For anyone doing serious research on this decision, Mike Moyer's *Slicing Pie* (available [on Amazon](https://www.amazon.com/Slicing-Pie-Company-Bootstrapped-Business/dp/0615796257)) is the most honest treatment I've found of how equity should actually work in early-stage companies, bootstrapped or funded.
+For anyone doing serious research on this decision, Mike Moyer's *Slicing Pie* (available [on Amazon](https://www.amazon.com/Slicing-Pie-Company-Bootstrapped-Business/dp/0615796257)) is a widely read treatment of how equity should actually work in early-stage companies, bootstrapped or funded.
 
 ## Which one is actually right for you
 

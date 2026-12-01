@@ -25,7 +25,7 @@ author_title: "Business Lending"
 author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most small business owners I work with are leaving somewhere between $5,000 and $30,000 a year in tax deductions on the table. Not because they're doing anything wrong. Because nobody told them the Solo 401(k) existed.
+Many self-employed business owners leave thousands of dollars a year in tax deductions unused. Not because they're doing anything wrong, but because nobody told them the Solo 401(k) existed.
 
 A common mistake among self-employed consultants, freelancers, and single-member LLC owners is stashing money into a regular IRA without realizing they qualify for much higher contribution limits. Many don't discover until tax planning time that their limit was $7,000 when it could have been $66,000. Let's make sure you're not in that room.
 
@@ -72,11 +72,11 @@ If your spouse works in the business (even part-time, as long as they earn W-2 o
 
 ## What Most People Get Wrong
 
-A few things I see come up constantly.
+A few mistakes come up again and again with Solo 401(k) plans.
 
 People confuse net self-employment income with gross revenue. Your profit-sharing contribution is based on net earned income, after expenses and after the deductible portion of self-employment tax. The exact calculation is a little circular mathematically, and most tax software handles it automatically, but if you're trying to figure out your max contribution on a napkin, know that 25% of net compensation doesn't mean 25% of your top-line revenue.
 
-People also wait too long. I can't count how many people have called me in January wanting to open a Solo 401(k) for last year. The plan had to be established by December 31. You can still make the contributions for that year (until your filing deadline), but only if the plan was already open. Set a calendar reminder for November.
+People also wait too long. A common scenario is a business owner who decides in January that they want to open a Solo 401(k) for the prior year. By then it is too late, because the plan had to be established by December 31. You can still make the contributions for that year (until your filing deadline), but only if the plan was already open. Set a calendar reminder for November.
 
 Finally, people assume they need a lot of money to bother. You don't. Even if you can only contribute $5,000 or $10,000 in year one, establishing the plan costs nothing at Fidelity or Schwab, and the flexibility to contribute more in better years is worth having the account open.
 

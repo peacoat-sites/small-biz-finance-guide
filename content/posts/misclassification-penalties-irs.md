@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-A business owner I worked with a few years back got a letter from the IRS that made her physically ill. She'd been paying six contractors for three years. Good people, reliable work, no problems. Except the IRS decided two of them were actually employees, and suddenly she owed back payroll taxes, interest, and penalties that added up to more than she'd made in profit that entire year. She hadn't done anything she thought was wrong. That's the part that still sticks with me.
+Picture a business owner who has paid six contractors for three years. They are good people who do reliable work, and nothing has ever gone wrong. Then a letter arrives from the IRS saying two of them are actually employees. Suddenly the owner faces back payroll taxes, interest, and penalties that could add up to more than the business earned in profit in a single year. The owner did nothing they believed was wrong, and that is the danger. Good intentions and a clean working relationship do not protect you if the facts point to an employee.
 
 Worker misclassification is one of the most expensive accidental mistakes a small business can make, and the IRS has been actively increasing enforcement pressure on it. This isn't a niche compliance issue. It's a trap that catches genuinely well-meaning owners because the rules are legitimately confusing, and the penalties are severe in a way that feels disproportionate until you understand the logic behind them.
 

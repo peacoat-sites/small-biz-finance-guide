@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most service businesses I've worked with buy E&O insurance after something bad happens. A client claims a mistake cost them money, a lawyer sends a letter, and suddenly everyone's very interested in a policy they could have had for a few hundred dollars a year. I've sat across from enough business owners in that exact position to tell you: buying it after the fact isn't buying it at all.
+Many service businesses buy E&O insurance only after something bad happens. A client claims a mistake cost them money, a lawyer sends a letter, and suddenly the business owner is very interested in a policy that could have cost a few hundred dollars a year. Buying it after the fact isn't buying it at all. Claims-made policies generally exclude claims you already know about, so a policy bought after the letter arrives won't cover the problem that prompted it.
 
 Errors and omissions insurance, sometimes called professional liability insurance depending on who you're talking to, is the coverage that protects you when a client says your work, your advice, or your service caused them financial harm. Not physical harm (that's general liability's job). Financial harm. The stuff that comes with invoices and depositions attached.
 
@@ -53,7 +53,7 @@ A common pitfall is switching insurers mid-year without verifying that your new 
 
 ## Who Actually Needs It
 
-Honestly? More people than realize it. The traditional list includes accountants, lawyers, doctors, architects, engineers, and consultants. But the category has expanded significantly. As of June 2026, I'm regularly advising clients in marketing agencies, software development, real estate, HR consulting, financial advising, and even recruiting and staffing to carry it. If you give advice, produce work product, or manage a process on someone else's behalf, you have E&O exposure.
+More people than realize it. The traditional list includes accountants, lawyers, doctors, architects, engineers, and consultants. But the category has expanded significantly. As of June 2026, marketing agencies, software developers, real estate professionals, HR consultants, financial advisors, and even recruiting and staffing firms commonly carry it. If you give advice, produce work product, or manage a process on someone else's behalf, you have E&O exposure.
 
 **A freelance graphic designer, $1,800/year policy** → Client claimed a logo she delivered was too similar to an existing trademark, creating rebranding costs. The client demanded $40,000. The insurer settled for $22,000. Designer paid her deductible of $2,500 and moved on. Without coverage, she'd likely have paid out of pocket or spent more fighting it.
 
@@ -82,7 +82,7 @@ Five things that move your premium the most:
 2. **Contract size.** If you're managing $10 million engagements, insurers know the potential downside on a claim is massive.
 3. **Claims history.** One prior claim won't kill you, but it will raise your rate 20-40% in most cases.
 4. **Policy limits.** A $1 million per-claim / $2 million aggregate limit costs more than $500K / $1M.
-5. **Deductible.** Higher deductibles lower premiums. I generally tell clients to carry a deductible they can actually afford to pay without a crisis.
+5. **Deductible.** Higher deductibles lower premiums. Choose a deductible you could pay out of cash reserves without a crisis. For example, if a $5,000 deductible would force you onto a credit card, a $2,500 deductible is the safer choice even though the premium is higher.
 
 You might be wondering if you can self-insure by just having savings. Some very low-exposure businesses can, but I'd be careful with that logic. One determined client with a savvy attorney can wipe out years of premium savings in legal fees alone.
 
@@ -92,7 +92,7 @@ You might be wondering if you can self-insure by just having savings. Some very 
 
 Don't just Google "E&O insurance" and click the first ad. The market for this coverage has gotten more competitive, which is good, but the variation in policy language is real and it matters.
 
-Here's what I tell people when they're shopping:
+Here's what to check when you're shopping:
 
 Start with a broker who specializes in your industry. A generalist who sells home and auto on the side isn't going to know whether a "professional services" definition in a policy covers your specific work. Hiscox, Chubb, Hartford, and Travelers all write E&O, and there are specialty MGAs (Managing General Agents) for industries like tech and healthcare that often offer better-tailored coverage.
 

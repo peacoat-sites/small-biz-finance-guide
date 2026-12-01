@@ -80,7 +80,7 @@ If your personal credit score is below 680 or so, you may have a harder time get
 
 The [U.S. Small Business Administration](https://www.sba.gov/) has good plain-language guidance on building business credit from scratch, and [SCORE](https://www.score.org/) offers free mentorship sessions where you can walk through your specific credit situation with someone who's been in your shoes.
 
-## My Actual Recommendation
+## The Actual Recommendation
 
 Get a dedicated business card for your LLC as soon as the LLC is active. Don't wait until you have revenue. Don't use your personal card "just until things pick up." The Chase Ink Cash is a solid, no-annual-fee starting point with decent category bonuses on office supplies and internet/phone bills. If you're spending more and want bigger rewards, the Amex Business Gold earns well on the two categories where you spend most each month, automatically.
 

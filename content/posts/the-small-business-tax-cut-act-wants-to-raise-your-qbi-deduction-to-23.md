@@ -43,7 +43,7 @@ More than 90% of U.S. businesses are structured as pass-through entities, accord
 
 That reach is exactly why the NFIB moved quickly to endorse H.R. 8415 after its April 21 introduction. Their support, combined with the S Corporation Association and the SBE Council, gives the bill a coalition of organizations that have real lobbying presence on Capitol Hill. Co-sponsors include Reps. Steube, Tenney, Carey, Miller, Fischbach, and Blake Moore, which signals at least some bipartisan-adjacent credibility within House Republican ranks. That's not nothing, even if the bill hasn't moved to a committee vote.
 
-Here's what I tell people when they ask whether they should pay attention to a bill that isn't law yet: watch who's backing it, not just who introduced it. When established small business advocacy groups put their name on something this early in the process, it usually means they're working the phones behind the scenes too.
+When you're deciding whether to pay attention to a bill that isn't law yet, watch who's backing it, not just who introduced it. When established small business advocacy groups put their name on something this early in the process, it usually means they're working the phones behind the scenes too. A practical check: look at whether groups like the NFIB or the S Corporation Association have issued statements or listed the bill as a priority, and whether the sponsor list is growing over time.
 
 ## What This Means for Your Planning Right Now
 
@@ -55,7 +55,7 @@ If H.R. 8415 does pass and takes effect for 2027, the 3-point increase won't req
 
 On the question of 2027 planning specifically: keep this bill in your peripheral vision, not your windshield. Check in on it again in late 2026 when the pay-for conversation picks up. If you have a tax advisor, it's worth a 15-minute conversation before year-end about what a 23% rate would mean for your specific situation, particularly if your income is near a threshold or if you operate a specified service trade or business where QBI rules get more complicated.
 
-The broader picture here is actually encouraging. Whether or not this specific bill passes, the fact that the 20% deduction is now permanent represents a huge shift in planning certainty for pass-through owners. For years, advisors like me were telling clients to enjoy the deduction but not count on it. That caution is no longer necessary. What H.R. 8415 is asking is whether "permanent" can also mean "better," and as of right now, that's a live question.
+The broader picture here is actually encouraging. Whether or not this specific bill passes, the fact that the 20% deduction is now permanent represents a huge shift in planning certainty for pass-through owners. For years, the safe advice was to enjoy the deduction but not count on it, because it was set to expire after 2025. That caution is no longer necessary. What H.R. 8415 is asking is whether "permanent" can also mean "better," and as of right now, that's a live question.
 
 The answer won't come this week. But it may come sooner than most people expect. Stay informed, keep your books clean, and talk to a qualified tax professional before making any structural changes to your business based on legislation that hasn't crossed the finish line.
 

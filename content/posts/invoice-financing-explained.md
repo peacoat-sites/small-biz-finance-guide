@@ -45,7 +45,7 @@ What trips people up is the difference between the two main structures. In **[in
 
 For example, a business might think through this scenario the wrong way. It might assume factoring is "better" because larger companies use it. But if that business has four anchor clients it has serviced for years, the notice of assignment could make one of those clients nervous enough to call in directly asking whether the company is in financial trouble. Factoring may be the right tool for [cash flow](/how-to-improve-cash-flow-in-a-small-business/). It can be the wrong tool for a business where long-term client relationships depend on direct, uninterrupted billing.
 
-## The Real Cost: Let Me Show You the Numbers That Matter
+## The Real Cost: The Numbers That Matter
 
 This is where the common online descriptions of invoice financing fall short. You'll see fees quoted as "1% to 3% per invoice" and think, "that's not bad." It isn't bad for a 30-day invoice. It's a different conversation entirely for a 90-day invoice.
 

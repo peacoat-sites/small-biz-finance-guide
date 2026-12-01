@@ -14,7 +14,7 @@ slug: "the-new-2000-1099-threshold-what-small-businesses-must-do-now"
 affiliate_disclosure: true
 lastmod: 2026-07-07
 ---
-If you've been running your business for more than a few years, you probably have the $600 number burned into your brain. It's the threshold that triggered a 1099 form. It's what you've been tracking, what your bookkeeper flags, what your accounting software was set to catch. For most small business owners, it became automatic. So when I tell you that number changed on January 1, 2026, the first reaction is usually something between relief and mild panic. Relief because less paperwork. Panic because you're not entirely sure what you've changed, what you haven't, and whether you're quietly building a compliance problem for next January's filing season.
+If you've been running your business for more than a few years, you probably have the $600 number burned into your brain. It's the threshold that triggered a 1099 form. It's what you've been tracking, what your bookkeeper flags, what your accounting software was set to catch. For most small business owners, it became automatic. So when that number changes, as it did on January 1, 2026, the first reaction is usually something between relief and mild panic. Relief because less paperwork. Panic because you're not entirely sure what you've changed, what you haven't, and whether you're quietly building a compliance problem for next January's filing season.
 
 That's a fair place to be. Here's what you actually need to know.
 

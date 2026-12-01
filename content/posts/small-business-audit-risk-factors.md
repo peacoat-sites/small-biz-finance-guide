@@ -16,7 +16,7 @@ faqs:
  - q: "Does claiming a home office automatically trigger an audit?"
    a: "Not automatically, but it does increase scrutiny. The deduction has a reputation for abuse, so the IRS pays attention to it. The risk goes up if the space isn't used exclusively for business, or if the deduction represents an unusually large percentage of your revenue. Calculate it correctly, document the square footage, and you're in defensible shape."
  - q: "How far back can the IRS audit my small business?"
-   a: "Generally, three years from the filing date. That extends to six years if the IRS believes you underreported income by more than 25%. There's no time limit if fraud is suspected. This is why I tell clients to keep business records for at least seven years, not three."
+   a: "Generally, three years from the filing date. That extends to six years if the IRS believes you underreported income by more than 25%. There's no time limit if fraud is suspected. This is why keeping business records for at least seven years, not three, is a safer rule."
  - q: "Are S-corp owners at lower audit risk than sole proprietors?"
    a: "Historically, yes. S-corp returns have been examined at lower rates than Schedule C returns. But that gap has been narrowing, particularly around reasonable compensation issues (paying yourself too little salary to minimize payroll taxes) and shareholder loans. Don't assume the S-corp structure is a shield. Consult a CPA on the reasonable compensation question specifically."
  - q: "What should I do if I receive an IRS audit notice?"
@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most small business owners I talk to think an audit is something that happens to people who cheat. That assumption is expensive.
+Many small business owners assume an audit is something that happens only to people who cheat. That assumption is expensive.
 
 The IRS doesn't only come knocking when someone's cooking the books. They use statistical models, automated filters, and industry benchmarks, and sometimes your completely legitimate return just looks weird compared to everyone else in your sector. Business owners who did everything right have still spent eight months producing receipts for an auditor. The stress alone is brutal. So understanding what actually triggers scrutiny, before you file, is one of the most practical things you can do for your business.
 

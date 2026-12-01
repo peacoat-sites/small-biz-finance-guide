@@ -38,7 +38,7 @@ The Small Business Health Care Tax Credit is the reason most small employers sho
 
 Fewer than 25 full-time equivalent employees. Average annual wages below roughly $56,000 per FTE (this figure adjusts for inflation, so verify current thresholds at [the IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) before filing). And you must purchase coverage through SHOP specifically, not through a broker outside the marketplace.
 
-That third requirement trips people up constantly. I've talked to business owners who bought solid group coverage through a broker, paid their premiums faithfully, and then discovered at tax time that they couldn't claim the credit because they didn't go through SHOP. The credit is unavailable to them. Gone.
+That third requirement trips people up constantly. An owner can buy solid group coverage through a broker, pay the premiums faithfully, and then discover at tax time that the credit is unavailable because the plan wasn't bought through SHOP. Gone. Before you sign anything, ask the broker or carrier directly: Is this plan purchased through SHOP? If the answer is no, you give up the credit.
 
 The credit is also only available for two consecutive tax years per business. That's a hard cap, and a lot of owners don't realize they're burning a year when they sign up. Plan accordingly.
 
@@ -69,7 +69,7 @@ That's not a complaint, just a fact to plan around. If you're in a thin market, 
 
 It's worth running the numbers both ways before recommending SHOP. The tax credit can be attractive, but clients may end up paying more net through SHOP than through a standard group plan.
 
-**Worked example 2:** A food truck operator in rural Tennessee with 8 employees checked SHOP availability. One carrier, limited plan selection, premiums running about 15% higher than the same network through a local group broker. His FTE wages averaged $34,000, so he qualified for a credit, but when we modeled it out, the two-year credit recovered roughly $11,200 while the premium premium (yes, I said that twice) added about $13,000 in extra cost over the same period. He bought outside SHOP. Sometimes that's the right answer.
+**Worked example 2 (hypothetical):** Say a food truck operator in rural Tennessee has 8 employees and checks SHOP availability. There is one carrier, limited plan selection, and premiums about 15% higher than the same network through a local group broker. Average FTE wages are $34,000, so the business qualifies for a credit. Suppose the two-year credit recovers roughly $11,200, while the higher premiums add about $13,000 in extra cost over the same period. The credit doesn't cover the extra cost, so the owner comes out about $1,800 behind by using SHOP. Buying outside SHOP is the better choice here. Run this same comparison with your own quotes before you decide.
 
 ## What SHOP Doesn't Cover (And the Workarounds)
 

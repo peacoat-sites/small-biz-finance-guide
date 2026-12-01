@@ -96,7 +96,7 @@ Step-by-step for the first 90 days:
 
 Some vendors send paper invoices after you open an account online. Uline in particular still sends physical invoices to new accounts sometimes, and it's easy to miss the 30-day window if a bill gets lost in mail. Set a calendar reminder for day 20 after any purchase if you're not sure how invoicing works.
 
-## The Credit-Building ROI (Let Me Show You the Numbers)
+## The Credit-Building ROI (The Numbers)
 
 A second worked example: A small landscaping company in Ohio, two years in business, no formal business credit. Owner had been personally guaranteeing every equipment rental, every supply account, everything. Personal credit score was being dinged every time someone pulled it. We set up five net 30 accounts in March, spent maybe $340 total across real supply purchases over four months. By August, D&B PAYDEX was at 78. By December, he qualified for a $25,000 equipment line through a regional bank that had previously declined him, this time without a personal guarantee on the equipment. The personal credit issue stopped mattering because the business had its own credit identity.
 

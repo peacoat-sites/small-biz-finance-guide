@@ -69,9 +69,9 @@ Create an account at waveapps.com, select your business type, and you'll land in
 
 Before you start categorizing, set up your chart of accounts. Wave gives you a default chart that works fine for sole proprietors and simple LLCs, but if you have inventory, multiple revenue streams, or project-based work, spend 20 minutes customizing it to match your actual business. Future-you will appreciate that.
 
-From there you can work through transactions daily, weekly, or monthly. Monthly is my minimum recommendation. Letting a full quarter pile up is how people end up calling me in a panic in April.
+From there you can work through transactions daily, weekly, or monthly. Monthly is the minimum worth aiming for. Letting a full quarter pile up is how owners end up scrambling to categorize hundreds of transactions in April. A simple habit helps: pick a fixed day each month, categorize everything, and reconcile the balance against your bank statement before moving on.
 
-The reports surprised me with how clean they look right out of the box. The P&L especially generates something a lender or accountant can actually read without you reformatting anything. If you're applying for an SBA loan, the [U.S. Small Business Administration](https://www.sba.gov/) requires financial statements as part of the application, and a Wave-generated P&L works perfectly as a starting point.
+The reports look clean right out of the box. The P&L especially generates something a lender or accountant can actually read without you reformatting anything. If you're applying for an SBA loan, the [U.S. Small Business Administration](https://www.sba.gov/) requires financial statements as part of the application, and a Wave-generated P&L works perfectly as a starting point. Before you export one, check that every transaction is categorized and every bank account is reconciled, since a lender will notice if the numbers do not match your statements.
 
 ## Where Wave Falls Short
 

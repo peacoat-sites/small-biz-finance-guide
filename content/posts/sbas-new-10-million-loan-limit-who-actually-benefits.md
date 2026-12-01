@@ -34,7 +34,7 @@ The 7(a) program is the SBA's workhorse, used for working capital, equipment, bu
 | Manufacturers (with FY2026 incentives) | - | Subset | High |
 | Established growth-stage businesses | - | Small | Significant |
 
-What surprised me when I dug into the FY2026 lending data was just how small most SBA loans actually are. According to NerdWallet's June 2026 analysis of current SBA data, businesses with five or fewer employees receive the majority of 7(a) loans, and their average loan amount is $377,192. Only 6.8% of all SBA borrowers receive loans larger than $2 million.
+The FY2026 lending data shows just how small most SBA loans actually are. According to NerdWallet's June 2026 analysis of current SBA data, businesses with five or fewer employees receive the majority of 7(a) loans, and their average loan amount is $377,192. Only 6.8% of all SBA borrowers receive loans larger than $2 million. Before you assume the new cap applies to you, compare your own capital need to those figures. If your request sits well under $2 million, the higher ceiling will not change what you can borrow.
 
 Let that sit for a second. We're celebrating a $10 million ceiling when nearly 93% of borrowers never exceed $2 million.
 
@@ -48,7 +48,7 @@ If you're in manufacturing specifically, the picture gets better. The SBA stacke
 
 The Made-in-America guarantee, paired with the higher combined ceiling, looks like a deliberate policy push to finance domestic production at scale. If you're a manufacturer who has been eyeing facility expansion or major equipment investment, the second half of 2026 is probably worth a conversation with a CDC or preferred SBA lender. Timing matters here because the fee waivers are tied to FY2026, which ends September 30.
 
-## The Part That Concerns Me
+## The Part That Deserves Caution
 
 I'd be doing you a disservice if I didn't flag the thing that's nagging at me about this expansion. Buried in the same policy announcement is a provision that eliminates the ability to refinance merchant cash advance debt through SBA loans. On its face, that might sound like a cleanup measure. But Senators Ed Markey and Ron Wyden pushed back publicly, arguing that it closes off one of the only viable escape routes for small business owners drowning in high-cost MCA debt.
 
