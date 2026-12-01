@@ -2,7 +2,7 @@
  "title": "SBA 7(a) Loans by State, Fiscal 2026",
  "source": "U.S. Small Business Administration 7(a) FOIA loan data",
  "source_url": "https://data.sba.gov/dataset/7a-504-foia",
- "as_of": "Fiscal 2026 loans, SBA data as of 2026-09-30, retrieved 2026-11-30",
+ "as_of": "Fiscal 2026 loans, SBA data as of 2026-09-30, retrieved 2026-12-01",
  "findings": [
   "SBA approved 56,130 7(a) loans worth $32B in fiscal 2026, down from 78,078 loans in fiscal 2025.",
   "The typical (median) 7(a) loan was $220,000, and the median starting interest rate was 9.50%.",
