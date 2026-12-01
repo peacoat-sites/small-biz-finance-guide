@@ -51,5 +51,17 @@
       "quickbooks"
     ],
     "desc": "Weekly to year-end bookkeeping tasks and federal deadlines, with a free PDF."
+  },
+  {
+    "label": "SBA Loan Statistics",
+    "url": "/sba-loan-statistics/",
+    "icon": "📊",
+    "match": [
+      "sba",
+      "7(a)",
+      "7a",
+      "microloan"
+    ],
+    "desc": "Typical SBA 7(a) loan size, rate and default rate by state and industry."
   }
 ]
