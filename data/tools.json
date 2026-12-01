@@ -55,6 +55,7 @@
   {
     "label": "SBA Loan Statistics",
     "url": "/sba-loan-statistics/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "sba",
