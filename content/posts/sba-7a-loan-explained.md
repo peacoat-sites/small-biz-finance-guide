@@ -29,7 +29,7 @@ You walk into a bank asking about a small business loan. The banker smiles, nods
 
 ## What the SBA 7(a) Loan Actually Is (And What the SBA Is Not)
 
-The Small Business Administration does not lend you money directly. That surprises a lot of people. The SBA is a federal agency that *guarantees* a portion of your loan, which means if you default, the government repays the lender a percentage of what they're owed. That guarantee is why banks are willing to lend to small businesses they'd otherwise turn down flat.
+The Small Business Administration does not lend you money directly. That surprises a lot of people. The SBA is a federal agency that *guarantees* a portion of your loan, which means if you default, the government repays the lender a percentage of what they're owed. That guarantee is why banks are willing to lend to small businesses they'd otherwise turn down flat. For what real 7(a) loans look like, our [SBA loan statistics](/sba-loan-statistics/) page breaks down loan sizes, rates and default rates by state and industry from the SBA's own data.
 
 The 7(a) is the SBA's flagship program, and it's been around since 1953. It covers the broadest range of business purposes of any SBA loan type: working capital, equipment, real estate, debt refinancing, and business acquisitions. If you're trying to figure out which SBA loan applies to you, start here. The 504 loan is specifically for major fixed assets like commercial real estate or heavy equipment. Microloans top out at $50,000 and serve startups or very small operations. The 7(a) is the general-purpose tool in the SBA's kit.
 
