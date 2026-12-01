@@ -24,7 +24,7 @@ categories: ["Cash Flow"]
 keywords: ["startup costs by industry", "how much does it cost to start a business", "business startup budget", "small business startup costs"]
 ---
 
-I've reviewed 500+ startup budgets. Most founders get the number wrong in the exact same way.
+Most founders get their startup number wrong in the exact same way.
 
 They look at a spreadsheet that says "Equipment: $5,000" or "Inventory: $20,000" and stop. Then six months in, they're out of cash. Not because equipment cost more. Because they forgot that they need to eat for six months while revenue ramps from zero to sustainable.
 
