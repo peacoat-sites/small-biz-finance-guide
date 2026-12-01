@@ -3,7 +3,7 @@ title: "C-Corp vs S-Corp: Which Structure Saves You More in Taxes"
 date: 2026-07-21T22:35:20.606968+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Compare C-corp and S-corp tax implications, liability protection, and ownership rules to choose the right business structure for your company."
 image: "/img/heroes/8369207.jpg"
 categories: ["Business Structure"]

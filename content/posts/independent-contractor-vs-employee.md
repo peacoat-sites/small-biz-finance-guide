@@ -2,7 +2,7 @@
 title: "Independent Contractor vs Employee: Why Misclassifying Costs You"
 date: 2026-05-18T18:24:36.645302+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Independent contractors and employees have different legal classifications, tax obligations, and benefits. Learn the key differences to determine your employmen"
 image: "/img/heroes/8470036.jpg"
 categories: ["HR"]

@@ -2,7 +2,7 @@
 title: "The Financial Plan Investors Actually Want To See"
 date: 2026-06-05T22:50:15.040143+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to write a startup financial plan that attracts investors. Discover key components, projections, and tips to build a compelling, fundable financial st"
 image: "/img/heroes/7876664.jpg"
 categories: ["Financial Planning"]

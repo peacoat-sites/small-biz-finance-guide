@@ -2,7 +2,7 @@
 title: "The Section 45F Childcare Credit Small Businesses Are Missing"
 date: 2026-07-07T22:45:55.082250+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how the Section 45F employer-provided childcare tax credit can save small businesses thousands annually. Learn eligibility rules and how to claim it."
 image: "/img/heroes/6392988.jpg"
 categories: ["trending"]

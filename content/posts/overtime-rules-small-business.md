@@ -2,7 +2,7 @@
 title: "Overtime Rules for Small Business and How They Affect You"
 date: 2026-06-14T22:50:32.557231+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how overtime rules affect small businesses, including FLSA requirements, exempt vs nonexempt employees, and how to stay compliant and manage labor costs."
 image: "/img/heroes/1537268.jpg"
 categories: ["HR"]

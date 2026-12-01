@@ -46,7 +46,7 @@ The part most people miss: not every vendor reports. Before you open a trade acc
 
 ## Business Credit Cards: Use One, Pay It Right
 
-A [business credit card](/small-business-credit-card-guide/) is the most accessible credit product for most early-stage businesses. You can often get one through your existing bank, and many issuers (Capital One Spark, Chase Ink, American Express Business) report to the commercial bureaus. Some also still report to personal bureaus, which is worth knowing before you apply.
+A business credit card is the most accessible credit product for most early-stage businesses. You can often get one through your existing bank, and many issuers (Capital One Spark, Chase Ink, American Express Business) report to the commercial bureaus. Some also still report to personal bureaus, which is worth knowing before you apply.
 
 My strong opinion here: get one card, use it for recurring business expenses (software subscriptions, supplies, whatever makes sense), and pay the full balance every month. Don't carry a balance to "build credit faster." That's a personal credit myth that doesn't apply here and will just cost you interest.
 

@@ -2,7 +2,7 @@
 title: "OBBBA No-Tax-on-Overtime W-2 Rules Now in Effect for 2026"
 date: 2026-08-14T21:58:21.891877+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "OBBBA No-Tax-on-Overtime W-2 Rules Now in Effect for 2026. Learn how the new overtime tax exemption impacts your wages and filing requirements this year."
 image: "/img/heroes/36713438.jpg"
 categories: ["trending"]

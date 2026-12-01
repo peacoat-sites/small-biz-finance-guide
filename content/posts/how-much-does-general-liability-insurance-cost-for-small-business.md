@@ -64,7 +64,7 @@ Here's what I found when I got into the actual underwriting logic: insurers aren
 
 **Physical location and owned or rented property.** Clients, customers, vendors coming and going. That's slip-and-fall risk. Work from home with no one visiting? That risk disappears. A business moving from a home office to a leased storefront typically sees meaningfully different premiums.
 
-**Number of employees.** More people means more things can go wrong. Even if your [workers' comp is separate](/workers-comp-insurance-small-business/), GL underwriters look at headcount as a proxy for overall exposure.
+**Number of employees.** More people means more things can go wrong. Even if your workers' comp is separate, GL underwriters look at headcount as a proxy for overall exposure.
 
 **Claims history.** This one stings. A previous claim, especially within the last three to five years, can push you into a higher-risk tier with some carriers. It might limit how many companies will even quote you.
 

@@ -69,7 +69,7 @@ Here's a practical framework:
 
 **Step 3: Divide total costs by capacity.** If your monthly costs are $8,000 and you can handle 10 clients per month, your cost-per-client floor is $800. Charge less and you're losing money, period.
 
-**Step 4: [Add your profit margin](/profit-margin-calculation-guide/).** Covering costs isn't success, it's just survival. Decide what margin you need to build a real business, reinvest, and have financial stability. A minimum of 20% is reasonable for most service businesses; 30-40% is where you can actually start to breathe.
+**Step 4: Add your profit margin.** Covering costs isn't success, it's just survival. Decide what margin you need to build a real business, reinvest, and have financial stability. A minimum of 20% is reasonable for most service businesses; 30-40% is where you can actually start to breathe.
 
 **Step 5: Compare to the market, but don't surrender to it.** If your floor is $1,000 per client and most competitors charge $600, you have a positioning problem to solve, not a reason to charge below your actual costs.
 

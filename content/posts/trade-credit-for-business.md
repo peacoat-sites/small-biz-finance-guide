@@ -2,7 +2,7 @@
 title: "How Trade Credit Unlocks Cash Flow for Small Businesses"
 date: 2026-06-11T23:10:53.686930+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how trade credit can boost your business cash flow, build supplier relationships, and fuel growth. Learn types, benefits, and how to qualify today."
 image: "/img/heroes/7821473.jpg"
 categories: ["Credit"]

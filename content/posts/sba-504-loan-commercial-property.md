@@ -52,7 +52,7 @@ A few hard requirements:
 - The property must be at least 51% owner-occupied if it's an existing building, 60% for new construction
 - Your business must prove it can repay from operating cash flow
 
-That last one kills a lot of applications. Lenders want a [debt service coverage ratio](/sba-loan-requirements-guide/) (DSCR) of at least 1.25, meaning your business generates $1.25 in operating income for every $1 of loan payment. If you're pre-revenue or losing money monthly, this tool isn't ready for you yet.
+That last one kills a lot of applications. Lenders want a debt service coverage ratio (DSCR) of at least 1.25, meaning your business generates $1.25 in operating income for every $1 of loan payment. If you're pre-revenue or losing money monthly, this tool isn't ready for you yet.
 
 ## Step-by-Step: How to Move From Curious to Closing
 

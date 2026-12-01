@@ -39,7 +39,7 @@ Financial statements are a set of structured reports that summarize what's happe
 
 There are three core financial statements every small business owner should know. The **Income Statement** (also called a Profit and Loss statement, or P&L). The **Balance Sheet**. And the **Cash Flow Statement**.
 
-Each one answers a different question. The income statement answers: "Did we make money this period?" The balance sheet answers: "What does the business own and owe right now?" The [cash flow statement](/cash-flow-statement-explained/) answers: "Where did the cash actually go?" Together, they tell the complete story of your business's financial health. Separately, each one is only part of the picture. This is why looking at just your bank balance to understand your business is like reading one page of a three-chapter book.
+Each one answers a different question. The income statement answers: "Did we make money this period?" The balance sheet answers: "What does the business own and owe right now?" The cash flow statement answers: "Where did the cash actually go?" Together, they tell the complete story of your business's financial health. Separately, each one is only part of the picture. This is why looking at just your bank balance to understand your business is like reading one page of a three-chapter book.
 
 ## The Income Statement: Your Business's Report Card
 

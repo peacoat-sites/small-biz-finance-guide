@@ -2,7 +2,7 @@
 title: "Payroll Basics for Small Business: Setup Steps Every Owner Needs"
 date: 2026-05-20T15:26:51.103699+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Manage payroll confidently with our guide to payroll basics for small business. Learn tax withholding, payroll software, and compliance requirements to grow."
 image: "/img/heroes/8475148.jpg"
 categories: ["Payroll"]

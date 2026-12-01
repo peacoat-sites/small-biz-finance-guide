@@ -67,7 +67,7 @@ What tends to get declined: orders from buyers with shaky payment history, deals
 | SBA Loan | ~8%-13% APR | Months | No | Long-term capital needs |
 | Business Credit Card | ~24% APR | Immediate | No | Short-term gaps (generally expensive) |
 
-A bank line of credit is cheaper, but you probably don't have one large enough to cover a sudden big order, and if you did, you'd have already used it for something else. [Invoice factoring can bridge](/invoice-factoring-explained/) the gap after the fact, but it doesn't help you pay your supplier *now*. An SBA loan takes months you don't have. And putting it on a business credit card at 24% APR while you wait 90 days is usually worse than PO financing fees, not better.
+A bank line of credit is cheaper, but you probably don't have one large enough to cover a sudden big order, and if you did, you'd have already used it for something else. Invoice factoring can bridge the gap after the fact, but it doesn't help you pay your supplier *now*. An SBA loan takes months you don't have. And putting it on a business credit card at 24% APR while you wait 90 days is usually worse than PO financing fees, not better.
 
 That's not me cheerleading for PO financing. It's genuinely expensive, and you should use it surgically, for specific orders where you have strong margins and a firm buyer. [SCORE's mentorship network](https://www.score.org/) can connect you with a local mentor who's worked in your industry and can reality-check whether a specific deal is worth financing. That kind of sanity check is free and underused.
 

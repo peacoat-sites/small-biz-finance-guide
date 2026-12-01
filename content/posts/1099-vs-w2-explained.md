@@ -2,7 +2,7 @@
 title: "1099 vs W2: Which Status Costs You Less"
 date: 2026-05-21T22:36:34.751192+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "1099 vs W2 explained: Compare independent contractor and employee classifications. Learn tax differences, benefits, deductions, and which status suits you best."
 image: "/img/heroes/6929004.jpg"
 categories: ["HR"]

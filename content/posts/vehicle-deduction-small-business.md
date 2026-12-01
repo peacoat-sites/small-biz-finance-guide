@@ -2,7 +2,7 @@
 title: "Maximize Your Vehicle Write-Off As A Small Business Owner"
 date: 2026-05-26T03:12:22.683704+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Maximize your small business taxes with vehicle deductions. Learn IRS rules, calculate mileage, and claim depreciation to reduce your tax liability today."
 image: "/img/heroes/13673160.jpg"
 categories: ["Taxes"]

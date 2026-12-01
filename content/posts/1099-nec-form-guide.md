@@ -25,7 +25,7 @@ faqs:
   - q: "Does a 1099-NEC need to match exactly what I deducted on my business taxes?"
     a: "Not necessarily line for line, but significant discrepancies will attract IRS scrutiny. Keep records that tie your contractor payments to your deductions clearly. If you deducted $15,000 in contract labor but only filed 1099-NECs totaling $4,000, be prepared to explain the gap. Payments to corporations and amounts under $600 are legitimate reasons for the difference."
 ---
-If you pay a freelancer, [independent contractor](/independent-contractor-vs-employee/), or unincorporated service provider $2,000 or more in a calendar year, you're required to report that payment to the IRS using Form 1099-NEC. Miss the deadline or skip the form entirely and you're looking at penalties that stack up fast. That's the short version.
+If you pay a freelancer, independent contractor, or unincorporated service provider $2,000 or more in a calendar year, you're required to report that payment to the IRS using Form 1099-NEC. Miss the deadline or skip the form entirely and you're looking at penalties that stack up fast. That's the short version.
 
 The longer version matters because the rules around who gets a 1099-NEC, what counts toward the $600 threshold, and how to actually file the form trip up a lot of small business owners every year. Let's get into it.
 

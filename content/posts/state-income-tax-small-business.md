@@ -27,13 +27,13 @@ faqs:
 
 State income taxes on small business income are not uniform, not simple, and genuinely matter for your bottom line. Nine states have no individual income tax at all, which affects pass-through business owners significantly. And even within states that do tax income, the rate your business income faces depends heavily on how your business is structured.
 
-This is an area where a lot of owners fly blind until they get a [tax bill](/how-to-use-100-bonus-depreciation-to-cut-your-2026-tax-bill/) they weren't expecting.
+This is an area where a lot of owners fly blind until they get a tax bill they weren't expecting.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Nine states currently have no individual income tax, which benefits pass-through entity owners directly.</li><li style="margin:5px 0">Business structure (LLC, S-corp, C-corp, sole proprietor) determines whether your business income is taxed at personal or corporate rates.</li><li style="margin:5px 0">Many states impose a minimum franchise or excise tax on registered entities, even if the business had zero profit.</li><li style="margin:5px 0">Estimated quarterly state tax payments are required in most states once you expect to owe above a threshold (often $500-$1,000).</li><li style="margin:5px 0">Multi-state businesses face apportionment rules, not simple double taxation, but the compliance burden is real.</li></ul></div>
 
 ## How Your Structure Changes Everything
 
-If you're a [sole proprietor](/sole-proprietor-vs-llc-for-a-small-business/) or single-member LLC, your business profit flows onto your personal return. The state taxes you at personal income tax rates. That sounds simple, and it mostly is.
+If you're a sole proprietor or single-member LLC, your business profit flows onto your personal return. The state taxes you at personal income tax rates. That sounds simple, and it mostly is.
 
 An S-corp or partnership works the same way at the state level in most states: income passes through to the owners, who report it personally. The business entity itself doesn't pay income tax in most states, though it may owe a franchise tax or annual fee just to stay registered.
 

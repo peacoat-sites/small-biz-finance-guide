@@ -50,7 +50,7 @@ The table's "watch out for" column flags the traps, but a few deserve a sentence
 
 ## Where the LLC fee fits in your real startup budget
 
-State fees are usually under 10% of what it costs to get a business running; the rest is equipment, inventory, insurance, and working capital. Once the LLC exists, the decisions that actually move your tax bill are [how you pay yourself](/how-to-pay-yourself-from-an-llc/) and whether an S corp election makes sense, which our [LLC versus S corp breakdown](/llc-vs-s-corp-which-is-better/) walks through with real numbers.
+State fees are usually under 10% of what it costs to get a business running; the rest is equipment, inventory, insurance, and working capital. Once the LLC exists, the decisions that actually move your tax bill are [how you pay yourself](/how-to-pay-yourself-from-an-llc/) and whether an S corp election makes sense, which our LLC versus S corp breakdown walks through with real numbers.
 
 Fees in this table change when legislatures meet, usually in small increments and usually upward. I verify the full table against Secretary of State fee schedules when states publish changes, and the note at the top of the table carries the as-of date.
 

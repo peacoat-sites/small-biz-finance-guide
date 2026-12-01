@@ -2,7 +2,7 @@
 title: "How to Calculate Profit Margin and Boost Your Bottom Line"
 date: 2026-05-25T14:59:11.705956+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to calculate profit margins with our step-by-step guide. Includes formulas, examples, and tips to improve gross, operating, and net profit margins."
 image: "/img/heroes/6779570.jpg"
 categories: ["Financial Planning"]

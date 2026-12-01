@@ -2,7 +2,7 @@
 title: "Master Xero Accounting Without Hiring an Expert"
 date: 2026-06-20T22:49:02.811740+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Master Xero accounting with our complete guide covering invoicing, bank reconciliation, payroll, reporting, and tips to manage your finances efficiently."
 image: "/img/heroes/3770382.jpg"
 categories: ["Accounting"]

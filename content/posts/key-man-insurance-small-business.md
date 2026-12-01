@@ -2,7 +2,7 @@
 title: "Key Man Insurance for Small Business: What You Need to Know"
 date: 2026-07-05T22:41:14.549644+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Protect your small business from losing a vital team member. Learn how key man insurance works, what it covers, and why every small business needs it."
 image: "/img/heroes/7731330.jpg"
 categories: ["Insurance"]

@@ -74,7 +74,7 @@ Pick one method. Apply it consistently. Understand what your numbers actually te
 
 ## The Three Reports That Actually Run Your Business
 
-Most business owners have heard of a profit and loss statement. Fewer can explain what a balance sheet shows, or why a [cash flow statement](/cash-flow-statement-explained/) matters. You need all three.
+Most business owners have heard of a profit and loss statement. Fewer can explain what a balance sheet shows, or why a cash flow statement matters. You need all three.
 
 **The Profit and Loss Statement (P&L)** (sometimes called an income statement) shows revenue minus expenses over a time period. It tells you whether the business is profitable. Profit on a P&L doesn't mean cash in the bank. Never forget that.
 

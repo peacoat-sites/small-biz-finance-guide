@@ -70,7 +70,7 @@ The [U.S. Small Business Administration](https://www.sba.gov/) breaks down both 
 
 For real estate specifically, the 504 is almost always the better choice if you qualify. Taking a 7(a) loan for commercial property purchases because the process feels simpler often means paying significantly more interest over the loan term. Don't do that.
 
-For shorter-term needs, working capital, [acquisition financing](/business-acquisition-loan/), revolving credit, the 504 isn't an option anyway. The comparison doesn't apply.
+For shorter-term needs, working capital, acquisition financing, revolving credit, the 504 isn't an option anyway. The comparison doesn't apply.
 
 ## Eligibility: What Actually Disqualifies People
 

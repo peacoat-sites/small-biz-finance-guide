@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most self-employed people I talk to are leaving hundreds of dollars on the table every single tax year. Not because they're bad at business. Because nobody told them the self-employed health insurance deduction works differently than almost every other deduction they know.
 
-Here's what I mean. Most deductions live on your Schedule C. They reduce your business income, which in turn reduces your [self-employment tax](/how-to-calculate-quarterly-estimated-taxes-for-self-employed/) AND your income tax. The health insurance deduction? It only reduces your income tax. It comes off on Schedule 1 of your Form 1040, not Schedule C. That distinction sounds technical, but it has real dollar consequences. And it changes the math on how valuable this deduction actually is for you specifically.
+Here's what I mean. Most deductions live on your Schedule C. They reduce your business income, which in turn reduces your self-employment tax AND your income tax. The health insurance deduction? It only reduces your income tax. It comes off on Schedule 1 of your Form 1040, not Schedule C. That distinction sounds technical, but it has real dollar consequences. And it changes the math on how valuable this deduction actually is for you specifically.
 
 I didn't fully appreciate how many nuances were packed into this one deduction until a client of mine, a freelance graphic designer who'd been self-employed for six years, showed me three years of returns prepared by a well-meaning but overworked tax preparer. She was deducting her premiums. Great. But she'd been doing it wrong in a way that cost her money. That conversation sent me down a long rabbit hole.
 

@@ -2,7 +2,7 @@
 title: "Hiring Your First Employee: A Finance Checklist for Founders"
 date: 2026-05-22T12:54:03.100813+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Hiring your first employee is a major milestone. Learn essential steps, legal requirements, budgeting tips, and best practices to find and onboard top talent su"
 image: "/img/heroes/7652056.jpg"
 categories: ["HR"]

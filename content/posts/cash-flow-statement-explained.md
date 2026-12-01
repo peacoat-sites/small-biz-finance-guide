@@ -2,7 +2,7 @@
 title: "Why Your Cash Flow Statement Matters More Than Profit"
 date: 2026-05-29T11:07:25.052211+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn what a cash flow statement is, how it works, and why it matters for your business finances. Understand operating, investing, and financing activities easi"
 image: "/img/heroes/33175671.jpg"
 categories: ["Accounting"]

@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most small business owners I talk to have [general liability insurance](/business-liability-insurance-guide/) and think they're covered. They're not wrong, exactly. But they're leaving a significant gap open, and it's the kind of gap that doesn't matter until it suddenly matters enormously.
+Most small business owners I talk to have general liability insurance and think they're covered. They're not wrong, exactly. But they're leaving a significant gap open, and it's the kind of gap that doesn't matter until it suddenly matters enormously.
 
 Commercial umbrella insurance is the policy that sits on top of your existing coverage and kicks in when those underlying policies hit their limits. That's the standard definition. What people miss is *why* those limits get hit more easily than they expect, and what the cost of not having umbrella coverage actually looks like when a serious claim comes in.
 

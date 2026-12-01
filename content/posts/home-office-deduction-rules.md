@@ -137,7 +137,7 @@ Here's what goes wrong most often:
 
 **Double-dipping on expenses.** Your internet bill is already fully deducted as a business expense on Schedule C. You can't also include it in the home office calculation. That's one way to get flagged.
 
-If you're paying [quarterly estimated taxes](/how-to-calculate-quarterly-estimated-taxes-for-self-employed/), the home office deduction affects your net profit and therefore what you owe. If you're not already on top of this, now's the time.
+If you're paying quarterly estimated taxes, the home office deduction affects your net profit and therefore what you owe. If you're not already on top of this, now's the time.
 
 And because this deduction ties directly to your business structure, it's worth understanding how your entity type affects your taxes. Check out our guide on [LLC vs. sole proprietorship tax differences](/llc-vs-sole-proprietorship-taxes/).
 

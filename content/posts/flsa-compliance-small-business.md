@@ -2,7 +2,7 @@
 title: "FLSA Compliance for Small Business Owners Who Want to Stay Safe"
 date: 2026-06-24T22:54:27.591444+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how small businesses can stay FLSA compliant with tips on minimum wage, overtime rules, recordkeeping, and employee classification to avoid costly penalti"
 image: "/img/heroes/8117590.jpg"
 categories: ["HR"]

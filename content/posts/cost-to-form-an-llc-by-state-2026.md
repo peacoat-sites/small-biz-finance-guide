@@ -3,7 +3,7 @@ title: "LLC Formation Costs by State 2026: Complete Pricing Guide"
 date: 2026-08-01T22:38:00.942867+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Compare LLC formation costs across all 50 states for 2026. Find filing fees, registered agent costs, and total expenses by state."
 image: "/img/heroes/5668501.jpg"
 categories: ["Business Structure"]

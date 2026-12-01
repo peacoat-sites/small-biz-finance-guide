@@ -54,7 +54,7 @@ What won't it cover? Employee theft (that's a crime/fidelity bond situation). Ph
 
 For most small businesses with fewer than 50 employees and no massive customer data footprint, you're looking at $500 to $2,000 a year for a decent policy. Some simpler operations can get in around $400. If you're in healthcare, financial services, or holding sensitive personal data at scale, you'll push north of $3,000 to $5,000 or more. At that point you really need a broker who specializes in this.
 
-Is it worth it? The average [data breach](/data-breach-small-business-costs/) cost for a small business has run into the tens of thousands of dollars in recent years. That's before you even count lost customers or reputational damage. I know a boutique accounting firm, eight people, solid little practice, that got hit with ransomware and spent about $60,000 total across recovery costs, downtime, and client notification. They had general liability coverage. No cyber policy. They paid every penny out of pocket.
+Is it worth it? The average data breach cost for a small business has run into the tens of thousands of dollars in recent years. That's before you even count lost customers or reputational damage. I know a boutique accounting firm, eight people, solid little practice, that got hit with ransomware and spent about $60,000 total across recovery costs, downtime, and client notification. They had general liability coverage. No cyber policy. They paid every penny out of pocket.
 
 People argue they're "too small to be a target." That's not how it works anymore. Automated attacks don't discriminate by business size. You might be small, but you're connected to larger clients, and attackers know it.
 

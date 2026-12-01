@@ -2,7 +2,7 @@
 title: "How To Qualify For A Business Acquisition Loan"
 date: 2026-06-08T23:04:08.386104+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Secure funding to buy an existing business with a business acquisition loan. Explore loan types, eligibility requirements, and tips to get approved fast."
 image: "/img/heroes/33175672.jpg"
 categories: ["Financing"]

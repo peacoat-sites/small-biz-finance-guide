@@ -3,7 +3,7 @@ title: "60% of Companies Choose Leasing: Equipment Lease vs Buy"
 date: 2026-08-03T22:39:27.578582+00:00
 googlebot_noindex: true
 lastmod: 2026-11-24T12:00:00Z
-draft: false
+draft: true
 description: "Compare equipment leasing vs buying with real cost data. Learn when leasing saves money and when ownership makes sense for your business."
 image: "/img/heroes/29502226.jpg"
 categories: ["Financing"]

@@ -2,7 +2,7 @@
 title: "The Self-Employed Quarterly Tax Guide You Need"
 date: 2026-06-06T22:46:05.020814+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to calculate quarterly estimated taxes if you're self-employed. Avoid IRS penalties with our step-by-step guide to deadlines, deductions, and payment "
 image: "/img/heroes/8962520.jpg"
 categories: ["Taxes"]

@@ -2,7 +2,7 @@
 title: "Point of Sale System Guide: Choosing the Right Fit for You"
 date: 2026-07-02T22:48:34.639701+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how point of sale systems work, key features to look for, top options for small businesses, and tips to choose the right POS system."
 image: "/img/heroes/8422735.jpg"
 categories: ["Banking"]

@@ -2,7 +2,7 @@
 title: "Invoice Like A Pro: The Small Business Guide"
 date: 2026-05-26T22:40:03.354516+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn practical invoicing tips for small business owners to get paid faster, reduce late payments, and keep cash flow healthy with simple, proven strategies."
 image: "/img/heroes/7688524.jpg"
 categories: ["Cash Flow"]

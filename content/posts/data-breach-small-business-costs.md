@@ -2,7 +2,7 @@
 title: "What A Data Breach Really Costs Your Small Business"
 date: 2026-07-04T22:40:55.904337+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the real costs of a data breach for small businesses, from fines and legal fees to lost customers and recovery expenses."
 image: "/img/heroes/7289707.jpg"
 categories: ["Insurance"]

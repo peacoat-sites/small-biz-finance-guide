@@ -34,8 +34,8 @@ That said, the "reasonable salary" rules for S-corps and the state-by-state diff
 
 ## Related Articles
 
-- [What It Costs to Form an LLC by State](/cost-to-form-an-llc-by-state-2026/)
-- [S-Corp Election Benefits](/s-corp-election-benefits/)
-- [Business Liability Insurance Guide](/business-liability-insurance-guide/)
+- What It Costs to Form an LLC by State
+- S-Corp Election Benefits
+- Business Liability Insurance Guide
 
 *Ready to decide? Consult a CPA or business attorney to make the right choice for your situation.*

@@ -87,7 +87,7 @@ The good news: costs you incur to fulfill the campaign are deductible [business 
 
 Whether your Kickstarter activity is a hobby or a business in the IRS's eyes depends on factors like profit motive, regularity, and whether you depend on it for income. If this is a genuine product launch, you should be operating as a business entity from the start. A properly structured LLC gives you liability protection and cleaner accounting. If you haven't thought through your business structure yet, [this side-by-side comparison of LLC, S-corp, and sole proprietor](/business-structure-comparison/) can help you figure out what fits.
 
-Consult a CPA before you receive funds, not after. A 30-minute conversation will cost you far less than a surprise [tax bill](/how-to-use-100-bonus-depreciation-to-cut-your-2026-tax-bill/).
+Consult a CPA before you receive funds, not after. A 30-minute conversation will cost you far less than a surprise tax bill.
 
 ## Who Should (and Shouldn't) Use Kickstarter
 
