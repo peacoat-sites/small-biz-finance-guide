@@ -114,7 +114,6 @@ If you want to go deeper on contract and liability fundamentals before your next
 - [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed): Information on deductibility of business insurance premiums.
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on professional liability claims frequency and cost benchmarks.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory framework and consumer guidance on claims-made vs. occurrence policy forms.
-- Betterley Report on Professional Liability Insurance Markets (annual): Widely cited industry survey of E&O market conditions, pricing trends, and coverage comparisons by profession.
 
 ---
 

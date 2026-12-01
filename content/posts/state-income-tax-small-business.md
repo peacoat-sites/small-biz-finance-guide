@@ -78,11 +78,10 @@ For a practical reference on managing small business accounting and tax deductio
 
 ## Sources
 
-- **IRS Small Business and Self-Employed Tax Center**: Federal tax guidance for LLCs, sole proprietors, S-corps, and C-corps. Available at IRS.gov.
-- **Your State's Department of Revenue**: The authoritative source for current rates, estimated payment schedules, and franchise tax requirements. Search "[your state] Department of Revenue business taxes."
-- **Tax Foundation**: Publishes annual state business tax climate rankings and state-by-state corporate and individual income tax rate comparisons. Available at taxfoundation.org.
-- **California Franchise Tax Board**: Specific guidance on California's $800 minimum franchise tax and LLC fee structure. Available at ftb.ca.gov.
-- **SCORE**: Free mentorship and resources for small business owners on financial and operational topics, including multi-state considerations. Available at score.org.
+- [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed): Federal tax guidance for small businesses and self-employed people
+- [Tax Foundation](https://taxfoundation.org/): Tax policy research, including state business tax climate rankings and state tax rate comparisons
+- [California Franchise Tax Board](https://www.ftb.ca.gov/): California state tax agency, with guidance on the minimum franchise tax and LLC fees
+- [SCORE](https://www.score.org): Free mentorship and resources for small business owners on financial and operational topics
 
 ---
 

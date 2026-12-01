@@ -86,11 +86,10 @@ For anyone building a longer-term content strategy, *They Ask, You Answer* by Ma
 
 ## Sources
 
-- **IRS Small Business and Self-Employed Tax Center**: Official guidance on federal tax obligations for online sellers, including payment reporting thresholds. irs.gov/businesses/small-businesses-self-employed
-- **U.S. Small Business Administration**: Business guide covering licensing, state compliance, and funding options for small e-commerce businesses. sba.gov
-- **Baymard Institute**: Independent research organization tracking cart abandonment rates and checkout usability data. baymard.com
-- **South Dakota v. Wayfair, Inc. (2018)**: U.S. Supreme Court decision establishing the economic nexus standard for state sales tax collection by online sellers.
-- **Shopify, BigCommerce, WooCommerce**: Each maintains official documentation on platform fees, integrations, and payment processing rates on their respective websites.
+- [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed): official guidance on federal tax obligations for small businesses and self-employed sellers
+- [U.S. Small Business Administration](https://www.sba.gov/): business guidance on licensing, compliance, and funding for small businesses
+- [Baymard Institute](https://baymard.com/): independent ecommerce UX research, including checkout usability
+- [South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018)](https://supreme.justia.com/cases/federal/us/585/17-494/): Supreme Court decision overruling the physical-presence rule for state sales tax collection
 
 ---
 

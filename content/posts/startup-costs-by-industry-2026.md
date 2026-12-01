@@ -111,4 +111,3 @@ That's not weakness. That's math.
 
 - [SBA Startup Costs Data](https://www.sba.gov/)
 - [SCORE Business Resources](https://www.score.org/)
-- [Personal experience: 500+ startup budgets reviewed, 2008-2026]

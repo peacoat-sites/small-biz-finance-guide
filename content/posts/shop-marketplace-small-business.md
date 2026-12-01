@@ -83,11 +83,10 @@ One often-overlooked resource: [SCORE](https://www.score.org/) offers free mento
 
 ## Sources
 
-- [IRS Publication 502 and Small Business Health Care Tax Credit guidance](https://www.irs.gov/businesses/small-businesses-self-employed/small-business-health-care-tax-credit-and-the-shop-marketplace): Official IRS rules on eligibility, credit calculation, and phase-out thresholds.
+- [IRS: Small Business Health Care Tax Credit Questions and Answers, Calculating the Credit](https://www.irs.gov/newsroom/small-business-health-care-tax-credit-questions-and-answers-calculating-the-credit): Official IRS guidance on how the small business health care tax credit is calculated.
 - [HealthCare.gov SHOP for Employers](https://www.healthcare.gov/small-businesses/employers/): Federal SHOP enrollment portal and plan availability lookup.
 - [Kaiser Family Foundation Employer Health Benefits Survey](https://www.kff.org/health-costs/report/2025-employer-health-benefits-survey/): Annual benchmark data on small employer premium costs and coverage trends.
 - [CMS SHOP Marketplace enrollment reports](https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-marketplaces/shop): Participation and carrier availability data by state.
-- Fronstin, Paul (Employee Benefit Research Institute): Research on small employer health benefit adoption rates and ACA marketplace participation.
 
 ---
 

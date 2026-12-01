@@ -100,8 +100,8 @@ And yes: for anything touching your actual tax posture or how your business cred
 - [Dun & Bradstreet Official Registration](https://www.dnb.com): Primary source for DUNS registration, current fees, and D&B business credit products.
 - [SAM.gov - Unique Entity ID Information](https://sam.gov): Official U.S. government site explaining the 2022 transition from DUNS to UEI for federal contractors and grantees.
 - [U.S. Small Business Administration (SBA)](https://www.sba.gov/): Updated guidance on business credit, federal contracting identifiers, and small business resources.
-- [Consumer Financial Protection Bureau (CFPB) Small Business Resources](https://www.consumerfinance.gov/consumer-tools/small-business/): Educational resources on business credit and financing options for small business owners.
-- Dun & Bradstreet PAYDEX Score Documentation (D&B): Proprietary scoring methodology explanation available through D&B's business center, current as of June 2026.
+- [Consumer Financial Protection Bureau](https://www.consumerfinance.gov): consumer finance educational resources
+- [D&B Business Credit Scores and Ratings](https://www.dnb.com/en-us/smb/resources/credit-scores/db-credit-scores-ratings.html): explanation of D&B business credit scores including PAYDEX
 
 ---
 

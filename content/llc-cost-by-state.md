@@ -56,7 +56,6 @@ Fees in this table change when legislatures meet, usually in small increments an
 
 ## Sources
 
-- State Secretary of State and corporations division fee schedules, all 50 states plus DC (2026 editions)
 - [LLC University: LLC filing fees by state](https://www.llcuniversity.com/llc-filing-fees-by-state/) (2026)
 - [California Franchise Tax Board: LLC annual tax](https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) (2026)
 - [IRS: deducting business start-up and organizational costs](https://www.irs.gov/publications/p535) (current)

@@ -83,7 +83,7 @@ The businesses ending 2026 with the best financials and lowest tax bills will be
 
 ## Sources
 
-- [SBA, Working Families Tax Cuts](https://www.sba.gov/working-families-tax-cuts) (published 2026-04-09)
+- [SBA, Working Families Tax Cuts](https://www.sba.gov/about-sba/priorities/sba-initiatives/highlighting-working-families-tax-cuts/): SBA page highlighting the Working Families Tax Cuts and their relevance to small businesses
 - [Carr, Riggs & Ingram, OBBBA Small Business Deductions 2026](https://www.criadv.com/insight/obbba-small-business-tax-relief-2026/) (published 2026-05-06)
 - [Westwood Group, One Big Beautiful Bill Act and the Small Business Owner](https://westwoodgroup.com/weeklyfp/one-big-beautiful-bill-act-and-the-small-business-owner/) (published 2025-10-30)
 - [Entrepreneur, How Your Small Business Can Save More Through the OBBBA](https://www.entrepreneur.com/money-finance/how-your-small-business-can-save-more-money-through-the-one/499600) (published 2025-12-24)

@@ -61,7 +61,7 @@ The answer won't come this week. But it may come sooner than most people expect.
 
 ## Sources
 
-- [Congressman David Kustoff Introduces the Small Business Tax Cut Act](https://fischbach.house.gov/2026/4/congressman-david-kustoff-introduces-the-small-business-tax-cut-act-to-support-main-street) (April 23, 2026)
+- [Congressman David Kustoff Introduces the Small Business Tax Cut Act to Support Main Street](https://kustoff.house.gov/media/press-releases/congressman-david-kustoff-introduces-small-business-tax-cut-act-support-main): Press release from Kustoff's office
 - [NFIB Supports Legislation to Increase the Small Business Deduction to 23%](https://www.nfib.com/news/press-release/nfib-supports-legislation-to-increase-the-small-business-deduction-to-23/) (April 23, 2026)
 - [QBI Deduction Increase Gains Support, Frazier & Deeter](https://www.frazierdeeter.com/insights/article/tax-committee-members-continue-to-pursue-qbi-deduction-increase/) (June 24, 2026)
 - [Update on The Small Business Tax Deduction: What to Know in 2026, ARF Financial](https://www.arffinancial.com/update-on-the-small-business-tax-deduction-what-to-know-in-2026/) (May 2026)

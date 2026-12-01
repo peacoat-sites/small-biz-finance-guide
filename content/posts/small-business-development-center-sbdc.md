@@ -95,11 +95,11 @@ If you're already operating and struggling, bring your last 12 months of financi
 
 ## Sources
 
-- **U.S. Small Business Administration (SBA):** [sba.gov/sbdc](https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdcs) covers the SBDC program, eligibility, and national statistics on client outcomes
+- [U.S. Small Business Administration, Small Business Development Centers (SBDCs)](https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc): Official SBA page on the SBDC program
 - **America's SBDC (the national association):** [asbdc-us.org](https://www.asbdc-us.org) publishes annual impact reports with aggregated data on jobs created, capital accessed, and businesses started
-- **SBA Office of Entrepreneurial Development:** Oversees SBDC, SCORE, and WBC programs and publishes performance benchmarks
+- [SBA Office of Entrepreneurial Development](https://www.sba.gov/about-sba/sba-locations/headquarters-offices/office-small-business-development-centers): Official SBA office page covering the SBDC, SCORE and WBC programs
 - **IRS Small Business Tax Center:** [irs.gov/businesses/small-businesses-self-employed](https://www.irs.gov/businesses/small-businesses-self-employed) complements SBDC financial advising with official tax guidance
-- **sbdc.net:** The SBDC locator maintained by America's SBDC, searchable by zip code and specialty
+- [America's SBDC](https://americassbdc.org/): National SBDC network homepage, a starting point for finding local SBDC assistance
 
 ---
 

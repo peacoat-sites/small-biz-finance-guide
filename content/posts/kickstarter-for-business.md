@@ -100,7 +100,6 @@ Kickstarter also isn't a substitute for a real business plan. The [U.S. Small Bu
 ## Sources
 
 - [Kickstarter](https://www.kickstarter.com/help/stats): Kickstarter's public stats page on funded projects and success rates
-- [IRS.gov](https://www.irs.gov/businesses/small-businesses-self-employed/crowdfunding-tax-center): IRS Crowdfunding Tax Center, covering income reporting for campaign creators
 - [Stripe](https://stripe.com/pricing): Current payment processing fee schedule
 - [U.S. Small Business Administration](https://www.sba.gov/): Business planning, funding, and legal structure guidance
 - [SCORE](https://www.score.org/): Free mentorship and campaign planning resources for small business owners

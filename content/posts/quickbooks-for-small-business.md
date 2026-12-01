@@ -114,8 +114,7 @@ If you want a solid foundation on small business accounting before you touch the
 - [Intuit QuickBooks Pricing Page](https://quickbooks.intuit.com/pricing/): Current plan pricing and feature comparison, verified July 2026
 - [U.S. Small Business Administration (SBA)](https://www.sba.gov/): Small business financial recordkeeping and cash flow guidance
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/): Small business financial management resources
-- Intuit ProAdvisor Program documentation: Feature-level detail on QuickBooks Online tiers, 2026
-- Piper, Mike. *Accounting Made Simple* (2013): Core accounting concepts for non-accountants
+- [Piper (2013), Accounting Made Simple: Accounting Explained in 100 Pages or Less](https://books.google.com/books/about/Accounting_Made_Simple.html?id=MoALMQAACAAJ): Core accounting concepts for non-accountants
 
 ---
 

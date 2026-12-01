@@ -73,7 +73,7 @@ The SBA is not in the business of making itself smaller. This proposal expands a
 - [SBA Issues Proposed Rules on Industry Size Standards, SBA Office of Advocacy](https://advocacy.sba.gov/2026/08/20/sba-issues-proposed-rules-on-industry-size-standards-and-revised-size-standards-methodology/) (August 20, 2026)
 - [SBA Proposes to Fundamentally Redefine 'Small Business', Wiley Law](https://www.wiley.law/alert-SBA-Proposes-to-Fundamentally-Redefine-Small-Business) (August 2026)
 - [Small Is About to Get a Lot Bigger, Government Contracts Law Blog](https://www.governmentcontractslaw.com/2026/08/small-is-about-to-get-a-lot-bigger-sba-proposes-to-rewrite-the-size-standards-for-nearly-every-industry-that-sells-to-the-government/) (August 2026)
-- [SBA's Proposed Expansion of Small Business Program Eligibility, Congressional Research Service](https://www.congress.gov/crs-product/IN12740) (2026)
+- [Congressional Research Service, SBA's Proposed Expansion of Small Business Program Eligibility](https://www.congress.gov/crs-product/IN12740): CRS Insight IN12740 on proposed SBA eligibility changes
 - [Best Small Business Loans of November 2026, NerdWallet](https://www.nerdwallet.com/business/loans/best) (November 2026)
 - [Comment Period Extension, Regulations.gov Docket SBA-2026-0199](https://www.regulations.gov/document/SBA-2026-0199-2726) (September 2026)
 

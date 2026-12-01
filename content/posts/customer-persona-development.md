@@ -92,7 +92,6 @@ A good trigger for an unscheduled review: when your close rate drops without an 
 - [Clayton Christensen Institute](https://www.christenseninstitute.org/): Research and articles on the Jobs to Be Done framework
 - [Nielsen Norman Group](https://www.nngroup.com/): Research-backed articles on persona development methodology and user research best practices
 - [Harvard Business Review](https://hbr.org/): Articles on customer segmentation strategy and market research practice
-- *Competing Against Luck* by Clayton Christensen et al. (HarperCollins): Foundational text on the Jobs to Be Done theory
 
 ---
 
