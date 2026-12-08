@@ -1,302 +1,181 @@
-<div class="startup-costs-widget">
-  {{- $data := site.Data.startup_costs -}}
 
-  <div class="sc-disclaimer">
-    <p><strong>⚠️ Disclaimer:</strong> {{ $data.meta.disclaimer }}</p>
-  </div>
+<style>
+.lc { margin:30px 0; border:1px solid var(--border); border-radius:14px; overflow:hidden; font-variant-numeric:tabular-nums }
+.lc-head { padding:15px 20px; background:var(--surface2); font-weight:800; font-size:1.1rem }
+.lc-body { padding:20px }
+.lc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(165px,1fr)); gap:14px; margin-bottom:16px }
+.lc label { display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--muted) }
+.lc input, .lc select {
+  width:100%; padding:12px 13px; border:1.5px solid var(--border-strong); border-radius:10px;
+  font-size:16px; color:var(--text); background:var(--surface); box-sizing:border-box;
+  font-family:inherit; transition:border-color .15s,box-shadow .15s
+}
+.lc input:focus, .lc select:focus {
+  outline:none; border-color:var(--accent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)
+}
+.lc-results { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; margin-top:20px }
+.lc .rc { background:var(--surface2); border-radius:12px; padding:14px 16px; text-align:center }
+.lc .rl { display:block; font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+.lc .rv { display:block; font-size:1.7rem; font-weight:800; color:var(--accent); line-height:1.15; margin:2px 0 }
+.lc .rs { display:block; font-size:11.5px; color:var(--muted) }
+.lc-callout {
+  margin-top:16px; padding:14px 18px; border-radius:12px;
+  background:color-mix(in srgb,var(--accent) 10%,#fff);
+  border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+  font-size:.95rem; line-height:1.5
+}
+.lc-callout b { color:var(--accent) }
+.lc-note { margin:16px 0 0; font-size:12px; color:var(--stone); line-height:1.5 }
+.lc-divider { border:none; border-top:1px solid var(--border); margin:24px 0 }
+.lc-section-title { font-weight:700; font-size:1rem; margin:0 0 14px; color:var(--text) }
+@media(max-width:560px){ .lc .rv{font-size:1.4rem} }
+</style>
 
-  <!-- Tier Selection -->
-  <div class="sc-tiers">
-    <h3>Startup Cost by Capital Tier</h3>
-    <div class="tier-grid">
-      {{- range $data.tier_groups }}
-      <div class="tier-card">
-        <h4>{{ .label }}</h4>
-        <p class="tier-range">{{ .cost_range }}</p>
-        <ul class="tier-industries">
-          {{- range .industries }}<li>{{ . }}</li>{{ end }}
-        </ul>
-      </div>
-      {{- end }}
+<div class="lc">
+  <div class="lc-head">Business Loan Calculator</div>
+  <div class="lc-body">
+
+    <!-- Section A: Standard Loan -->
+    <p class="lc-section-title">Standard Term Loan</p>
+    <div class="lc-grid">
+      <label>Loan Amount ($)
+        <input type="number" id="lc-principal" value="50000" min="1000" step="1000" oninput="lcCalc()">
+      </label>
+      <label>Annual Interest Rate (%)
+        <input type="number" id="lc-rate" value="7.5" min="0.1" max="50" step="0.1" oninput="lcCalc()">
+      </label>
+      <label>Loan Term
+        <select id="lc-term" onchange="lcCalc()">
+          <option value="12">1 Year</option>
+          <option value="24">2 Years</option>
+          <option value="36" selected>3 Years</option>
+          <option value="60">5 Years</option>
+          <option value="84">7 Years</option>
+          <option value="120">10 Years</option>
+        </select>
+      </label>
+      <label>Monthly Revenue ($ optional)
+        <input type="number" id="lc-revenue" value="" min="0" step="500" placeholder="e.g. 20000" oninput="lcCalc()">
+      </label>
     </div>
-  </div>
 
-  <!-- Industry Breakdown Table -->
-  <div class="sc-industries">
-    <h3>Detailed Breakdown by Industry (2026)</h3>
-    <table class="sc-table">
-      <thead>
-        <tr>
-          <th>Industry</th>
-          <th>Typical Cost</th>
-          <th>Range</th>
-          <th>Timeline</th>
-          <th>Break-Even</th>
-          <th>Success Rate</th>
-        </tr>
-      </thead>
-      <tbody>
-        {{- range $data.industries }}
-        <tr>
-          <td><strong>{{ .name }}</strong></td>
-          <td>${{ .startup_cost_typical | humanize }}</td>
-          <td>${{ .startup_cost_min | humanize }} - ${{ .startup_cost_max | humanize }}</td>
-          <td>{{ .timeline_to_launch }}</td>
-          <td>{{ .profitability_timeline }}</td>
-          <td>{{ mul .success_rate 100 }}%</td>
-        </tr>
-        {{- end }}
-      </tbody>
-    </table>
-  </div>
-
-  <!-- Hidden Costs -->
-  <div class="sc-hidden">
-    <h3>Hidden Costs (Almost Nobody Budgets These)</h3>
-    <div class="hidden-costs">
-      {{- range $data.hidden_costs }}
-      <div class="hidden-cost-item">
-        <h4>{{ .item }}</h4>
-        <p class="cost-value">${{ .typical_cost }}</p>
-        <p class="cost-category">{{ .category | title }}</p>
-        {{- if .note }}<p class="cost-note">{{ .note }}</p>{{ end }}
-      </div>
-      {{- end }}
+    <div class="lc-results" id="lc-results">
+      <div class="rc"><span class="rl">Monthly Payment</span><span class="rv" id="lc-monthly">—</span><span class="rs">per month</span></div>
+      <div class="rc"><span class="rl">Total Interest</span><span class="rv" id="lc-interest">—</span><span class="rs">over loan life</span></div>
+      <div class="rc"><span class="rl">Total Cost</span><span class="rv" id="lc-total">—</span><span class="rs">principal + interest</span></div>
+      <div class="rc"><span class="rl">Payoff Date</span><span class="rv" id="lc-payoff" style="font-size:1.2rem">—</span><span class="rs">estimated</span></div>
     </div>
-    <p class="hidden-callout"><strong>💰 Working Capital Reality:</strong> You need 6-12 months of personal burn rate on top of startup costs. This is often 2-3× larger than the initial investment.</p>
-  </div>
 
-  <!-- 2026 Trends -->
-  <div class="sc-trends">
-    <h3>2026 Startup Cost Trends</h3>
-    <div class="trends-list">
-      {{- range $data.trends }}
-      <div class="trend-item">
-        <span class="trend-metric">{{ .metric }}</span>
-        <span class="trend-value">{{ .value }}</span>
-      </div>
-      {{- end }}
+    <div class="lc-callout" id="lc-callout" style="display:none"></div>
+
+    <hr class="lc-divider">
+
+    <!-- Section B: Factor Rate Converter -->
+    <p class="lc-section-title">Factor Rate → APR Converter (MCAs &amp; Short-Term Loans)</p>
+    <div class="lc-grid">
+      <label>Loan / Advance Amount ($)
+        <input type="number" id="fr-principal" value="25000" min="1000" step="1000" oninput="frCalc()">
+      </label>
+      <label>Factor Rate (e.g. 1.35)
+        <input type="number" id="fr-factor" value="1.35" min="1.01" max="2.5" step="0.01" oninput="frCalc()">
+      </label>
+      <label>Repayment Term (months)
+        <input type="number" id="fr-months" value="12" min="1" max="36" step="1" oninput="frCalc()">
+      </label>
     </div>
-  </div>
 
-  <div class="sc-sources">
-    <h4>Data Sources</h4>
-    <ul>
-      <li><a href="https://www.sba.gov/">SBA Office of Advocacy Startup Data</a></li>
-      <li><a href="https://www.score.org/">SCORE Business Mentoring</a></li>
-      <li>Industry surveys (2024-2026)</li>
-      <li>Personal consulting experience (500+ startup budgets reviewed)</li>
-    </ul>
+    <div class="lc-results">
+      <div class="rc"><span class="rl">Total Repayment</span><span class="rv" id="fr-total">—</span><span class="rs">principal × factor</span></div>
+      <div class="rc"><span class="rl">Daily Payment</span><span class="rv" id="fr-daily">—</span><span class="rs">÷ (months × 30)</span></div>
+      <div class="rc"><span class="rl">Effective APR</span><span class="rv" id="fr-apr">—</span><span class="rs">annualized cost</span></div>
+      <div class="rc"><span class="rl">Cost of Capital</span><span class="rv" id="fr-cost">—</span><span class="rs">total interest</span></div>
+    </div>
+
+    <div class="lc-callout" id="fr-callout" style="display:none"></div>
+
+    <p class="lc-note">⚠ Disclaimer: This calculator is for estimation only and does not constitute financial advice. Actual loan terms vary by lender. Consult a licensed financial professional before taking on business debt.</p>
   </div>
 </div>
 
-<style>
-.startup-costs-widget {
-  max-width: 1000px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-}
+<script>
+(function(){
+  var fmt = function(n){ return '$'+n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0}); };
+  var fmtD = function(n){ return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}); };
 
-.sc-disclaimer {
-  background: #fffaf0;
-  border-left: 4px solid #ff9800;
-  padding: 12px 16px;
-  margin-bottom: 24px;
-  border-radius: 4px;
-  font-size: 0.9em;
-}
+  function lcCalc(){
+    var P = parseFloat(document.getElementById('lc-principal').value)||0;
+    var annualRate = parseFloat(document.getElementById('lc-rate').value)||0;
+    var n = parseInt(document.getElementById('lc-term').value)||36;
+    var rev = parseFloat(document.getElementById('lc-revenue').value)||0;
+    if(P<=0||annualRate<=0||n<=0){ return; }
 
-.sc-tiers {
-  margin-bottom: 32px;
-}
+    var r = annualRate/100/12;
+    var payment = P * r / (1 - Math.pow(1+r,-n));
+    var totalCost = payment * n;
+    var totalInterest = totalCost - P;
 
-.tier-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
+    var payoffDate = new Date();
+    payoffDate.setMonth(payoffDate.getMonth() + n);
+    var payoffStr = payoffDate.toLocaleDateString('en-US',{month:'short',year:'numeric'});
 
-.tier-card {
-  background: #f5f5f5;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 16px;
-}
+    document.getElementById('lc-monthly').textContent = fmtD(payment);
+    document.getElementById('lc-interest').textContent = fmt(Math.round(totalInterest));
+    document.getElementById('lc-total').textContent = fmt(Math.round(totalCost));
+    document.getElementById('lc-payoff').textContent = payoffStr;
 
-.tier-card h4 {
-  margin-top: 0;
-  font-size: 0.95em;
-  color: #333;
-}
-
-.tier-range {
-  font-size: 1.1em;
-  font-weight: 700;
-  color: #c9a84c;
-  margin: 8px 0;
-}
-
-.tier-industries {
-  font-size: 0.85em;
-  color: #666;
-  padding-left: 20px;
-}
-
-.sc-industries {
-  margin-bottom: 32px;
-}
-
-.sc-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-bottom: 24px;
-  font-size: 0.9em;
-}
-
-.sc-table thead {
-  background: #f5f5f5;
-}
-
-.sc-table th, .sc-table td {
-  padding: 12px;
-  text-align: left;
-  border-bottom: 1px solid #ddd;
-}
-
-.sc-table th {
-  font-weight: 600;
-  color: #333;
-}
-
-.sc-table tbody tr:hover {
-  background: #fafafa;
-}
-
-.sc-hidden {
-  margin-bottom: 32px;
-}
-
-.hidden-costs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.hidden-cost-item {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 14px;
-}
-
-.hidden-cost-item h4 {
-  margin-top: 0;
-  font-size: 0.9em;
-  color: #333;
-}
-
-.cost-value {
-  font-size: 1.2em;
-  font-weight: 700;
-  color: #d32f2f;
-  margin: 6px 0;
-}
-
-.cost-category {
-  font-size: 0.85em;
-  color: #999;
-  margin: 0;
-}
-
-.cost-note {
-  font-size: 0.8em;
-  color: #666;
-  margin-top: 8px;
-}
-
-.hidden-callout {
-  background: #fff3e0;
-  border-left: 4px solid #ff9800;
-  padding: 12px 16px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  color: #333;
-}
-
-.sc-trends {
-  margin-bottom: 32px;
-}
-
-.trends-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 16px;
-}
-
-.trend-item {
-  background: #f5f5f5;
-  padding: 14px;
-  border-radius: 6px;
-  border-left: 4px solid #c9a84c;
-}
-
-.trend-metric {
-  font-weight: 600;
-  color: #333;
-  display: block;
-  margin-bottom: 6px;
-}
-
-.trend-value {
-  font-size: 0.9em;
-  color: #666;
-}
-
-.sc-sources {
-  background: #f5f5f5;
-  border-radius: 6px;
-  padding: 16px;
-  margin-top: 24px;
-}
-
-.sc-sources h4 {
-  margin-top: 0;
-}
-
-.sc-sources ul {
-  margin: 12px 0;
-  padding-left: 24px;
-}
-
-.sc-sources li {
-  margin-bottom: 8px;
-}
-
-.sc-sources a {
-  color: #0066cc;
-  text-decoration: none;
-}
-
-.sc-sources a:hover {
-  text-decoration: underline;
-}
-
-.startup-costs-widget h3 {
-  margin-top: 32px;
-  margin-bottom: 16px;
-  font-size: 1.3em;
-}
-
-@media (max-width: 600px) {
-  .tier-grid, .hidden-costs, .trends-list {
-    grid-template-columns: 1fr;
+    var callout = document.getElementById('lc-callout');
+    var msgs = [];
+    if(rev>0){
+      var dscr = rev/payment;
+      msgs.push('Your <b>DSCR</b> (debt service coverage ratio) is <b>'+dscr.toFixed(2)+'x</b>. Most lenders require ≥1.25x.');
+    }
+    msgs.push('Interest cost is <b>'+((totalInterest/P)*100).toFixed(1)+'%</b> of your principal over the loan life.');
+    callout.innerHTML = msgs.join(' &nbsp;·&nbsp; ');
+    callout.style.display = 'block';
   }
-  .sc-table {
-    font-size: 0.8em;
+
+  function frCalc(){
+    var P = parseFloat(document.getElementById('fr-principal').value)||0;
+    var factor = parseFloat(document.getElementById('fr-factor').value)||0;
+    var months = parseFloat(document.getElementById('fr-months').value)||0;
+    if(P<=0||factor<=1||months<=0){ return; }
+
+    var totalRepay = P * factor;
+    var cost = totalRepay - P;
+    var days = months * 30;
+    var dailyPayment = totalRepay / days;
+
+    // Approximate APR via Newton's method on the daily payment annuity
+    // totalRepay = P * r_daily / (1-(1+r_daily)^-days) * days ... simpler: bisection on monthly equiv
+    // Use monthly: monthly_payment = totalRepay/months; solve for r in P = pmt*(1-(1+r)^-months)/r
+    var pmt = totalRepay / months;
+    var rLo = 0.0001, rHi = 5.0, rMid, iter=0;
+    while(iter<100){
+      rMid = (rLo+rHi)/2;
+      var pv = pmt*(1-Math.pow(1+rMid,-months))/rMid;
+      if(pv>P){ rLo=rMid; }else{ rHi=rMid; }
+      if(Math.abs(pv-P)<0.01) break;
+      iter++;
+    }
+    var apr = rMid * 12 * 100;
+
+    document.getElementById('fr-total').textContent = fmt(Math.round(totalRepay));
+    document.getElementById('fr-daily').textContent = fmtD(dailyPayment);
+    document.getElementById('fr-apr').textContent = apr.toFixed(1)+'%';
+    document.getElementById('fr-cost').textContent = fmt(Math.round(cost));
+
+    var callout = document.getElementById('fr-callout');
+    callout.innerHTML = 'A factor rate of <b>'+factor.toFixed(2)+'</b> on a '+months+'-month term is equivalent to an APR of roughly <b>'+apr.toFixed(1)+'%</b>. Factor-rate products (MCAs) are typically far more expensive than traditional bank loans — compare carefully before signing.';
+    callout.style.display='block';
   }
-}
-</style>
+
+  window.lcCalc = lcCalc;
+  window.frCalc = frCalc;
+  lcCalc();
+  frCalc();
+})();
+</script>
 <style>/* dark-mode: light widget boxes re-tinted from the dark surface */
 @media (prefers-color-scheme: dark) {
   :root body .lc-callout { background: color-mix(in srgb,var(--accent) 10%, var(--surface)) !important; border-color: var(--border); }
