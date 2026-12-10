@@ -96,7 +96,7 @@ Owing money and paying late are different problems. Filing on time and paying wh
 
 If you can't pay in full, the IRS offers payment plans through its online payment agreement tool. Interest accrues on the unpaid balance regardless. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/) has plain-language material on handling debts and payment obligations, and [SCORE](https://www.score.org/) offers free mentoring if cash flow is what's squeezing you.
 
-Don't put a tax bill on a high-interest [credit card](/small-business-credit-card-guide/) without comparing it to the IRS plan first. The IRS rate is usually lower.
+Don't put a tax bill on a high-interest credit card without comparing it to the IRS plan first. The IRS rate is usually lower.
 
 ## Could your structure be the reason?
 

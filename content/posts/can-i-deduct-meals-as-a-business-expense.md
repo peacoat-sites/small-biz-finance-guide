@@ -90,7 +90,7 @@ A workable routine:
 2. Write the attendees and the purpose on the receipt, or in your accounting app's note field, the same day.
 3. Categorize it as "Meals (50%)" or a separate account for 100% items, so your bookkeeper or CPA doesn't have to guess at year-end.
 
-What goes wrong: people reconstruct this in March from a [credit card](/small-business-credit-card-guide/) statement. A statement shows the restaurant and the amount. It doesn't show who you ate with or why. Reconstructed records are weaker if you're ever questioned.
+What goes wrong: people reconstruct this in March from a credit card statement. A statement shows the restaurant and the amount. It doesn't show who you ate with or why. Reconstructed records are weaker if you're ever questioned.
 
 If you want a weekly rhythm for this sort of thing, the [bookkeeping checklist](/small-business-bookkeeping-checklist/) covers recurring tasks and federal deadlines.
 
