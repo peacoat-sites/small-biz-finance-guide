@@ -45,3 +45,12 @@
 /irs-audit-triggers-small-business/ /small-business-audit-risk-factors/ 301
 /how-to-read-a-profit-and-loss-statement-for-small-business/ /income-statement-guide-small-business/ 301
 /sba-commercial-real-estate-loan/ /sba-504-loan-commercial-property/ 301
+# 2026-12-10: removed URLs that search engines still send visitors to
+/employee-classification-audit/ /misclassification-penalties-irs/ 301
+/employee-classification-audit /misclassification-penalties-irs/ 301
+/how-to-write-a-startup-financial-plan-for-investors /small-business-financial-statements/ 301
+/how-to-write-a-startup-financial-plan-for-investors/ /small-business-financial-statements/ 301
+/quarterly-estimated-taxes-small-business/ /why-do-i-owe-taxes-this-year/ 301
+/quarterly-estimated-taxes-small-business /why-do-i-owe-taxes-this-year/ 301
+/the-obbba-childcare-credit-most-small-businesses-are-ignoring /small-business-employee-benefits/ 301
+/the-obbba-childcare-credit-most-small-businesses-are-ignoring/ /small-business-employee-benefits/ 301
