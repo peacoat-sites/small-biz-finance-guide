@@ -132,8 +132,6 @@ If you want a more structured approach to this, [*Profit First* by Mike Michalow
 
 The hardest part of all of this isn't the math. It's building the habit of looking at the numbers regularly, before you need to, not just when something feels wrong. Financial statements aren't a report card handed to you by someone else. They're a tool you own. Successful business owners treat financial statements as a decision-making tool rather than something to avoid. You don't have to become an accountant. You just have to become someone who understands their own business.
 
-## Sources
-
 ---
 
 *This article is for general informational purposes only and does not constitute financial, tax, or legal advice. Business finance and tax rules vary by entity type, state, and individual circumstances. Consult a qualified CPA, enrolled agent, or business attorney for advice specific to your situation.*
