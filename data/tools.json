@@ -1,15 +1,15 @@
 [
   {
-    "label": "Business Structure",
+    "label": "Business Structure Comparison",
     "url": "/business-structure-comparison/",
-    "icon": "🧮",
+    "icon": "🏛️",
     "match": [
       "structure"
     ],
     "desc": "Compare LLC, S-corp, and sole proprietor side by side for your business."
   },
   {
-    "label": "Small Business",
+    "label": "Small Business Benchmarks",
     "url": "/small-business-benchmarks/",
     "icon": "📈",
     "match": [
@@ -18,7 +18,7 @@
     "desc": "Benchmark your revenue and costs against typical businesses in your industry."
   },
   {
-    "label": "Llc Vs Scorp Quiz",
+    "label": "LLC vs. S Corp Quiz",
     "url": "/llc-vs-scorp-quiz/",
     "icon": "🧭",
     "match": [
@@ -28,7 +28,7 @@
     "desc": "Answer a few questions to see whether an LLC or S-corp fits you."
   },
   {
-    "label": "SBA Loan Calc",
+    "label": "SBA Loan Calculator",
     "url": "/sba-loan-calculator/",
     "icon": "🧮",
     "match": [
