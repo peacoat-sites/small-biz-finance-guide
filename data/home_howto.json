@@ -1,0 +1,31 @@
+{
+ "title": "How to separate business and personal money",
+ "steps": [
+  {
+   "icon": "landmark",
+   "title": "Open business accounts",
+   "text": "Open a dedicated business checking account under your business name with your EIN, and add a business credit card for business spending."
+  },
+  {
+   "icon": "wallet",
+   "title": "Keep money flowing correctly",
+   "text": "Put all business revenue into the business account and pay all business expenses from it, with personal expenses never touching it."
+  },
+  {
+   "icon": "banknote",
+   "title": "Pay yourself properly",
+   "text": "Compensate yourself through a defined, documented method for your business structure, such as an owner's draw, salary or partnership draws."
+  },
+  {
+   "icon": "calculator",
+   "title": "Set up accounting software",
+   "text": "Connect your business bank account and credit card to accounting software, then categorize transactions weekly and reconcile monthly."
+  },
+  {
+   "icon": "calendar-check",
+   "title": "Review with a CPA",
+   "text": "Write a simple expense policy, then talk to a CPA at least once a year, not just at tax time."
+  }
+ ],
+ "url": "/how-to-separate-business-personal-finances/"
+}
