@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Prepare before you apply for a loan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Gather your numbers",
+   "",
+   "Ask for soft pull prequalification",
+   "Compare offers in APR terms",
+   "Read collateral and guarantee language"
+  ],
+  "watch": {
+   "4": "Applying everywhere at once is a mistake. Each hard inquiry can ding your score a little, and a pile of declines wastes weeks.",
+   "5": "Also be wary of any lender that asks for an upfront fee before approval, or that pressures you to sign the same day."
+  }
+ }
+}
