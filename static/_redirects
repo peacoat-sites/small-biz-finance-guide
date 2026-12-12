@@ -163,3 +163,6 @@
 /tags/start / 301
 /tags/year-end/ / 301
 /tags/year-end / 301
+# 2026-12-12: old URLs still requested (GA4 404 report)
+/revenue-based-financing-explained/ /glossary/ 301
+/revenue-based-financing-explained /glossary/ 301
