@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the SBA's new $10 million loan limit impacts small businesses, which industries qualify, and whether this funding increase truly helps entrepreneur"
 image: "/img/heroes/4386451.jpg"
 categories: ["trending"]
-tags: ["sba's", "million", "loan", "limit:", "actually"]
+tags: ["sba loans", "business loans"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

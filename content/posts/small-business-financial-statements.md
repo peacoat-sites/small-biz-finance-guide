@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to read and understand small business financial statements, including balance sheets, income statements, and cash flow reports to track your business "
 image: "/img/heroes/33175651.jpg"
 categories: ["Accounting"]
-tags: ["small", "business", "financial", "statements"]
+tags: ["financial statements", "cash flow", "bookkeeping"]
 slug: "small-business-financial-statements"
 affiliate_disclosure: true
 faqs:

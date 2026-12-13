@@ -7,7 +7,7 @@ draft: true
 description: "Compare top accounting software with detailed pricing, features, and ratings. Find the right solution for your business needs."
 image: "/img/heroes/33175651.jpg"
 categories: ["Accounting"]
-tags: ["accounting", "software", "comparison"]
+tags: ["accounting software", "bookkeeping"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

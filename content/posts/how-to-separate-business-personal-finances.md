@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to separate business and personal finances with simple steps. Open a business account, track expenses, and protect your financial health today."
 image: "/img/heroes/35230300.jpg"
 categories: ["Accounting"]
-tags: ["separate", "business", "personal", "finances"]
+tags: ["business banking", "bookkeeping"]
 slug: "how-to-separate-business-personal-finances"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Get a startup business loan with no revenue. Explore top lenders, funding options, and tips to secure financing even before your business generates income."
 image: "/img/heroes/32319625.jpg"
 categories: ["Financing"]
-tags: ["startup", "business", "loan", "revenue"]
+tags: ["business loans", "startup funding"]
 slug: "startup-business-loan-no-revenue"
 affiliate_disclosure: true
 faqs:

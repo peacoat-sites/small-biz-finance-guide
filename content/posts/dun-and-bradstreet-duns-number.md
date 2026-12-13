@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a Dun and Bradstreet DUNS number is, why your business needs one, and how to register for free to build business credit and credibility."
 image: "/img/heroes/7109314.jpg"
 categories: ["Credit"]
-tags: ["bradstreet", "duns", "number"]
+tags: ["business credit", "business loans"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

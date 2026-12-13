@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to sell your small business successfully with our step-by-step guide covering valuation, finding buyers, negotiations, and closing the deal for maximu"
 image: "/img/heroes/36812105.jpg"
 categories: ["Strategy"]
-tags: ["selling", "small", "business", "guide"]
+tags: ["business sale", "business valuation"]
 slug: "selling-a-small-business-guide"
 affiliate_disclosure: true
 faqs:

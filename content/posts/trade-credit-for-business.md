@@ -6,7 +6,7 @@ draft: true
 description: "Discover how trade credit can boost your business cash flow, build supplier relationships, and fuel growth. Learn types, benefits, and how to qualify today."
 image: "/img/heroes/7821473.jpg"
 categories: ["Credit"]
-tags: ["trade", "credit", "business"]
+tags: ["cash flow", "business credit"]
 slug: "trade-credit-for-business"
 affiliate_disclosure: true
 faqs:

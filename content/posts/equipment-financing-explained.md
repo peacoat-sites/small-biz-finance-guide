@@ -5,7 +5,7 @@ draft: false
 description: "Discover how equipment financing works, explore loan and lease options, and learn how to fund essential business tools without draining your cash reserves."
 image: "/img/heroes/4968573.jpg"
 categories: ["Financing"]
-tags: ["equipment", "financing", "explained"]
+tags: ["equipment financing", "business loans", "cash flow"]
 slug: "equipment-financing-explained"
 affiliate_disclosure: true
 faqs:

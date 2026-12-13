@@ -5,7 +5,7 @@ draft: false
 description: "Calculate your business loan monthly payment, total interest, and payoff date instantly. Includes a factor rate to APR converter for MCAs and short-term loans."
 image: "/img/heroes/6863183.jpg"
 categories: ["Banking"]
-tags: ["business loan", "calculator", "financing", "APR", "MCA"]
+tags: ["business loans", "lending rates"]
 slug: "business-loan-calculator"
 author: "Amanda Pierce"
 affiliate_disclosure: true

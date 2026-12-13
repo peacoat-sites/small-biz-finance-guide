@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the new $2,000 1099 threshold impacts your small business. Discover what steps to take now to stay compliant and avoid costly IRS penalties."
 image: "/img/heroes/6927355.jpg"
 categories: ["trending"]
-tags: ["$2,000", "1099", "threshold:", "what", "small"]
+tags: ["compliance", "independent contractors", "taxes"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

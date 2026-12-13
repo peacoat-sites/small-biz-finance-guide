@@ -5,7 +5,7 @@ draft: false
 description: "Learn how small businesses can launch and grow online sales with practical e-commerce strategies, platform options, and step-by-step setup guidance."
 image: "/img/heroes/7289708.jpg"
 categories: ["Strategy"]
-tags: ["e-commerce", "small", "business"]
+tags: ["online business", "sales", "marketing"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

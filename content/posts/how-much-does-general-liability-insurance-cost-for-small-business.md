@@ -5,7 +5,7 @@ draft: false
 description: "Find out how much general liability insurance costs for small businesses. Get average pricing, key cost factors, and tips to help you find the best coverage at "
 image: "/img/heroes/7731329.jpg"
 categories: ["Insurance"]
-tags: ["much", "does", "general", "liability", "insurance"]
+tags: ["insurance", "risk management"]
 slug: "how-much-does-general-liability-insurance-cost-for-small-business"
 affiliate_disclosure: true
 faqs:

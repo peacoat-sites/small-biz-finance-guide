@@ -7,7 +7,7 @@ draft: true
 description: "Learn how much of your cell phone expense is tax deductible. Understand the business use percentage rules and documentation requirements for claiming deductions"
 image: "/img/heroes/3782208.jpg"
 categories: ["Taxes"]
-tags: ["write", "cell", "phone", "business"]
+tags: ["tax deductions", "taxes"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

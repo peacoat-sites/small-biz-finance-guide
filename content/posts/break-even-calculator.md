@@ -5,7 +5,7 @@ draft: false
 description: "Find your monthly break-even point in units and revenue instantly. Includes a self-employment tax estimator to help freelancers and sole proprietors plan quarterly taxes."
 image: "/img/heroes/7681097.jpg"
 categories: ["Accounting"]
-tags: ["break-even", "calculator", "self-employment tax", "SE tax", "profitability"]
+tags: ["profit margin", "self-employment tax"]
 slug: "break-even-calculator"
 author: "Amanda Pierce"
 affiliate_disclosure: true

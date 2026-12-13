@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best cash flow forecast template for startups to track income, expenses, and runway so you can make smarter financial decisions early."
 image: "/img/heroes/7873576.jpg"
 categories: ["Cash Flow"]
-tags: ["what", "good", "cash", "flow", "forecast"]
+tags: ["cash flow", "startup funding"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

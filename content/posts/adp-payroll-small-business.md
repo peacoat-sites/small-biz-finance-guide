@@ -6,7 +6,7 @@ draft: true
 description: "Discover how ADP payroll helps small businesses save time, stay compliant, and pay employees accurately with easy-to-use tools and expert support."
 image: "/img/heroes/8475171.jpg"
 categories: ["Payroll"]
-tags: ["payroll", "small", "business"]
+tags: ["payroll", "compliance"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

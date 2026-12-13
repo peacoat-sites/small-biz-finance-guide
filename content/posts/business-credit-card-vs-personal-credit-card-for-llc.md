@@ -6,7 +6,7 @@ draft: true
 description: "Compare business vs personal credit cards for your LLC. Learn which protects liability, builds business credit, and offers the best rewards for owners."
 image: "/img/heroes/6994264.jpg"
 categories: ["Credit"]
-tags: ["business", "credit", "card", "personal", "credit"]
+tags: ["credit cards", "business credit"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

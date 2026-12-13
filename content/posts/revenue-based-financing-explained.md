@@ -7,7 +7,7 @@ draft: true
 description: "Learn how revenue-based financing works for growing businesses. Understand the terms, costs, and when RBF makes sense for your company."
 image: "/img/heroes/33175651.jpg"
 categories: ["Financing"]
-tags: ["revenue-based", "financing", "explained"]
+tags: ["business loans", "cash flow"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

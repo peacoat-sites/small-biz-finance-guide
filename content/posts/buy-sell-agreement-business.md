@@ -7,7 +7,7 @@ draft: true
 description: "Learn what buy-sell agreements are, why they matter for business owners, and how to structure one that protects your company and co-owners."
 image: "/img/heroes/261621.jpg"
 categories: ["Strategy"]
-tags: ["buy-sell", "agreement", "business"]
+tags: ["business sale", "business structure"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

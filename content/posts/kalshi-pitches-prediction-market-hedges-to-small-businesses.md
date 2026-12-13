@@ -5,7 +5,7 @@ draft: false
 description: "Kalshi offers prediction market hedging solutions for small businesses to manage risk and uncertainty. Learn how traders can protect operations using contract d"
 image: "/img/heroes/7309456.jpg"
 categories: ["trending"]
-tags: ["kalshi", "pitches", "prediction", "market", "hedges"]
+tags: ["risk management", "online business"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

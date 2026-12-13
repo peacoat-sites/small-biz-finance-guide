@@ -6,7 +6,7 @@ draft: true
 description: "Maximize your small business taxes with vehicle deductions. Learn IRS rules, calculate mileage, and claim depreciation to reduce your tax liability today."
 image: "/img/heroes/13673160.jpg"
 categories: ["Taxes"]
-tags: ["vehicle", "deduction", "small", "business"]
+tags: ["tax deductions", "depreciation", "taxes"]
 slug: "vehicle-deduction-small-business"
 affiliate_disclosure: true
 faqs:

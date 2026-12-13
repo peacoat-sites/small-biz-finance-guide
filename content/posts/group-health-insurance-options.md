@@ -7,7 +7,7 @@ draft: true
 description: "Explore group health insurance options for employers and employees. Compare plans, costs, and coverage to find the right fit for your organization."
 image: "/img/heroes/7108268.jpg"
 categories: ["HR"]
-tags: ["group", "health", "insurance", "options"]
+tags: ["health insurance", "employee benefits"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

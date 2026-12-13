@@ -6,7 +6,7 @@ draft: true
 description: "Discover how point of sale systems work, key features to look for, top options for small businesses, and tips to choose the right POS system."
 image: "/img/heroes/8422735.jpg"
 categories: ["Banking"]
-tags: ["point", "sale", "system", "guide"]
+tags: ["payment processing", "sales"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

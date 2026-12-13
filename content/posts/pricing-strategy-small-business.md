@@ -5,7 +5,7 @@ draft: false
 description: "Discover proven pricing strategies for small businesses to boost profits, attract customers, and stay competitive. Learn how to set the right prices for growth."
 image: "/img/heroes/264636.jpg"
 categories: ["Financial Planning"]
-tags: ["pricing", "strategy", "small", "business"]
+tags: ["sales", "profit margin", "marketing"]
 slug: "pricing-strategy-small-business"
 affiliate_disclosure: true
 faqs:

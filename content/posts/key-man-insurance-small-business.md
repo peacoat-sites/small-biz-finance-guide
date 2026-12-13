@@ -6,7 +6,7 @@ draft: true
 description: "Protect your small business from losing a vital team member. Learn how key man insurance works, what it covers, and why every small business needs it."
 image: "/img/heroes/7731330.jpg"
 categories: ["Insurance"]
-tags: ["insurance", "small", "business"]
+tags: ["insurance", "risk management"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

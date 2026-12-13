@@ -7,7 +7,7 @@ draft: true
 description: "Discover how S-corp elections reduce self-employment taxes. Learn if this strategy saves you thousands and fits your business structure."
 image: "/img/heroes/6962998.jpg"
 categories: ["Business Structure"]
-tags: ["s-corp", "election", "benefits"]
+tags: ["business structure", "self-employment tax", "taxes"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

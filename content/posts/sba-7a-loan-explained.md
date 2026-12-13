@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the SBA 7a loan works, who qualifies, how much you can borrow, and how to apply. Find out if this popular small business loan is right for you."
 image: "/img/heroes/8293764.jpg"
 categories: ["Financing"]
-tags: ["loan", "explained"]
+tags: ["sba loans", "business loans"]
 slug: "sba-7a-loan-explained"
 affiliate_disclosure: true
 faqs:

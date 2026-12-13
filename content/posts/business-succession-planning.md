@@ -5,7 +5,7 @@ draft: false
 description: "Ensure your business thrives beyond you with expert succession planning strategies. Learn how to protect assets, retain key talent, and secure a smooth leadersh"
 image: "/img/heroes/5668523.jpg"
 categories: ["Strategy"]
-tags: ["business", "succession", "planning"]
+tags: ["business sale", "risk management"]
 slug: "business-succession-planning"
 affiliate_disclosure: true
 faqs:

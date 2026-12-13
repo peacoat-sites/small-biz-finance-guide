@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to calculate quarterly estimated taxes if you're self-employed. Avoid IRS penalties with our step-by-step guide to deadlines, deductions, and payment "
 image: "/img/heroes/8962520.jpg"
 categories: ["Taxes"]
-tags: ["calculate", "quarterly", "estimated", "taxes", "self"]
+tags: ["self-employment tax", "taxes", "tax deductions"]
 slug: "how-to-calculate-quarterly-estimated-taxes-for-self-employed"
 affiliate_disclosure: true
 faqs:

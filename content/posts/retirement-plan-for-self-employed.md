@@ -7,7 +7,7 @@ draft: true
 description: "Discover the top retirement plan options for self-employed workers, how each one works, and which might save you the most on taxes."
 image: "/img/heroes/8511936.jpg"
 categories: ["Benefits"]
-tags: ["retirement", "plan", "self-employed"]
+tags: ["retirement plans", "tax deductions"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

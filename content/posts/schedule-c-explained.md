@@ -7,7 +7,7 @@ draft: true
 description: "Learn how Schedule C works for self-employed income, what deductions you can claim, and how it affects your taxes."
 image: "/img/heroes/5077055.jpg"
 categories: ["Taxes"]
-tags: ["schedule", "explained"]
+tags: ["self-employment tax", "tax deductions", "taxes"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn what professional liability insurance covers, why your business needs it, and how to choose the right policy for your industry and risks."
 image: "/img/heroes/7821684.jpg"
 categories: ["Insurance"]
-tags: ["professional", "liability", "insurance"]
+tags: ["insurance", "risk management"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

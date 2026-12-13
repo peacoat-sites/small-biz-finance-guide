@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to write a startup financial plan that attracts investors. Discover key components, projections, and tips to build a compelling, fundable financial st"
 image: "/img/heroes/7876664.jpg"
 categories: ["Financial Planning"]
-tags: ["write", "startup", "financial", "plan", "investors"]
+tags: ["startup funding", "financial statements"]
 slug: "how-to-write-a-startup-financial-plan-for-investors"
 affiliate_disclosure: true
 faqs:

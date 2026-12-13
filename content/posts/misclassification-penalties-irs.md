@@ -5,7 +5,7 @@ draft: false
 description: "Learn how IRS misclassification penalties work, what fines employers face for treating employees as contractors, and how to avoid costly tax violations."
 image: "/img/heroes/6863527.jpg"
 categories: ["HR"]
-tags: ["misclassification", "penalties"]
+tags: ["independent contractors", "compliance", "taxes"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

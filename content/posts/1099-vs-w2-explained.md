@@ -6,7 +6,7 @@ draft: true
 description: "1099 vs W2 explained: Compare independent contractor and employee classifications. Learn tax differences, benefits, deductions, and which status suits you best."
 image: "/img/heroes/6929004.jpg"
 categories: ["HR"]
-tags: ["1099", "explained"]
+tags: ["independent contractors", "taxes", "tax deductions"]
 slug: "1099-vs-w2-explained"
 affiliate_disclosure: true
 faqs:

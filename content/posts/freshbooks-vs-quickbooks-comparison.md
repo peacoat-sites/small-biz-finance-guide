@@ -7,7 +7,7 @@ draft: true
 description: "Compare FreshBooks and QuickBooks across features, pricing, and ease of use to find the right accounting software for your business needs."
 image: "/img/heroes/17269117.jpg"
 categories: ["Accounting"]
-tags: ["freshbooks", "quickbooks", "comparison"]
+tags: ["accounting software", "invoicing"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

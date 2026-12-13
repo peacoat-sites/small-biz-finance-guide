@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best small business grants for startups in 2026. Find free funding opportunities to launch and grow your business without repaying a dime."
 image: "/img/heroes/7876742.jpg"
 categories: ["Financing"]
-tags: ["best", "small", "business", "grants", "startups"]
+tags: ["grants", "startup funding"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

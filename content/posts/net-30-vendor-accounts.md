@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to leverage net 30 vendor accounts to improve cash flow management and negotiate better payment terms with suppliers."
 image: "/img/heroes/7821540.jpg"
 categories: ["Credit"]
-tags: ["vendor", "accounts"]
+tags: ["cash flow", "business credit"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

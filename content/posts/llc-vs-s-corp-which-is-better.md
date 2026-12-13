@@ -7,7 +7,7 @@ draft: true
 description: "Compare LLC and S Corp structures to find out which one lowers your tax bill, protects your assets, and fits your business goals best."
 image: "/img/heroes/6684765.jpg"
 categories: ["Business Structure"]
-tags: ["corp", "which", "better"]
+tags: ["business structure", "taxes", "tax deductions"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

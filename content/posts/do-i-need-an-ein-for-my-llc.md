@@ -7,7 +7,7 @@ draft: true
 description: "Learn when your LLC needs an EIN, how to apply, and what happens if you operate without one. Clear requirements and next steps."
 image: "/img/heroes/7247407.jpg"
 categories: ["Business Structure"]
-tags: ["need"]
+tags: ["business structure", "taxes", "compliance"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

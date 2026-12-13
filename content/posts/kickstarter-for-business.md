@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to use Kickstarter to launch your business idea, engage customers early, and validate your product before scaling production."
 image: "/img/heroes/34811873.jpg"
 categories: ["Financing"]
-tags: ["kickstarter", "business"]
+tags: ["startup funding", "marketing"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

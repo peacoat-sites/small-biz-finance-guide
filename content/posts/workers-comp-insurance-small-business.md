@@ -6,7 +6,7 @@ draft: true
 description: "Workers compensation insurance protects your small business employees and finances. Learn coverage requirements, costs, and how to choose the best policy today."
 image: "/img/heroes/8961556.jpg"
 categories: ["Insurance"]
-tags: ["workers", "comp", "insurance", "small", "business"]
+tags: ["insurance", "risk management", "payroll"]
 slug: "workers-comp-insurance-small-business"
 affiliate_disclosure: true
 faqs:

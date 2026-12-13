@@ -5,7 +5,7 @@ draft: false
 description: "Learn which meals qualify as business expenses, IRS deduction rules, and how to document meals for maximum tax savings."
 image: "/img/heroes/4427959.jpg"
 categories: ["Taxes"]
-tags: ["deduct", "meals", "business", "expense"]
+tags: ["tax deductions", "taxes"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

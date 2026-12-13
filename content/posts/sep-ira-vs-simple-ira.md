@@ -5,7 +5,7 @@ draft: false
 description: "Compare SEP IRA vs SIMPLE IRA to find the best retirement plan for your business. Learn contribution limits, eligibility rules, and key differences to maximize "
 image: "/img/heroes/7821474.jpg"
 categories: ["Benefits"]
-tags: ["SIMPLE"]
+tags: ["retirement plans", "taxes", "tax deductions"]
 slug: "sep-ira-vs-simple-ira"
 affiliate_disclosure: true
 author: "Amanda Pierce"

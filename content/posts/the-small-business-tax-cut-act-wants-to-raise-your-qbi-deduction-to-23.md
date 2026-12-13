@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the Small Business Tax Cut Act proposes raising the QBI deduction from 20% to 23%, potentially saving small business owners thousands in taxes."
 image: "/img/heroes/6929014.jpg"
 categories: ["trending"]
-tags: ["small", "business", "wants", "raise", "your"]
+tags: ["tax deductions", "taxes"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

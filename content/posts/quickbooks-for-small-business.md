@@ -6,7 +6,7 @@ draft: false
 description: "Learn how QuickBooks helps small businesses manage finances, invoicing, and taxes. Discover setup tips, key features, and whether it's right for your company."
 image: "/img/heroes/8297351.jpg"
 categories: ["Accounting"]
-tags: ["quickbooks", "small", "business"]
+tags: ["accounting software", "bookkeeping", "invoicing"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

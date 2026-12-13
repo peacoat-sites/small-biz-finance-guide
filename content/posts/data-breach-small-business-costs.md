@@ -6,7 +6,7 @@ draft: true
 description: "Discover the real costs of a data breach for small businesses, from fines and legal fees to lost customers and recovery expenses."
 image: "/img/heroes/7289707.jpg"
 categories: ["Insurance"]
-tags: ["data", "breach", "small", "business", "costs"]
+tags: ["risk management", "compliance", "insurance"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

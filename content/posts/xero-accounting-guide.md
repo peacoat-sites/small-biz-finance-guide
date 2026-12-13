@@ -6,7 +6,7 @@ draft: true
 description: "Master Xero accounting with our complete guide covering invoicing, bank reconciliation, payroll, reporting, and tips to manage your finances efficiently."
 image: "/img/heroes/3770382.jpg"
 categories: ["Accounting"]
-tags: ["xero", "accounting", "guide"]
+tags: ["accounting software", "bookkeeping", "invoicing"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

@@ -7,7 +7,7 @@ draft: true
 description: "Explore Gusto's payroll software capabilities, costs, and ease of use to determine if it's the right solution for your business needs."
 image: "/img/heroes/1604024.jpg"
 categories: ["Payroll"]
-tags: ["gusto", "payroll", "review"]
+tags: ["payroll", "accounting software"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

@@ -6,7 +6,7 @@ draft: true
 description: "Small business insurance requirements vary by industry and location. Learn about liability, workers comp, property insurance and legal obligations for your busi"
 image: "/img/heroes/7735625.jpg"
 categories: ["Insurance"]
-tags: ["small", "business", "insurance", "requirements"]
+tags: ["insurance", "risk management", "compliance"]
 slug: "small-business-insurance-requirements"
 affiliate_disclosure: true
 faqs:

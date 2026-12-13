@@ -6,7 +6,7 @@ draft: true
 description: "Manage payroll confidently with our guide to payroll basics for small business. Learn tax withholding, payroll software, and compliance requirements to grow."
 image: "/img/heroes/8475148.jpg"
 categories: ["Payroll"]
-tags: ["payroll", "basics", "small", "business"]
+tags: ["payroll", "taxes", "compliance"]
 slug: "payroll-basics-small-business"
 affiliate_disclosure: true
 faqs:

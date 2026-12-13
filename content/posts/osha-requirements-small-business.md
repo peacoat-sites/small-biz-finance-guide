@@ -7,7 +7,7 @@ draft: true
 description: "Learn OSHA's key requirements for small businesses, including workplace safety standards, recordkeeping, inspections, and how to stay compliant."
 image: "/img/heroes/6791487.jpg"
 categories: ["HR"]
-tags: ["osha", "requirements", "small", "business"]
+tags: ["compliance", "risk management"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

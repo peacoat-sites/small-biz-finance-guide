@@ -7,7 +7,7 @@ draft: true
 description: "Learn the key differences between enrolled agents and CPAs, including credentials, costs, and which one handles your tax situation best."
 image: "/img/heroes/8296977.jpg"
 categories: ["Taxes"]
-tags: ["enrolled", "agent", "difference"]
+tags: ["taxes", "compliance"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

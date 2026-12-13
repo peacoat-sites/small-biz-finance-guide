@@ -6,7 +6,7 @@ draft: true
 description: "Learn practical invoicing tips for small business owners to get paid faster, reduce late payments, and keep cash flow healthy with simple, proven strategies."
 image: "/img/heroes/7688524.jpg"
 categories: ["Cash Flow"]
-tags: ["invoicing", "tips", "small", "business"]
+tags: ["invoicing", "cash flow"]
 slug: "invoicing-tips-for-small-business"
 affiliate_disclosure: true
 faqs:

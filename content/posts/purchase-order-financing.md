@@ -5,7 +5,7 @@ draft: false
 description: "Learn how purchase order financing works, who qualifies, costs involved, and how it helps businesses fulfill large orders without upfront capital."
 image: "/img/heroes/6169653.jpg"
 categories: ["Financing"]
-tags: ["purchase", "order", "financing"]
+tags: ["cash flow", "business loans"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

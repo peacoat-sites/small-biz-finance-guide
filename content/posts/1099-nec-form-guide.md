@@ -6,7 +6,7 @@ draft: false
 description: "Complete guide to 1099-NEC forms: understand reporting requirements, filing deadlines, penalties, and how they differ from 1099-MISC for contractors and freelan"
 image: "/img/heroes/7821688.jpg"
 categories: ["HR"]
-tags: ["1099-nec", "form", "guide"]
+tags: ["independent contractors", "taxes", "compliance"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

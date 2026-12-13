@@ -5,7 +5,7 @@ draft: false
 description: "Learn what PCI compliance means, why it matters for businesses handling card payments, and the key steps to meet data security standards."
 image: "/img/heroes/10330114.jpg"
 categories: ["Banking"]
-tags: ["compliance", "explained"]
+tags: ["compliance", "payment processing", "risk management"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

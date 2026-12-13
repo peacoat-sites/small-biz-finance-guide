@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to read and create an income statement for your small business. Track revenue, expenses, and profit to make smarter financial decisions today."
 image: "/img/heroes/7821672.jpg"
 categories: ["Accounting"]
-tags: ["income", "statement", "guide", "small", "business"]
+tags: ["financial statements", "profit margin"]
 slug: "income-statement-guide-small-business"
 affiliate_disclosure: true
 faqs:

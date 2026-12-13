@@ -4,7 +4,7 @@ title: "Are You Ready to Start a Business? Take the 7-Question Quiz"
 description: "A quick 7-question quiz to gauge whether your habits, savings cushion, and mindset point to business readiness. For self-reflection, not financial advice."
 slug: "are-you-ready-to-start-a-business"
 date: 2026-05-27T10:00:00+00:00
-tags: ["starting a business", "entrepreneurship", "business readiness", "small business", "self-assessment"]
+tags: ["startup funding", "cash flow"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

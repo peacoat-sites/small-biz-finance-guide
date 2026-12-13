@@ -5,7 +5,7 @@ draft: false
 description: "Discover proven business credit building tips to separate personal and business finances, boost your score, and unlock better funding options."
 image: "/img/heroes/8937452.jpg"
 categories: ["Credit"]
-tags: ["business", "credit", "building", "tips"]
+tags: ["business credit", "business loans"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

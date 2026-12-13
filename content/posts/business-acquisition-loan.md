@@ -6,7 +6,7 @@ draft: true
 description: "Secure funding to buy an existing business with a business acquisition loan. Explore loan types, eligibility requirements, and tips to get approved fast."
 image: "/img/heroes/33175672.jpg"
 categories: ["Financing"]
-tags: ["business", "acquisition", "loan"]
+tags: ["business loans", "business sale"]
 slug: "business-acquisition-loan"
 affiliate_disclosure: true
 faqs:

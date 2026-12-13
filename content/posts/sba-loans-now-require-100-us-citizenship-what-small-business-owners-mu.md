@@ -5,7 +5,7 @@ draft: false
 description: "Learn how new SBA loan citizenship requirements affect your small business. Discover eligibility rules, what documents you need, and how to prepare your applica"
 image: "/img/heroes/8292879.jpg"
 categories: ["trending"]
-tags: ["loans", "require", "100%", "u.s.", "citizenship:"]
+tags: ["sba loans", "compliance"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

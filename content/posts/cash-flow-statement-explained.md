@@ -6,7 +6,7 @@ draft: true
 description: "Learn what a cash flow statement is, how it works, and why it matters for your business finances. Understand operating, investing, and financing activities easi"
 image: "/img/heroes/33175671.jpg"
 categories: ["Accounting"]
-tags: ["cash", "flow", "statement", "explained"]
+tags: ["financial statements", "cash flow"]
 slug: "cash-flow-statement-explained"
 affiliate_disclosure: true
 faqs:

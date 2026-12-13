@@ -7,7 +7,7 @@ draft: true
 description: "Learn how life insurance protects your business, covers debts, and secures your employees' future. Essential policies for business owners explained."
 image: "/img/heroes/23496699.jpg"
 categories: ["Insurance"]
-tags: ["life", "insurance", "business", "owners"]
+tags: ["insurance", "risk management"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

@@ -5,7 +5,7 @@ draft: false
 description: "Compare LLC vs sole proprietorship taxes to find the best structure for your business. Learn how each impacts self-employment tax, deductions, and your bottom l"
 image: "/img/heroes/7821463.jpg"
 categories: ["Business Structure"]
-tags: ["sole", "proprietorship", "taxes"]
+tags: ["business structure", "self-employment tax", "taxes"]
 slug: "llc-vs-sole-proprietorship-taxes"
 affiliate_disclosure: true
 faqs:

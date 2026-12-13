@@ -5,7 +5,7 @@ draft: false
 description: "Explore USDA business loans for rural areas. Learn about eligibility, loan amounts, interest rates, and how to apply for funding to grow your rural business tod"
 image: "/img/heroes/11802281.jpg"
 categories: ["Financing"]
-tags: ["USDA", "business", "loans", "rural"]
+tags: ["business loans", "startup funding"]
 slug: "usda-business-loans-rural"
 affiliate_disclosure: true
 faqs:

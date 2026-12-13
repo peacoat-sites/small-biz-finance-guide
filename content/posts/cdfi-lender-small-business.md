@@ -5,7 +5,7 @@ draft: false
 description: "Discover how CDFI lenders support small businesses with affordable loans and flexible financing. Learn eligibility requirements, benefits, and how to apply for "
 image: "/img/heroes/2475273.jpg"
 categories: ["Financing"]
-tags: ["CDFI", "lender", "small", "business"]
+tags: ["business loans", "startup funding"]
 slug: "cdfi-lender-small-business"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Small business bookkeeping made simple: set up a chart of accounts, pick cash or accrual, and follow a monthly routine with software that fits."
 image: "/img/heroes/8927682.jpg"
 categories: ["Accounting"]
-tags: ["small", "business", "bookkeeping", "guide"]
+tags: ["bookkeeping", "accounting software", "financial statements"]
 slug: "small-business-bookkeeping-guide"
 affiliate_disclosure: true
 faqs:

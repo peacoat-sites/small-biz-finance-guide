@@ -7,7 +7,7 @@ draft: true
 description: "Compare C-corp and S-corp tax implications, liability protection, and ownership rules to choose the right business structure for your company."
 image: "/img/heroes/8369207.jpg"
 categories: ["Business Structure"]
-tags: ["c-corp", "s-corp", "comparison"]
+tags: ["business structure", "taxes"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

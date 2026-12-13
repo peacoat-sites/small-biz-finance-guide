@@ -5,7 +5,7 @@ draft: false
 description: "Discover effective accounts receivable management strategies to improve cash flow, reduce outstanding debts, and streamline your billing process for business su"
 image: "/img/heroes/6328860.jpg"
 categories: ["Cash Flow"]
-tags: ["accounts", "receivable", "management"]
+tags: ["invoicing", "cash flow"]
 slug: "accounts-receivable-management"
 affiliate_disclosure: true
 faqs:

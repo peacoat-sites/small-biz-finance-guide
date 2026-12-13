@@ -5,7 +5,7 @@ draft: false
 description: "Discover affordable employee benefits small businesses can offer to attract and retain top talent, from health insurance to flexible work perks."
 image: "/img/heroes/30677596.jpg"
 categories: ["HR"]
-tags: ["small", "business", "employee", "benefits"]
+tags: ["employee benefits", "health insurance", "retirement plans"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

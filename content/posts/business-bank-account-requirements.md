@@ -5,7 +5,7 @@ draft: false
 description: "Open a business bank account with confidence. Learn the exact documents and requirements you need to get approved quickly and avoid common delays."
 image: "/img/heroes/7821914.jpg"
 categories: ["Banking"]
-tags: ["business", "bank", "account", "requirements"]
+tags: ["business banking", "compliance"]
 slug: "business-bank-account-requirements"
 affiliate_disclosure: true
 faqs:

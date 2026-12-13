@@ -7,7 +7,7 @@ draft: true
 description: "Learn how invoice financing works, from 30-90 day payment terms to funding rates. See if it's right for your business cash flow needs."
 image: "/img/heroes/7821529.jpg"
 categories: ["Financing"]
-tags: ["invoice", "financing", "explained"]
+tags: ["invoicing", "cash flow", "lending rates"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

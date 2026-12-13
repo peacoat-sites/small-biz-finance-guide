@@ -5,7 +5,7 @@ draft: false
 description: "Discover how Small Business Development Centers help entrepreneurs with funding, planning, and training to scale their ventures successfully."
 image: "/img/heroes/10376169.jpg"
 categories: ["Resources"]
-tags: ["small", "business", "development", "center", "sbdc"]
+tags: ["startup funding", "business loans"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

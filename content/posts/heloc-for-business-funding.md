@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to use a HELOC to fund your business. Discover the benefits, risks, and steps to access home equity for startup or growth capital."
 image: "/img/heroes/7877194.jpg"
 categories: ["Financing"]
-tags: ["heloc", "business", "funding"]
+tags: ["business loans", "startup funding", "lending rates"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

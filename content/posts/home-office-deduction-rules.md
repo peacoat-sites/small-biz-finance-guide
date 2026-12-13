@@ -5,7 +5,7 @@ draft: false
 description: "Home office deduction rules: Learn how to qualify, calculate expenses, and maximize tax savings with the IRS simplified and regular methods."
 image: "/img/heroes/31213677.jpg"
 categories: ["Taxes"]
-tags: ["home", "office", "deduction", "rules"]
+tags: ["tax deductions", "taxes"]
 slug: "home-office-deduction-rules"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Compare bootstrapping vs venture capital funding to find the best path for your startup. Learn the tradeoffs, risks, and rewards of each approach."
 image: "/img/heroes/4623517.jpg"
 categories: ["Strategy"]
-tags: ["bootstrapping", "raising", "venture", "capital", "startups"]
+tags: ["startup funding", "risk management"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

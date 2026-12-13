@@ -6,7 +6,7 @@ draft: true
 description: "Plan ahead as the Fed holds rates steady through 2026. Discover smart borrowing strategies small business owners can use right now to manage costs and stay fina"
 image: "/img/heroes/7821684.jpg"
 categories: ["trending"]
-tags: ["signals", "cuts", "2026:", "what", "small"]
+tags: ["lending rates", "business loans"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

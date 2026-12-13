@@ -7,7 +7,7 @@ draft: true
 description: "Understand pass-through taxation and how it affects your business income. Learn which entities qualify and the tax advantages for owners."
 image: "/img/heroes/8962449.jpg"
 categories: ["Taxes"]
-tags: ["pass-through", "taxation", "explained"]
+tags: ["business structure", "taxes"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

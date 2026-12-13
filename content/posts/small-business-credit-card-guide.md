@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best small business credit cards to manage expenses, earn rewards, and build credit. Compare top options and find the right card for your business "
 image: "/img/heroes/23496937.jpg"
 categories: ["Credit"]
-tags: ["small", "business", "credit", "card", "guide"]
+tags: ["credit cards", "business credit"]
 slug: "small-business-credit-card-guide"
 affiliate_disclosure: true
 faqs:

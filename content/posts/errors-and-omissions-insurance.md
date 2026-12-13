@@ -5,7 +5,7 @@ draft: false
 description: "Errors and omissions insurance protects professionals from claims of negligence or mistakes. Learn who needs it, what it covers, and how to get a policy."
 image: "/img/heroes/6814526.jpg"
 categories: ["Insurance"]
-tags: ["errors", "omissions", "insurance"]
+tags: ["insurance", "risk management"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

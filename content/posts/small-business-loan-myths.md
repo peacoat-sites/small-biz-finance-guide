@@ -7,7 +7,7 @@ draft: true
 description: "Discover the most common small business loan myths that hurt your approval odds. Learn what lenders actually look for."
 image: "/img/heroes/8428064.jpg"
 categories: ["Financing"]
-tags: ["small", "business", "loan", "myths"]
+tags: ["business loans", "business credit"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

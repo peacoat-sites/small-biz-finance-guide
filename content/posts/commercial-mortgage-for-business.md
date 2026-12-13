@@ -5,7 +5,7 @@ draft: false
 description: "Explore commercial mortgage options for your business. Compare rates, terms, and lenders to secure the right financing for your commercial property purchase."
 image: "/img/heroes/8815877.jpg"
 categories: ["Financing"]
-tags: ["commercial", "mortgage", "business"]
+tags: ["business loans", "lending rates"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

@@ -6,7 +6,7 @@ draft: true
 description: "Compare QuickBooks vs Xero for small business accounting. Discover features, pricing, and pros and cons to help you choose the best accounting software for your"
 image: "/img/heroes/6862458.jpg"
 categories: ["Accounting"]
-tags: ["quickbooks", "xero", "small", "business", "accounting"]
+tags: ["accounting software", "bookkeeping"]
 slug: "quickbooks-vs-xero-for-small-business-accounting"
 affiliate_disclosure: true
 faqs:

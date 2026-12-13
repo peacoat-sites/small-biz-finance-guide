@@ -6,7 +6,7 @@ draft: true
 description: "Comprehensive guide to business liability insurance. Learn coverage types, costs, requirements, and how to choose the right policy for your business needs."
 image: "/img/heroes/7821566.jpg"
 categories: ["Insurance"]
-tags: ["business", "liability", "insurance", "guide"]
+tags: ["insurance", "risk management"]
 slug: "business-liability-insurance-guide"
 affiliate_disclosure: true
 faqs:

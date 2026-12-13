@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to optimize Google My Business for local search rankings. Discover proven tactics to boost visibility and attract more customers to your business."
 image: "/img/heroes/29502353.jpg"
 categories: ["Strategy"]
-tags: ["google", "business", "optimization"]
+tags: ["marketing", "online business"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

@@ -5,7 +5,7 @@ draft: false
 description: "Protect your small business from costly data breaches and cyberattacks with cyber liability insurance. Compare coverage options, costs, and find the best policy"
 image: "/img/heroes/3949101.jpg"
 categories: ["Insurance"]
-tags: ["cyber", "liability", "insurance", "small", "business"]
+tags: ["insurance", "risk management"]
 slug: "cyber-liability-insurance-small-business"
 affiliate_disclosure: true
 faqs:

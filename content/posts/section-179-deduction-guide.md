@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the Section 179 deduction lets businesses write off equipment costs immediately, saving thousands on taxes in the year of purchase."
 image: "/img/heroes/5239878.jpg"
 categories: ["Taxes"]
-tags: ["section", "deduction", "guide"]
+tags: ["depreciation", "tax deductions"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

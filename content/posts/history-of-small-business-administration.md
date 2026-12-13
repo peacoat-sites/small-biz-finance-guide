@@ -7,7 +7,7 @@ draft: true
 description: "Explore how the Small Business Administration evolved from its 1953 founding to become the primary federal advocate for entrepreneurs and small business owners."
 image: "/img/heroes/36984942.jpg"
 categories: ["General Info"]
-tags: ["history", "small", "business", "administration"]
+tags: ["sba loans", "startup funding"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

@@ -9,7 +9,7 @@ categories: ["Financing"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"
-tags: ["prime rate", "federal funds rate", "treasury", "business loans"]
+tags: ["lending rates", "business loans"]
 lastmod: 2026-07-08
 author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
 ---

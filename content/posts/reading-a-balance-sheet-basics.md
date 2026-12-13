@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to read a balance sheet with this beginner-friendly guide covering assets, liabilities, and equity to help you understand any companys financial healt"
 image: "/img/heroes/7111590.jpg"
 categories: ["Accounting"]
-tags: ["reading", "balance", "sheet", "basics"]
+tags: ["financial statements", "bookkeeping"]
 slug: "reading-a-balance-sheet-basics"
 affiliate_disclosure: true
 faqs:

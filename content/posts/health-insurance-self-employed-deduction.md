@@ -5,7 +5,7 @@ draft: false
 description: "Learn how self-employed individuals can deduct health insurance premiums to reduce taxable income and save money on their annual tax return."
 image: "/img/heroes/7859258.jpg"
 categories: ["Taxes"]
-tags: ["health", "insurance", "self-employed", "deduction"]
+tags: ["health insurance", "tax deductions", "self-employment tax"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

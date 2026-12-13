@@ -6,7 +6,7 @@ draft: true
 description: "Learn how small businesses can stay FLSA compliant with tips on minimum wage, overtime rules, recordkeeping, and employee classification to avoid costly penalti"
 image: "/img/heroes/8117590.jpg"
 categories: ["HR"]
-tags: ["flsa", "compliance", "small", "business"]
+tags: ["compliance", "payroll"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

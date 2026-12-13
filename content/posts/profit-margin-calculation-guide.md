@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to calculate profit margins with our step-by-step guide. Includes formulas, examples, and tips to improve gross, operating, and net profit margins."
 image: "/img/heroes/6779570.jpg"
 categories: ["Financial Planning"]
-tags: ["profit", "margin", "calculation", "guide"]
+tags: ["profit margin", "financial statements"]
 slug: "profit-margin-calculation-guide"
 affiliate_disclosure: true
 faqs:

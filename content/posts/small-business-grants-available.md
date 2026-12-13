@@ -5,7 +5,7 @@ draft: false
 description: "Discover small business grants available to help fund your venture. Explore free funding options, eligibility requirements, and how to apply for grants today."
 image: "/img/heroes/12199407.jpg"
 categories: ["Financing"]
-tags: ["small", "business", "grants", "available"]
+tags: ["grants", "startup funding"]
 slug: "small-business-grants-available"
 affiliate_disclosure: true
 faqs:

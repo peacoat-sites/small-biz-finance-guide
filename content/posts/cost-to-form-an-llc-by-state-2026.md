@@ -7,7 +7,7 @@ draft: true
 description: "Compare LLC formation costs across all 50 states for 2026. Find filing fees, registered agent costs, and total expenses by state."
 image: "/img/heroes/5668501.jpg"
 categories: ["Business Structure"]
-tags: ["cost", "form", "state", "2026"]
+tags: ["business structure", "compliance"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

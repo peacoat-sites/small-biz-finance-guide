@@ -7,7 +7,7 @@ draft: true
 description: "Understand the key differences between cash and accrual accounting methods. Learn which approach works best for your small business finances and growth."
 image: "/img/heroes/8292894.jpg"
 categories: ["Accounting"]
-tags: ["cash", "basis", "accrual", "accounting", "small"]
+tags: ["bookkeeping", "financial statements"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

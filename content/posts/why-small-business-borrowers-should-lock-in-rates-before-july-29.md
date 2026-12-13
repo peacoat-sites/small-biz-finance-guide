@@ -6,7 +6,7 @@ draft: true
 description: "Discover why small business owners should secure fixed loan rates before the July 29 Fed meeting and how acting now could save thousands in future borrowing cos"
 image: "/img/heroes/3760067.jpg"
 categories: ["trending"]
-tags: ["small", "business", "borrowers", "should", "lock"]
+tags: ["lending rates", "business loans"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

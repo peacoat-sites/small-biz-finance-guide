@@ -7,7 +7,7 @@ draft: true
 description: "Understand self-employment tax rates, calculate what you owe, and discover deductions to reduce your tax burden as a freelancer or business owner."
 image: "/img/heroes/7289715.jpg"
 categories: ["Taxes"]
-tags: ["self-employment", "explained"]
+tags: ["self-employment tax", "taxes", "tax deductions"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

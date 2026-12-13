@@ -6,7 +6,7 @@ draft: true
 description: "Discover practical strategies to improve cash flow in your small business. Learn how to manage expenses, boost revenue, and keep your finances healthy and stabl"
 image: "/img/heroes/27459671.jpg"
 categories: ["Cash Flow"]
-tags: ["improve", "cash", "flow", "small", "business"]
+tags: ["cash flow", "profit margin"]
 slug: "how-to-improve-cash-flow-in-a-small-business"
 affiliate_disclosure: true
 faqs:

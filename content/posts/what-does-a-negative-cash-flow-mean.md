@@ -5,7 +5,7 @@ draft: false
 description: "Understand negative cash flow, why it happens, and how to identify if your business is spending more than it's earning."
 image: "/img/heroes/8068691.jpg"
 categories: ["Cash Flow"]
-tags: ["what", "does", "negative", "cash", "flow"]
+tags: ["cash flow", "financial statements"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

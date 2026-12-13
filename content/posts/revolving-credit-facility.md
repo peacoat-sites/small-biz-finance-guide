@@ -7,7 +7,7 @@ draft: true
 description: "Understand revolving credit facilities, how they differ from term loans, and whether this flexible borrowing option fits your business needs."
 image: "/img/heroes/7821467.jpg"
 categories: ["Financing"]
-tags: ["revolving", "credit", "facility"]
+tags: ["business credit", "business loans"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

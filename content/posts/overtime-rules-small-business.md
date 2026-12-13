@@ -6,7 +6,7 @@ draft: true
 description: "Learn how overtime rules affect small businesses, including FLSA requirements, exempt vs nonexempt employees, and how to stay compliant and manage labor costs."
 image: "/img/heroes/1537268.jpg"
 categories: ["HR"]
-tags: ["overtime", "rules", "small", "business"]
+tags: ["payroll", "compliance"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

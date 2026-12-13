@@ -6,7 +6,7 @@ draft: true
 description: "Learn how Experian business credit works, how to build your score, and why it matters for securing loans, better terms, and business growth."
 image: "/img/heroes/5717713.jpg"
 categories: ["Credit"]
-tags: ["experian", "business", "credit"]
+tags: ["business credit", "business loans"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

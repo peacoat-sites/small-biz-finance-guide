@@ -6,7 +6,7 @@ draft: false
 description: "Learn the smartest ways to pay yourself from an LLC, from owner's draws to salaries. Avoid tax mistakes and choose the right method for your business."
 image: "/img/heroes/5717846.jpg"
 categories: ["Financial Planning"]
-tags: ["yourself", "from"]
+tags: ["business structure", "taxes"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

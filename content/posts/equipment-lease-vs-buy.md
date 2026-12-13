@@ -7,7 +7,7 @@ draft: true
 description: "Compare equipment leasing vs buying with real cost data. Learn when leasing saves money and when ownership makes sense for your business."
 image: "/img/heroes/29502226.jpg"
 categories: ["Financing"]
-tags: ["equipment", "lease"]
+tags: ["equipment financing", "depreciation", "cash flow"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

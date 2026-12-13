@@ -7,7 +7,7 @@ draft: true
 description: "Understand what a Business Owners Policy covers, who needs one, and how it protects your company from common risks."
 image: "/img/heroes/5915298.jpg"
 categories: ["Insurance"]
-tags: ["business", "owners", "policy"]
+tags: ["insurance", "risk management"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

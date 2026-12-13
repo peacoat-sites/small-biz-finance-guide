@@ -7,7 +7,7 @@ draft: true
 description: "Compare leading payroll services to find the best fit for your business. Features, pricing, and ease of use reviewed."
 image: "/img/heroes/8124180.jpg"
 categories: ["Payroll"]
-tags: ["payroll", "service", "comparison"]
+tags: ["payroll", "accounting software"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

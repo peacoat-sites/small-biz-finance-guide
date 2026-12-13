@@ -5,7 +5,7 @@ draft: false
 description: "Learn how state income tax works for small business owners, filing requirements, deductions, and strategies to minimize your tax burden."
 image: "/img/heroes/6963865.jpg"
 categories: ["Taxes"]
-tags: ["state", "income", "small", "business"]
+tags: ["taxes", "tax deductions"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to switch business structures, what it costs, and when the right time to change is for your company's growth."
 image: "/img/heroes/8369207.jpg"
 categories: ["Business Structure"]
-tags: ["change", "business", "structure", "later"]
+tags: ["business structure", "taxes"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

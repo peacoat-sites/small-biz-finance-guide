@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to manage payroll tax obligations as a small business owner. Discover key deadlines, filing requirements, and tips to stay compliant and avoid costly "
 image: "/img/heroes/6863333.jpg"
 categories: ["Taxes"]
-tags: ["payroll", "obligations", "small", "business"]
+tags: ["payroll", "taxes", "compliance"]
 slug: "payroll-tax-obligations-small-business"
 affiliate_disclosure: true
 faqs:

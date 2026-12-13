@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the Section 45F employer-provided childcare tax credit can save small businesses thousands annually. Learn eligibility rules and how to claim it."
 image: "/img/heroes/6392988.jpg"
 categories: ["trending"]
-tags: ["section", "childcare", "credit", "small", "businesses"]
+tags: ["tax credits", "employee benefits"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

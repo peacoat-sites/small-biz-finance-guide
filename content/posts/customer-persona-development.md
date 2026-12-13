@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to build detailed customer personas with real examples. Discover the key demographics, behaviors, and motivations that convert."
 image: "/img/heroes/8867409.jpg"
 categories: ["Strategy"]
-tags: ["customer", "persona", "development"]
+tags: ["sales", "marketing"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

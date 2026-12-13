@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to stack bonus depreciation and Section 179 under the OBBBA to maximize your tax savings and reduce taxable income on qualifying business assets."
 image: "/img/heroes/12935042.jpg"
 categories: ["trending"]
-tags: ["stack", "bonus", "depreciation", "section", "under"]
+tags: ["depreciation", "tax deductions"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

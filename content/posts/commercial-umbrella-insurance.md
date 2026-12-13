@@ -5,7 +5,7 @@ draft: false
 description: "Commercial umbrella insurance provides extra liability coverage beyond your standard business policies, protecting your company from large claims and lawsuits."
 image: "/img/heroes/8425366.jpg"
 categories: ["Insurance"]
-tags: ["commercial", "umbrella", "insurance"]
+tags: ["insurance", "risk management"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

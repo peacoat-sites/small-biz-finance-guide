@@ -7,7 +7,7 @@ draft: true
 description: "Compare business lines of credit and credit cards side by side. See rates, limits up to $40,000, and which option fits your cash flow needs best."
 image: "/img/heroes/7821467.jpg"
 categories: ["Financing"]
-tags: ["business", "line", "credit", "credit", "card"]
+tags: ["business credit", "credit cards"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

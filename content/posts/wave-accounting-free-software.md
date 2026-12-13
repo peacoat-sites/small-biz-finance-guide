@@ -5,7 +5,7 @@ draft: false
 description: "Discover how Wave accounting free software helps small businesses manage invoices, expenses, and finances effortlessly. Try this powerful, completely free tool "
 image: "/img/heroes/16695382.jpg"
 categories: ["Accounting"]
-tags: ["Wave", "accounting", "free", "software"]
+tags: ["accounting software", "invoicing", "bookkeeping"]
 slug: "wave-accounting-free-software"
 affiliate_disclosure: true
 faqs:

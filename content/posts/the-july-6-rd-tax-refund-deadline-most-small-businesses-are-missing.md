@@ -6,7 +6,7 @@ draft: true
 description: "Discover the July 6 R&D tax refund deadline small businesses overlook. Learn if you qualify and how to claim valuable relief before time runs out."
 image: "/img/heroes/6863338.jpg"
 categories: ["trending"]
-tags: ["july", "refund", "deadline", "most", "small"]
+tags: ["tax credits", "taxes"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

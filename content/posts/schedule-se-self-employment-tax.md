@@ -7,7 +7,7 @@ draft: true
 description: "Calculate your self-employment tax with Schedule SE. Learn the 15.3% rate, deductible portion, and how it works with Form 1040."
 image: "/img/heroes/4939614.jpg"
 categories: ["Taxes"]
-tags: ["schedule", "self-employment"]
+tags: ["self-employment tax", "taxes"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

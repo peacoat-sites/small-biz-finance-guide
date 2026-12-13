@@ -6,7 +6,7 @@ draft: true
 description: "Independent contractors and employees have different legal classifications, tax obligations, and benefits. Learn the key differences to determine your employmen"
 image: "/img/heroes/8470036.jpg"
 categories: ["HR"]
-tags: ["independent", "contractor", "employee"]
+tags: ["independent contractors", "compliance", "payroll"]
 slug: "independent-contractor-vs-employee"
 affiliate_disclosure: true
 faqs:

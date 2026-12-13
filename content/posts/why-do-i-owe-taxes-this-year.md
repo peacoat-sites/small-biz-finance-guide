@@ -5,7 +5,7 @@ draft: false
 description: "Understand the top reasons you might owe taxes instead of getting a refund, and what to do about it."
 image: "/img/heroes/7821684.jpg"
 categories: ["Taxes"]
-tags: ["taxes", "this", "year"]
+tags: ["taxes", "tax deductions"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

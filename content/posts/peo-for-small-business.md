@@ -7,7 +7,7 @@ draft: true
 description: "Explore how PEOs help small businesses with HR, payroll, and benefits. Learn what to expect and how to choose the best provider."
 image: "/img/heroes/7654173.jpg"
 categories: ["HR"]
-tags: ["small", "business"]
+tags: ["employee benefits", "payroll"]
 author: "David Kim"
 author_slug: "david-kim"
 author_title: "Business Taxes"

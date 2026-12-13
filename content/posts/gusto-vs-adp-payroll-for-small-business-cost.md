@@ -7,7 +7,7 @@ draft: true
 description: "Compare Gusto and ADP payroll pricing, features, and hidden costs to find the best fit for your small business budget."
 image: "/img/heroes/10376234.jpg"
 categories: ["Payroll"]
-tags: ["gusto", "payroll", "small", "business", "cost"]
+tags: ["payroll", "accounting software"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

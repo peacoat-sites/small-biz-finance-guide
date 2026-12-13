@@ -5,7 +5,7 @@ draft: false
 description: "Discover the powerful tax advantages and high contribution limits of a Solo 401k plan, helping self-employed individuals maximize retirement savings and grow we"
 image: "/img/heroes/7821708.jpg"
 categories: ["Benefits"]
-tags: ["Solo", "401k", "benefits", "guide"]
+tags: ["retirement plans", "taxes", "tax deductions"]
 slug: "solo-401k-benefits-guide"
 affiliate_disclosure: true
 faqs:

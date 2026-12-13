@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the SHOP marketplace helps small businesses offer affordable health insurance to employees and maximize tax credits for your company."
 image: "/img/heroes/3894371.jpg"
 categories: ["HR"]
-tags: ["shop", "marketplace", "small", "business"]
+tags: ["health insurance", "employee benefits", "tax credits"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

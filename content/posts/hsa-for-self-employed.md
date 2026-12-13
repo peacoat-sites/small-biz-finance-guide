@@ -5,7 +5,7 @@ draft: false
 description: "Learn how self-employed workers can open and use an HSA to save on taxes and cover medical costs with pretax dollars."
 image: "/img/heroes/6627938.jpg"
 categories: ["Benefits"]
-tags: ["self-employed"]
+tags: ["health insurance", "self-employment tax", "tax deductions"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the SBA microloan program helps small businesses and startups access up to $50,000 in funding. Learn eligibility requirements, how to apply, and wh"
 image: "/img/heroes/3943728.jpg"
 categories: ["Financing"]
-tags: ["microloan", "program"]
+tags: ["sba loans", "startup funding"]
 slug: "sba-microloan-program"
 affiliate_disclosure: true
 faqs:

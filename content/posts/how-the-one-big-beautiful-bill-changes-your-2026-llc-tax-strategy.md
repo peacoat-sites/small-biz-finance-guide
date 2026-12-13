@@ -5,7 +5,7 @@ draft: false
 description: "Plan ahead now. The One Big Beautiful Bill reshapes LLC tax strategy for 2026 with new deductions, rate changes, and pass-through rules you need to understand."
 image: "/img/heroes/7247407.jpg"
 categories: ["trending"]
-tags: ["beautiful", "bill", "changes", "your", "2026"]
+tags: ["taxes", "business structure", "tax deductions"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

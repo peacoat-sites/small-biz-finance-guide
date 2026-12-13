@@ -6,7 +6,7 @@ draft: true
 description: "Learn the key SBA loan requirements including credit scores, business eligibility, financials, and documentation needed to secure funding for your small busines"
 image: "/img/heroes/4386475.jpg"
 categories: ["Financing"]
-tags: ["loan", "requirements", "guide"]
+tags: ["sba loans", "financial statements"]
 slug: "sba-loan-requirements-guide"
 affiliate_disclosure: true
 faqs:

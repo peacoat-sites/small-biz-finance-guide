@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top small business tax deductions you could be claiming to reduce your tax bill and keep more money in your pocket. Start saving today."
 image: "/img/heroes/6863323.jpg"
 categories: ["Taxes"]
-tags: ["small", "business", "deductions"]
+tags: ["tax deductions", "taxes"]
 slug: "small-business-tax-deductions"
 affiliate_disclosure: true
 faqs:

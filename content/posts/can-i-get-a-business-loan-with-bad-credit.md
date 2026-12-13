@@ -5,7 +5,7 @@ draft: false
 description: "Explore realistic business loan options available with bad credit, including lenders, requirements, and strategies to improve your approval chances."
 image: "/img/heroes/9052805.jpg"
 categories: ["Financing"]
-tags: ["business", "loan", "with", "credit"]
+tags: ["business loans", "business credit"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

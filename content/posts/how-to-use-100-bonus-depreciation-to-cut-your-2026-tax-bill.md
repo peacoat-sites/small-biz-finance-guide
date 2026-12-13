@@ -6,7 +6,7 @@ draft: true
 description: "Discover how 100% bonus depreciation can dramatically reduce your 2026 tax bill. Learn eligibility rules, qualifying assets, and strategies to maximize your ded"
 image: "/img/heroes/3570239.jpg"
 categories: ["trending"]
-tags: ["100%", "bonus", "depreciation", "your", "2026"]
+tags: ["depreciation", "tax deductions", "taxes"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

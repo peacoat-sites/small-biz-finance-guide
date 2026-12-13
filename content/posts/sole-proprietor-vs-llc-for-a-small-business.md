@@ -7,7 +7,7 @@ draft: true
 description: "Compare sole proprietorship and LLC structures for small business. Explore liability protection, taxes, costs, and setup requirements to choose the right legal "
 image: "/img/heroes/6170188.jpg"
 categories: ["Business Structure"]
-tags: ["sole", "proprietor", "small", "business"]
+tags: ["business structure", "taxes", "risk management"]
 author: "Rachel Green"
 author_slug: "rachel-green"
 author_title: "Financial Systems"

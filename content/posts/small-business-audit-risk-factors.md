@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top small business audit risk factors that trigger IRS scrutiny and learn how to protect your business with proper recordkeeping and compliance."
 image: "/img/heroes/7821673.jpg"
 categories: ["Taxes"]
-tags: ["small", "business", "audit", "risk", "factors"]
+tags: ["compliance", "taxes", "bookkeeping"]
 author: "Sarah Johnson"
 author_slug: "sarah-johnson"
 author_title: "Accounting and Tax"

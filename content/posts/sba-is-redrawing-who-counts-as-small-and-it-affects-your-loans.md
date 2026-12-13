@@ -5,7 +5,7 @@ draft: false
 description: "SBA Is Redrawing Who Counts as Small and It Affects Your Loans. Learn how new size standards impact small business eligibility and loan opportunities."
 image: "/img/heroes/7309483.jpg"
 categories: ["trending"]
-tags: ["redrawing", "counts", "small", "affects", "your"]
+tags: ["sba loans", "compliance"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

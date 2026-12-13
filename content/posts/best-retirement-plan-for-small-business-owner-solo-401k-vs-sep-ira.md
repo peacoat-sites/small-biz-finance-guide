@@ -7,7 +7,7 @@ draft: true
 description: "Compare solo 401k and SEP IRA retirement plans for self-employed business owners. See contribution limits, tax benefits, and which fits your needs."
 image: "/img/heroes/7545329.jpg"
 categories: ["Benefits"]
-tags: ["best", "retirement", "plan", "small", "business"]
+tags: ["retirement plans", "taxes"]
 author: "Michael Torres"
 author_slug: "michael-torres"
 author_title: "Business Lending"

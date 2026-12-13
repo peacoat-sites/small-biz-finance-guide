@@ -7,7 +7,7 @@ draft: true
 description: "Learn how business credit monitoring works, why it matters for your company, and what to look for in a monitoring service to protect your finances."
 image: "/img/heroes/8511936.jpg"
 categories: ["Credit"]
-tags: ["business", "credit", "monitoring"]
+tags: ["business credit", "risk management"]
 author: "Amanda Pierce"
 author_slug: "amanda-pierce"
 author_title: "Cash Flow"

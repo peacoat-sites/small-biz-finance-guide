@@ -5,7 +5,7 @@ draft: false
 description: "Learn the essential small business accounting basics, from tracking expenses and managing cash flow to understanding financial statements and staying tax ready."
 image: "/img/heroes/15121231.jpg"
 categories: ["Accounting"]
-tags: ["small", "business", "accounting", "basics"]
+tags: ["bookkeeping", "financial statements", "cash flow"]
 slug: "small-business-accounting-basics"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how SBA 504 loans can help you finance commercial property with low down payments, fixed rates, and long terms. Learn eligibility rules and how to appl"
 image: "/img/heroes/33719770.jpg"
 categories: ["Financing"]
-tags: ["loan", "commercial", "property"]
+tags: ["sba loans", "business loans"]
 slug: "sba-504-loan-commercial-property"
 affiliate_disclosure: true
 faqs:
