@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a clear small business money plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your situation, written the way a careful small business advisor would lay it out.",
+  "note": "This plan is a starting point, so check it with a CPA or enrolled agent, a business attorney, and official sources such as IRS.gov, your state's Secretary of State website and SBA.gov before you act.",
+  "plans": [
+    {
+      "key": "structure",
+      "label": "Choose my business structure",
+      "fields": [
+        {
+          "k": "state",
+          "l": "State",
+          "ph": "Texas"
+        },
+        {
+          "k": "biz",
+          "l": "Business and owners",
+          "ph": "Freelance designer, just me, or two partners"
+        },
+        {
+          "k": "profit",
+          "l": "Expected yearly profit",
+          "ph": "About $85,000 after expenses"
+        },
+        {
+          "k": "worry",
+          "l": "Main concern",
+          "ph": "Liability, lower taxes, looking professional"
+        }
+      ],
+      "prompt": "Act as a small business advisor who explains business structures in plain English. Help me decide between staying a sole proprietor, forming an LLC, and electing S corporation tax treatment.\n\nAbout me:\n- State: {state}\n- Business and owners: {biz}\n- Expected yearly profit: {profit}\n- Main concern: {worry}\n\nGive me:\n1. A side-by-side comparison of my realistic options (sole proprietorship, LLC, LLC taxed as an S corp) covering liability protection, how income is taxed, paperwork and ongoing costs.\n2. How self-employment tax works for me today and what an S corp election would change. Explain the factors that decide whether it is worth it at my profit level (reasonable salary, payroll costs, state rules). If you use a worked example, label the numbers as an illustration only and tell me where to find current rates.\n3. A recommendation for my situation, with the conditions under which you would change it, such as profit growth or adding a second owner.\n4. An ordered setup checklist for my state: name check, formation filing, EIN, operating agreement, business bank account, and the S election if relevant. Tell me where to check current state fees and rules.\n5. A list of questions to bring to a CPA and to a business attorney before I file anything.\n\nFlag anything that needs a licensed professional, such as multi-owner agreements, liability exposure or the S election decision, and point me to official sources like IRS.gov and my state's Secretary of State site. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "taxes",
+      "label": "Plan my self-employed taxes",
+      "fields": [
+        {
+          "k": "entity",
+          "l": "Business type and state",
+          "ph": "Single-member LLC, Florida"
+        },
+        {
+          "k": "income",
+          "l": "Income this year so far",
+          "ph": "$60,000 revenue, $15,000 expenses, expecting more"
+        },
+        {
+          "k": "past",
+          "l": "Last year's tax result",
+          "ph": "Owed about $6,000 and was surprised"
+        },
+        {
+          "k": "other",
+          "l": "Other income or withholding",
+          "ph": "Spouse has a W-2 job, I have none"
+        }
+      ],
+      "prompt": "Act as a tax-savvy small business bookkeeper who helps self-employed owners avoid tax surprises. Build me a plan for setting aside and paying my taxes.\n\nAbout me:\n- Business type and state: {entity}\n- Income this year so far: {income}\n- Last year's tax result: {past}\n- Other income or withholding: {other}\n\nGive me:\n1. A method to estimate how much of each payment I should set aside, showing the steps and the inputs I need to look up (federal income tax, self-employment tax, state tax), without guessing at rates.\n2. A quarterly estimated tax calendar for this year, with how to calculate each payment and how to pay. Tell me to confirm the due dates and payment methods on IRS.gov and my state's tax agency.\n3. An explanation of the estimated tax penalty and the safe harbor rules, and how they apply to my numbers and to last year's result.\n4. A simple money system: a separate tax savings account, a transfer routine for every invoice paid, and a monthly 15-minute check.\n5. A short list of reasons I might have owed money last year (for example, no withholding, income growth, missed quarterly payments) and how to adjust this year.\n6. Questions to ask a CPA or enrolled agent to confirm my numbers.\n\nFlag anything that needs a licensed professional and point me to official sources such as IRS.gov and my state's revenue department. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "deductions",
+      "label": "Find deductions I can claim",
+      "fields": [
+        {
+          "k": "biz",
+          "l": "What your business does",
+          "ph": "Remote bookkeeper, mobile pet groomer"
+        },
+        {
+          "k": "costs",
+          "l": "Main costs you have",
+          "ph": "Home office, car for client visits, software, client meals"
+        },
+        {
+          "k": "records",
+          "l": "How you track expenses now",
+          "ph": "Mostly bank statements, a few receipts"
+        },
+        {
+          "k": "filing",
+          "l": "Entity and how you file",
+          "ph": "Sole proprietor, Schedule C, 1099 income"
+        }
+      ],
+      "prompt": "Act as a careful small business tax educator. Help me understand which business deductions may apply to me and how to document them properly.\n\nAbout me:\n- What my business does: {biz}\n- Main costs: {costs}\n- How I track expenses now: {records}\n- Entity and how I file: {filing}\n\nGive me:\n1. A list of deduction categories likely to apply to my business, with a one-line plain English summary of the general rule for each. Cover home office, vehicle costs (including repairs, interest and the choice between standard mileage and actual expenses), meals, software and equipment where relevant.\n2. For each category, the questions I must be able to answer to qualify (for example, regular and exclusive use of a home office) and the records the IRS expects me to keep.\n3. What I can do about expenses where I have no receipt, including what substitute records may be acceptable and which deductions have stricter documentation rules.\n4. A simple expense tracking setup I can build in a spreadsheet, with column headings, categories and a monthly routine.\n5. Common mistakes and audit red flags for someone like me, and a brief outline of what to do if I receive an IRS notice.\n6. A list of questions to confirm with a CPA or enrolled agent before I file.\n\nFlag anything that needs a licensed professional and point me to official sources such as IRS.gov publications. Rules change by year, so tell me what to verify for the current tax year. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "loan",
+      "label": "Get a small business loan",
+      "fields": [
+        {
+          "k": "biz",
+          "l": "Business and time in operation",
+          "ph": "Catering company, 2 years"
+        },
+        {
+          "k": "need",
+          "l": "Amount and purpose",
+          "ph": "$40,000 for a van and equipment"
+        },
+        {
+          "k": "credit",
+          "l": "Credit and revenue",
+          "ph": "Personal score around 640, $180,000 revenue last year"
+        },
+        {
+          "k": "timing",
+          "l": "When you need the money",
+          "ph": "Within 3 months"
+        }
+      ],
+      "prompt": "Act as a small business financing advisor who has helped owners compare lenders and prepare applications. Build me a plan to get funding.\n\nAbout me:\n- Business and time in operation: {biz}\n- Amount and purpose: {need}\n- Credit and revenue: {credit}\n- When I need the money: {timing}\n\nGive me:\n1. Which financing types fit my purpose and profile (SBA loan, bank term loan, equipment financing, line of credit, business credit card, invoice factoring, grants), with the main pros, cons and typical qualification factors for each. Be honest about options that are unlikely given my credit or time in business.\n2. A document checklist for the application (financial statements, tax returns, bank statements, business plan items, ID and entity documents) and how to prepare each one.\n3. A timeline that fits my deadline, including steps to improve my odds in the next 30 to 90 days, such as fixing credit report errors, separating business and personal finances, or reducing existing debt.\n4. A comparison table template I can fill in from real quotes, with columns for APR, fees, term, payment, collateral, personal guarantee and prepayment rules, plus how to compare offers fairly.\n5. Warning signs of predatory or misleading offers and how to protect myself.\n6. Questions to ask each lender and questions to bring to an accountant or attorney before signing.\n\nFlag anything that needs a licensed professional, such as personal guarantees, collateral and contract terms, and point me to official sources like SBA.gov and my state's small business development center. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    }
+  ]
+}
