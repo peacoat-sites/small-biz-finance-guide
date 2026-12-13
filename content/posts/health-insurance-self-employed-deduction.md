@@ -1,5 +1,5 @@
 ---
-title: "Health Insurance Deductions Self-Employed Can Claim"
+title: "Health Insurance Deductions the Self-Employed Can Claim"
 date: 2026-06-15T23:26:15.140122+00:00
 draft: false
 description: "Learn how self-employed individuals can deduct health insurance premiums to reduce taxable income and save money on their annual tax return."

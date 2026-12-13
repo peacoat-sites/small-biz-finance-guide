@@ -1,5 +1,6 @@
 ---
-title: "How Much Does It Cost to Start a Business in 2026? By Industry"
+title: "How Much Does It Cost to Start a Business in 2026, by Industry?"
+slug: "how-much-does-it-cost-to-start-a-business-in-2026-by-industry"
 image: "/img/heroes/8970670.jpg"
 description: "Complete startup cost breakdown by industry type. From consulting ($8,500) to manufacturing ($500k+). SBA-sourced data with hidden costs breakdown."
 author: "David Kim"
