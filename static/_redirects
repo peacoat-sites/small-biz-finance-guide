@@ -173,3 +173,12 @@
 /tags/corp / 301
 /tags/proprietor/ / 301
 /tags/proprietor / 301
+# 2026-12-14: old URLs still requested (GA4 404 report)
+/tags/xero/ / 301
+/tags/xero / 301
+/experian-business-credit/ /dun-and-bradstreet-duns-number/ 301
+/experian-business-credit /dun-and-bradstreet-duns-number/ 301
+/how-to-calculate-quarterly-estimated-taxes-for-self-employed/ /why-do-i-owe-taxes-this-year/ 301
+/how-to-calculate-quarterly-estimated-taxes-for-self-employed /why-do-i-owe-taxes-this-year/ 301
+/tags/facility/ / 301
+/tags/facility / 301
