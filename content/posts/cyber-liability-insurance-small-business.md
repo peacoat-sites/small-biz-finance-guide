@@ -19,10 +19,10 @@ faqs:
     a: "They'll look at your industry, revenue, how many customer records you hold, what security controls you have in place, and your claims history. Healthcare and financial services businesses pay more. A company with documented security training programs and MFA in place may get better rates than one with neither."
   - q: "What should I do immediately after a breach if I have cyber insurance?"
     a: "Call your insurer or the breach response hotline on your policy before you do almost anything else. Seriously, before you call a random IT vendor, before you notify customers, before you post anything publicly. Many policies require prompt notification to the insurer as a condition of coverage, and your insurer may have pre-approved vendors who cost you nothing out of pocket. Acting on your own first can complicate the claim."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most small business owners don't think about cyber liability insurance until after something goes wrong. A client's credit card data gets lifted. A ransomware attack freezes the booking system for a week. An employee clicks a phishing email and suddenly the payroll account is drained. By then, it's too late to buy the policy you wish you'd had.

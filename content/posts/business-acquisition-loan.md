@@ -20,10 +20,10 @@ faqs:
    a: "It can. In an asset purchase, you're buying specific assets (equipment, contracts, customer lists) rather than the legal entity. In a stock or entity purchase, you're buying the entire company including its liabilities. Lenders and legal counsel both care about this distinction. Some lenders actually prefer asset purchases because you're not inheriting hidden liabilities. Your attorney and CPA should both weigh in on this before you sign anything. This is genuinely one of those areas where professional advice is worth every dollar."
  - q: "Can seller financing replace the SBA down payment requirement?"
    a: "Partially. The SBA allows seller financing to count toward the equity injection if it meets specific conditions, including a standby period with no payments for at least 24 months. The rules here have nuances and have been updated in recent years, so confirm the current requirements with your SBA lender directly, and talk to a CPA before structuring anything, because the tax implications for both buyer and seller are real."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who want to buy a business think the hard part is finding the right one. Consider a buyer who spent two years chasing the right deal, only to lose it because he didn't understand how acquisition financing actually works before he needed it. The business was solid, the seller was motivated, and the buyer had decent credit. None of that mattered when the bank came back with a term sheet that required 30% down and a personal guarantee on his house. The buyer walked. The seller sold to someone else.

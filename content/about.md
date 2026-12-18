@@ -11,15 +11,9 @@ layout: "about-page"
 
 Small Biz Finance Guide covers the money side of running a small business: forming an entity, taxes, financing, cash flow and bookkeeping.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Amanda Pierce](/amanda-pierce/)**: cash flow, invoicing and day-to-day business finance
-- **[David Kim](/david-kim/)**: small business tax planning and deductions
-- **[Michael Torres](/michael-torres/)**: SBA loans, lines of credit and how lenders review applications
-- **[Rachel Green](/rachel-green/)**: bookkeeping systems, reporting and planning for growth
-- **[Sarah Johnson](/sarah-johnson/)**: small business accounting and tax basics
+Every article is published under one byline, the Small Biz Finance Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and in most cases it's reasonable to do so. Unlike mortgage applications, CDFI inquiries don't typically create the same kind of 'hard pull' clustering that damages your personal credit score. That said, be transparent with each lender about other applications in progress. Honesty is particularly valued in the CDFI relationship."
  - q: "What happens if I can't repay a CDFI loan?"
    a: "CDFIs are still lenders, and defaulting has real consequences including damage to your credit, potential collection actions, and loss of any collateral you pledged. Many CDFIs, however, will work with borrowers facing temporary hardship before escalating to collections. Their mission includes your success, not just your debt recovery. Communicate early if you're in trouble. Don't wait until you've missed three payments."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting across from a loan officer at your local bank, and you've just heard the word "declined." Your credit score isn't perfect. Your business is two years old. You don't have the collateral they're looking for. The officer is polite about it, but the answer is no.

@@ -20,10 +20,10 @@ faqs:
    a: "Generally, no. Workers' comp applies to employees, not contractors. But here's the risk: if a contractor is misclassified and a state agency or court determines they were actually functioning as an employee, you may be liable for their injury costs. This is exactly why proper worker classification matters. See the details on 1099 vs W2 classification to understand how that distinction is drawn."
  - q: "Does workers' comp cover remote employees?"
    a: "Yes. If an employee is injured while performing work-related duties at home, that injury can be a compensable workers' comp claim. The challenge is that remote injuries are harder to verify and investigate. Having a clear remote work policy that defines work hours and a designated work area is useful documentation if a claim ever arises."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your part-time delivery driver slips on a wet floor at a client's office three weeks in. Broken wrist. Six weeks without work. The medical bills alone: $14,000. If you don't have workers' comp insurance, that's coming straight out of your pocket, plus his lost wages, plus whatever legal fees pile up when he sues. This happens thousands of times a year to business owners who swore they were too small to worry about it.

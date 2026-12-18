@@ -20,10 +20,10 @@ faqs:
    a: "This is serious. Because you sign a personal guarantee on most SBA loans, the lender and the SBA can pursue your personal assets, not just business assets. The SBA's guarantee protects the lender, not you. Defaulting on an SBA loan can result in wage garnishment, liens on property, and a government delinquency that bars you from future federal assistance. If you're struggling with payments, contact your lender immediately. The SBA does have an Offer in Compromise program that allows settlement in certain hardship situations, but it's a lengthy and uncertain process."
  - q: "Do I need a business bank account to apply?"
    a: "You should have one, and most lenders will require at least 12 months of business bank statements. Beyond the application, operating your business through a dedicated business account is fundamental to keeping clean financial records. Mixing personal and business finances is one of the most common accounting mistakes I see, and it creates serious problems at tax time and during any loan underwriting process."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You fill out the pre-qualification form, wait two weeks, and get back a vague email: "don't quite meet the requirements." No explanation. No roadmap. Just a polite rejection.

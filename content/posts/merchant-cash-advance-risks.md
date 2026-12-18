@@ -19,10 +19,10 @@ faqs:
    a: "The funder will likely try to negotiate a modified repayment schedule, but they're not required to. If your contract includes a confession of judgment, they may move to freeze your accounts quickly. Your options narrow fast in default, which is why getting ahead of it with a financial advisor or attorney matters."
  - q: "Are there regulations protecting small businesses from predatory MCA terms?"
    a: "Some states have begun requiring more disclosure, and California's SB 1235 (passed in 2018) now mandates APR-equivalent disclosures on commercial financing products over certain thresholds. Federal protections are still limited compared to consumer lending. It's a patchwork, and it's worth checking your state's current rules before signing."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're reading this, there's a decent chance someone already pitched you a merchant cash advance. Maybe it was an email, a phone call, or a pop-up ad promising "$50,000 in 24 hours, no credit check required." And part of you was tempted, because you needed the money and the bank said no, or the bank said yes but wanted six weeks and paperwork you didn't have time to gather.

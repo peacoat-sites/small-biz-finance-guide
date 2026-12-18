@@ -3,8 +3,8 @@ title: "Small Business Finance Glossary: 38 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every small business finance term you keep running into, defined in plain English. 38 definitions, alphabetical, written for beginners."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

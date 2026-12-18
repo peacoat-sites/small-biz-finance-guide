@@ -19,10 +19,10 @@ faqs:
    a: "A bookkeeper records and organizes financial transactions. A CPA (Certified Public Accountant) is a licensed professional who can prepare tax returns, provide financial advice, represent you in front of the IRS, and offer strategic planning. Many small businesses benefit from both: a bookkeeper keeps the day-to-day records clean, and a CPA handles year-end taxes and bigger financial decisions. Always consult a CPA for tax-specific questions. Tax law is complex and the consequences of getting it wrong are real."
  - q: "Can I deduct my bookkeeping software and bookkeeper costs as a business expense?"
    a: "Generally yes, bookkeeping software subscriptions and fees paid to a bookkeeper are ordinary and necessary business expenses and are typically deductible. However, tax rules have nuances and your specific situation matters. Please consult a CPA to confirm what's deductible in your case and to make sure you're claiming deductions correctly."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most small business owners don't realize they have a bookkeeping problem until tax season hits and their accountant flags unreconciled bank transactions spanning months. When books are disorganized, CPA bills often double due to cleanup work, and owners lack clarity on profitability. That's not a tax problem. It's a bookkeeping problem, and it starts long before April.

@@ -20,10 +20,10 @@ faqs:
    a: "An occurrence-based policy covers incidents that happened during the policy period, even if the claim is filed years later. A claims-made policy only covers claims filed while the policy is active. Claims-made policies are often used for professional liability and are generally cheaper, but they require careful management. If you cancel a claims-made policy, you may need 'tail coverage' to protect against future claims for past work."
  - q: "How do I know if I need professional liability in addition to general liability?"
    a: "If you provide advice, services, or expertise that clients rely on to make business or financial decisions, you probably need professional liability (E&O). General liability doesn't cover economic losses caused by professional errors or omissions. Ask yourself: if a client said 'your work cost us money,' would GL cover that? Almost certainly not. That's exactly what E&O is for."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your catering business is three months old. A guest slips on a wet floor at an event you managed, breaks their wrist, and the medical bills hit $18,000. Then the lawsuit arrives. Without general liability insurance, that $18,000 plus legal fees comes straight out of your pocket, potentially your personal savings if you haven't properly separated your finances.

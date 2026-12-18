@@ -6,10 +6,10 @@ description: "Learn what PCI compliance means, why it matters for businesses han
 image: "/img/heroes/10330114.jpg"
 categories: ["Banking"]
 tags: ["compliance", "payment processing", "risk management"]
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "pci-compliance-explained"
 affiliate_disclosure: true
 faqs:

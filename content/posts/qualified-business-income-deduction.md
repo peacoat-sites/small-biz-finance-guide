@@ -19,10 +19,10 @@ faqs:
    a: "A net loss from a qualified business reduces your QBI. If the loss brings your total QBI negative, you don't get a deduction that year, and the negative QBI carries forward to reduce your deduction in future years. It's called a carryforward, and it matters for businesses with cyclical income."
  - q: "Should I restructure my business to maximize the QBI deduction?"
    a: "Possibly, but not without running the full math first. Converting to an S corp solely to capture W-2 wage benefits for the QBI calculation can backfire if the payroll tax costs outweigh the income tax savings. The break-even point varies depending on your income, your state, your health insurance situation, and a dozen other factors. This one genuinely requires a CPA who knows your numbers, not a general rule of thumb."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most tax advice about the qualified business income deduction starts in the middle. It assumes you already know what it is, skips right past the part where 20% of your income might just disappear from your taxable base, and then spends three paragraphs hedging about whether you qualify. Let me back up.

@@ -6,10 +6,10 @@ description: "Learn how state income tax works for small business owners, filing
 image: "/img/heroes/6963865.jpg"
 categories: ["Taxes"]
 tags: ["taxes", "tax deductions"]
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "state-income-tax-small-business"
 affiliate_disclosure: true
 faqs:

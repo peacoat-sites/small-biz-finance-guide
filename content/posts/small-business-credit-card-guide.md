@@ -20,10 +20,10 @@ faqs:
    a: "Most small businesses do fine with one or two. One primary card for most spending and potentially one with a different reward structure (say, a travel card for flights and a cash back card for vendor payments) can make sense. More than that and you're adding complexity, multiple payment deadlines, and higher temptation to overspend. Simple usually wins."
  - q: "Is a charge card different from a credit card, and should I consider one?"
    a: "Yes, they're different. A charge card (American Express has offered these for businesses historically) requires you to pay the full balance each month. There's no revolving credit. The upside is you can't carry a balance, which enforces spending discipline. The downside is there's no flexibility if a month gets tight. For business owners with strong cash flow who tend to overspend given a revolving line, a charge card can be a smart structural constraint."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You opened your business checking account, you're tracking expenses in a spreadsheet, and someone, maybe your accountant, maybe a mentor, maybe a podcast you half-listened to while doing inventory, told you that you need a business credit card. But nobody really explained *why*, or what happens if you pick the wrong one, or whether your personal credit score is about to take a hit just for applying. If that sounds familiar, you're in the right place.

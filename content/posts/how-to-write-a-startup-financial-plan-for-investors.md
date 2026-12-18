@@ -20,10 +20,10 @@ faqs:
    a: "If you genuinely don't have the spreadsheet skills, yes, bring in a fractional CFO or a CPA with startup experience to help you build it. But you need to understand it deeply before you walk into any investor meeting. An investor will ask you to explain your gross margin assumption or justify your headcount growth, and 'my consultant built this' is a credibility killer. Use outside help to build the structure; own the logic yourself."
  - q: "How is a startup financial plan different from a small business plan?"
    a: "Mostly in what the audience is expecting. A lender reviewing a small business loan wants to see conservative projections, existing cash flow, and repayment capacity. An investor in a startup is often underwriting future potential and expects some level of ambition in the numbers. You're also typically building around a funding-and-growth model rather than a steady-state profitability model. The components are similar; the framing, the assumptions, and the risk tolerance are quite different."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many founders get this backwards. They spend weeks building a beautiful financial model, then hand it to an investor and wonder why the conversation dies. The problem usually isn't the numbers. It's that the plan reads like a spreadsheet begging for validation instead of a business case looking for a partner.

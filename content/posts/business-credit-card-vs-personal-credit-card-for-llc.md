@@ -7,10 +7,10 @@ description: "Compare business vs personal credit cards for your LLC. Learn whic
 image: "/img/heroes/6994264.jpg"
 categories: ["Credit"]
 tags: ["credit cards", "business credit"]
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "business-credit-card-vs-personal-credit-card-for-llc"
 affiliate_disclosure: true
 faqs:

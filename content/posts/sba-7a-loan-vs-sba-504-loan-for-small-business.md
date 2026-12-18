@@ -19,10 +19,10 @@ faqs:
    a: "For established businesses buying a standard-use property, yes, 10% is the standard down payment. It goes to 15% if your business is under two years old, and 20% for special-use properties like gas stations, hotels, or car washes. That's still considerably less than the 25-30% most conventional commercial lenders require, which is a meaningful advantage."
  - q: "Can I apply for both a 7(a) and a 504 at the same time?"
    a: "Generally no. You can't use both programs to finance the same project. In theory, a business could have one loan of each type for different purposes at different times, but you can't stack them on the same transaction. If you're unsure which fits your situation, a conversation with an SBA lender and a CDC simultaneously will get you an honest read faster than researching it alone."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most business owners walk into an SBA loan conversation knowing two things: the loans exist, and they're supposedly hard to get. That's about where the useful public knowledge ends. The 7(a) and the 504 get lumped together constantly, treated like two flavors of the same thing, and that framing costs people real money.

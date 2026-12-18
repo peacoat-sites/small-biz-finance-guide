@@ -19,10 +19,10 @@ faqs:
    a: "You file Articles of Organization (sometimes called a Certificate of Formation) with your state's business filing office and pay the applicable fee. Most states let you do this online in under an hour. You should also create an operating agreement even if your state doesn't require one, open a separate business bank account, and get an EIN from the IRS (it's free at IRS.gov). Requirements vary by state, so check your state's Secretary of State website or the SBA's business formation resources."
  - q: "If I'm already a sole proprietor mid-year, can I switch structures this year?"
    a: "Yes, but timing matters for taxes. If you form an LLC and elect S-corp status mid-year, the election typically applies to a full tax year unless you're newly forming the entity. There are specific rules about when elections take effect, and getting this wrong can mean your election doesn't apply when you expect it to. This is exactly the kind of detail that warrants a conversation with a CPA before you file Form 2553."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Last April you filed taxes as a sole proprietor, watched that self-employment tax line hit 15.3% stacked on top of income tax, and thought: wait, wouldn't an LLC have been cheaper? Maybe a friend told you to "just form one." Maybe you read something online that made it sound bulletproof. The reality's messier, and getting it wrong costs real money either way.

@@ -19,10 +19,10 @@ faqs:
    a: "This is genuinely one of the hardest judgment calls in the process, and the honest answer is: it depends. Telling key employees too early can trigger departures that hurt the business value and complicate the sale. Not telling them at all and having them find out secondhand destroys trust. Many sellers bring in one or two key people confidentially once a deal is close to signed, with non-disclosure agreements in place. Your broker or attorney can help you think through the timing."
  - q: "What are the tax implications of selling my business?"
    a: "This varies significantly based on deal structure (asset vs. stock sale), what types of assets are being sold, how long you've owned them, and your overall tax situation. Capital gains rates apply to some proceeds; ordinary income rates apply to others, particularly proceeds allocated to inventory, non-compete agreements, or certain other categories. I can't tell you what your tax bill will be, and neither can any article. Consult a CPA well before closing. The tax planning done in the 12 to 24 months before a sale can make a real difference in what you keep."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most business owners spend years building something valuable, then give away a significant chunk of that value in the final six months before the sale. The pattern is common: a seller gets an offer, gets excited, skips the preparation phase, and ends up leaving real money on the table, not because they were careless, but because they didn't know what buyers actually look for when they open the hood. Before you accept any offer, ask what a skeptical buyer would find in your financials, contracts, and operations, and fix those gaps first. Selling a business is a completely different skill set than running one. And most people only do it once.

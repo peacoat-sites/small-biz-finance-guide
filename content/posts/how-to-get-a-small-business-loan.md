@@ -20,10 +20,10 @@ faqs:
    a: "Yes, but your options are narrower. Most traditional lenders want to see at least two years of operating history. Startups often do better with SBA microloans, CDFI financing, equipment financing (if buying specific assets), or business credit cards to start building credit history. Having a strong personal credit score and putting up collateral improves your odds considerably."
  - q: "Should I use a loan broker to find financing?"
    a: "A broker can save time by shopping your application across multiple lenders, which is genuinely useful if you're not sure where to start. The downside is that brokers are paid by lenders (or charge you a fee), which creates an incentive to place you with whoever pays best, not necessarily whoever's right for you. If you use one, ask upfront how they're compensated and get competing quotes on your own as a check."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walk into a bank, ask about a small business loan, and leave two hours later with a stack of paperwork, no clear answers, and a vague sense that you probably won't qualify. Sound familiar? Most small business owners don't get turned down because their business is bad. They get rejected because they showed up unprepared, applied to the wrong lender, or didn't understand what the bank was actually looking for. The good news: this is entirely fixable.

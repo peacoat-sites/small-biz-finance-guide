@@ -19,10 +19,10 @@ faqs:
    a: "Technically, yes, but it's not a great strategy. Multiple hard inquiries in a short period look unfavorable, and intermediaries often serve exclusive territories anyway. Focus on the best-fit lender for your region and situation."
  - q: "What if I get turned down?"
    a: "Ask for specific feedback. Many intermediaries will tell you exactly what was missing. Common gaps are an incomplete business plan, no clear repayment story, or credit issues that need addressing first. A free consultation through SCORE (score.org) can help you shore up a weak application before you try again."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've got a business idea, a solid plan, and maybe $8,000 in the bank. The bank says no. The credit card limit won't cover what you need. And every SBA loan guide you find online talks about $250,000 minimums and two years of tax returns like you're already a mid-size operation. If that's where you are right now, the SBA Microloan program is probably the most relevant funding option you haven't looked at closely enough.

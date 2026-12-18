@@ -20,10 +20,10 @@ faqs:
    a: "Be very careful here. Worker classification is heavily scrutinized by state labor agencies and the IRS. If someone you've labeled an 'independent contractor' is actually functioning as an employee by legal standards, you could be held liable for workers' comp coverage and penalties even if you never intended to have an employee. Misclassification has real consequences. Review the actual legal criteria before assuming your workforce structure protects you from workers' comp requirements."
  - q: "Does my business need insurance before I officially launch?"
    a: "Yes. The moment you start operating, even informally, you have exposure. If you're meeting with potential clients before you've 'officially opened,' taking on a first project while still setting things up, or storing inventory in your garage, you can already face a claim. Don't wait until the business feels 'real enough' to get covered. Talk to a broker early, even if your initial coverage is minimal and you build it out as you grow."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A plumber in Ohio gets sued after a pipe repair floods a client's basement. A freelance graphic designer's laptop is stolen from a coffee shop. A retail shop owner's employee slips on a wet floor and breaks a wrist. In each case, the business owner who had the right insurance coverage walked away intact. The one who didn't? They're still paying off the damage years later. Insurance isn't glamorous, but skipping it or getting the wrong kind is one of the fastest ways to destroy a business you've spent years building.

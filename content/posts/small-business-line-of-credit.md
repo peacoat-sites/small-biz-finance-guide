@@ -20,10 +20,10 @@ faqs:
    a: "Yes, both structures can qualify. Your personal creditworthiness will carry more weight when your business is newer or hasn't built its own credit profile yet. If you're still deciding between operating structures, understanding the tax differences between an LLC and sole proprietorship is worth doing before you apply, since your entity type affects how lenders and the IRS view your business."
  - q: "Do I need a business bank account to apply?"
    a: "Yes. Every legitimate lender will require an active business bank account to verify your revenue and disburse funds. If you don't have one set up yet, review what's typically required to open a business bank account so you're not scrambling at the application stage. Operating through a personal account, even if you're a sole proprietor, will disqualify you from most commercial credit products. A business line of credit won't solve every cash flow problem, and it's not free money. But used correctly, it's one of the most practical financial tools you can have in place. Apply when your business"
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting on a $40,000 contract, you have the talent to deliver it, and you're stalling because you can't cover payroll and materials for the next six weeks until the client pays. That scenario plays out thousands of times every day in small businesses across the country. A business line of credit exists precisely for that gap. Not a loan, not a credit card, not a favor from a family member. A structured, repeatable financial tool that lets you borrow what you need, pay it back, and borrow again without reapplying every time.

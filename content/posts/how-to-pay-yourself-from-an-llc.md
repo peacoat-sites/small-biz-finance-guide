@@ -7,10 +7,10 @@ description: "Learn the smartest ways to pay yourself from an LLC, from owner's 
 image: "/img/heroes/5717846.jpg"
 categories: ["Financial Planning"]
 tags: ["business structure", "taxes"]
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-pay-yourself-from-an-llc"
 affiliate_disclosure: true
 faqs:

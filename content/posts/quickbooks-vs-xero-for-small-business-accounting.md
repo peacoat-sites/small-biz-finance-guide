@@ -20,10 +20,10 @@ faqs:
    a: "Wave is free and fine for very early-stage businesses with simple needs, but it lacks the depth you'll want once you're past your first $100K in revenue. FreshBooks is strong for invoicing and client billing but isn't a full double-entry accounting system, which matters for clean financials and loan applications. QuickBooks and Xero are genuinely in a different tier of capability."
  - q: "Do I need to hire a bookkeeper if I use either of these?"
    a: "Not necessarily, but the honest answer is: most business owners underestimate how much time DIY bookkeeping takes. If your books are behind, your categorization is inconsistent, or you don't actually know what your margins are, that's not a software problem. A part-time bookkeeper running $300 to $600/month is usually worth it once your revenue makes the time cost meaningful. Good software helps. Discipline and consistency are the harder part."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most small business owners don't pick accounting software. They panic-install whatever their accountant mentioned in passing, or whatever showed up first when they Googled "how to track my business income," and then they spend the next three years either mildly annoyed or deeply confused. So let's do this right.

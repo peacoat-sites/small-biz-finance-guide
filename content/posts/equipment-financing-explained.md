@@ -19,10 +19,10 @@ faqs:
    a: "The lender can repossess the equipment since it's collateral for the loan. If the resale value doesn't cover the remaining balance, you could still owe the difference, and your credit takes the hit. If you see trouble coming, call your lender before you miss a payment. Many will work out a modified payment schedule if you get ahead of it."
  - q: "Do I need a down payment for equipment financing?"
    a: "Not always, but often yes. Many lenders ask for 10% to 20% down, especially for larger purchases. Some lenders offer 100% financing, but those deals frequently carry higher rates or require very strong credit. A down payment also reduces your total interest cost over the life of the loan, so if you have the cash available, putting some down usually makes financial sense."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 For example, a restaurant owner might almost sign a $94,000 equipment lease for commercial kitchen appliances because the monthly payment "felt manageable." She hadn't read the buyout clause. At the end of a 60-month term, she'd have paid nearly $112,000 total and still wouldn't own the equipment without writing another check. That's the kind of thing nobody warns you about until it's too late.

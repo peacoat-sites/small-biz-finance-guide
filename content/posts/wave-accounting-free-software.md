@@ -19,10 +19,10 @@ faqs:
    a: "QuickBooks Simple Start runs about $35 per month. For that, you get slightly better bank rules automation, more robust customer support, and a cleaner mobile app. If your books are simple, Wave does 90% of what Simple Start does for free. If you're growing past the freelancer/sole proprietor stage or need to share books with a bookkeeper regularly, the QuickBooks ecosystem is worth the money."
  - q: "Can my accountant access my Wave books?"
    a: "Yes. You can add an accountant as a 'collaborator' under Settings, and they'll get their own login with access to your books. Most accountants who work with small businesses are familiar with Wave, though some strongly prefer QuickBooks because that's what their own workflows are built around. Worth asking before you commit."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most free accounting software for small business is either deliberately hamstrung or masquerading as "free forever" before the paywall hits. Wave is different.

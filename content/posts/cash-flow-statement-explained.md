@@ -20,10 +20,10 @@ faqs:
    a: "Technically, very small sole proprietors can operate without a formal cash flow statement. Practically, the underlying concept still applies. Tracking when money actually moves in and out versus when you invoice or get billed is essential financial awareness at any business size. Basic spreadsheet-based cash tracking tools are widely available and inexpensive. Even a simple template covers the core."
  - q: "What software can automatically generate a cash flow statement for my business?"
    a: "QuickBooks Online, Xero, and FreshBooks all generate cash flow statements automatically from your bookkeeping data. The accuracy of those statements depends entirely on how cleanly your books are maintained. Garbage in, garbage out. If your chart of accounts is messy or transactions aren't categorized correctly, the statement won't reflect reality, regardless of which software produced it."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You can run a profitable business and still bounce a payroll check. A business can look profitable on paper while the bank account runs dry. The P&L looks fine, but then the bank account says otherwise. The culprit, almost every time, is that the owner was watching the wrong number. They were watching profit. They should have been watching cash flow.

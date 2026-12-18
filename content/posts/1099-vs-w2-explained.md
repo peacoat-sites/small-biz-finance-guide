@@ -20,10 +20,10 @@ faqs:
    a: "Lenders look at your payroll records and total labor costs when assessing your business. Having legitimate contractor relationships properly documented is fine. Messy records, unresolved misclassification issues, or a pattern of 1099s that should have been W-2s can create complications during underwriting. If you're preparing to apply for financing, cleaning up your classification practices in advance is worth the effort. The guide on how to get a small business loan covers what lenders actually look at."
  - q: "Are there any situations where a worker can be both a contractor and an employee?"
    a: "Generally not with the same employer at the same time. The IRS looks at the totality of the relationship, so you can't classify the same work as both employment and contracting to split your obligations. However, someone could genuinely be an employee for one business and an independent contractor for a separate, unrelated business they run on the side. That's their situation to manage, not yours, as long as your portion of the relationship is properly classified."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You hired a web developer last spring. She worked 30 hours a week for four months, used your equipment, followed your schedule, and you paid her a flat rate every two weeks. Come January, you sent her a 1099. Now she's saying you should have been withholding taxes the whole time, and your accountant is giving you a look you don't like.

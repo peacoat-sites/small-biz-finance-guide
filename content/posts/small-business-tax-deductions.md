@@ -19,10 +19,10 @@ faqs:
    a: "It depends on how your LLC is structured. A single-member LLC is treated as a 'disregarded entity' by default, which means its income and expenses flow to your personal return on Schedule C. A multi-member LLC files a partnership return (Form 1065). An LLC taxed as an S-corp files Form 1120-S. The structure matters for both tax treatment and self-employment tax, and it's worth reviewing with a CPA if you haven't already."
  - q: "How long should I keep tax records?"
    a: "The IRS generally has three years from your filing date to audit your return, assuming you've reported your income fully. That window extends to six years if the IRS believes you've underreported income by more than 25%, and there's no time limit in cases of fraud. A practical rule: keep all business tax records and supporting documentation for at least seven years. Digital storage makes this easy. There's no reason to throw anything away."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You paid $4,800 last year for a business phone plan, office supplies, accounting software, and a work-related online course. If you didn't deduct those expenses, you handed that money to the IRS without a fight. That's not a tax strategy. That's a donation.

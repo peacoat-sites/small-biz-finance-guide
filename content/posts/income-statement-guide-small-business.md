@@ -19,10 +19,10 @@ faqs:
    a: "This is one of the most common and stressful situations in small business ownership. It usually comes down to timing differences, accounts receivable (you've earned revenue but haven't been paid), or significant asset purchases or loan repayments that appear on the balance sheet but not the income statement. This is exactly why you need all three financial statements working together: the P&L, the cash flow statement, and the balance sheet. The income statement alone is never the full story."
  - q: "Is net income the same as the money I can take out of my business?"
    a: "Not necessarily. Net income is an accounting figure. What you can actually distribute depends on your cash position, upcoming obligations, reinvestment needs, and your business structure. An S-corp owner, for instance, has separate rules around distributions versus salary. Always talk to your CPA before making large owner distributions, particularly around tax time."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many small business owners can tell you their bank balance to the dollar. Ask them what their net profit margin was last quarter, though, and you'll often get a long pause. That gap, right there, is exactly why the income statement exists, and exactly why so many business owners are flying blind without realizing it.

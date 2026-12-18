@@ -19,10 +19,10 @@ faqs:
    a: "Yes. Each legally separate business entity should have its own account. If you have an LLC and an S-corp, commingling those funds creates the same liability problems as mixing business and personal money. Clean separation between entities also matters if one business is audited or sued."
  - q: "Can I open a business bank account with bad personal credit?"
    a: "Business bank accounts are generally not credit decisions, so your credit score matters less than you might think. However, banks do run identity verification and ChexSystems checks. If you have a history of unpaid bank fees or overdrafts, a traditional bank may decline you. Credit unions and newer online banks like Relay tend to be more accessible in those situations."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A surprisingly large number of small business owners run their company finances through a personal checking account for months, sometimes years, before realizing the damage it causes. Mixing personal and business finances can cost thousands in accounting fees to untangle before tax season and may cause loss of legal liability protection. Mixing personal and business money isn't just sloppy. It can pierce the corporate veil for LLCs and corporations, meaning your personal assets become fair game if your business gets sued. Opening a dedicated business bank account isn't optional. It's foundational.

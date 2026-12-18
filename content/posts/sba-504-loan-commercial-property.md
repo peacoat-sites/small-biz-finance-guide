@@ -19,10 +19,10 @@ faqs:
    a: "The SBA guarantees the CDC's 40% portion. If the borrower defaults, the SBA ultimately backs that piece, which is why they're careful about underwriting. The bank's 50% is in a senior lien position, so they get first claim on the property in a foreclosure. Personal guarantees are required for owners with 20% or more stake in the business, meaning your personal assets can be at risk."
  - q: "Are there prepayment penalties on a 504 loan?"
    a: "Yes, and this catches people off guard. The SBA 504 carries a prepayment penalty for the first ten years of the loan, structured as a declining percentage. It's front-loaded: the penalty is highest in early years and phases out. If you're considering selling the property or refinancing within the first decade, understand this cost before you commit."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most small business owners think you buy [commercial property](/commercial-mortgage-for-business/) after you've already made it. Save up a fat down payment, prove success, then *maybe* a bank talks to you. With SBA 504 loans, that assumption is backwards. The 504 program was built specifically to get businesses into owned real estate sooner, with less cash upfront and at fixed rates that actually let you plan ten or twenty years ahead. Renting means living with lease uncertainty and rent hikes you can't control, so if your cash flow is steady, compare what you pay in rent now with what ownership would cost before you assume you have to wait.

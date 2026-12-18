@@ -8,10 +8,10 @@ description: "Compare top accounting software with detailed pricing, features, a
 image: "/img/heroes/33175651.jpg"
 categories: ["Accounting"]
 tags: ["accounting software", "bookkeeping"]
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "accounting-software-comparison"
 affiliate_disclosure: true
 faqs:

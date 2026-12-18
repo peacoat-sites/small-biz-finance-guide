@@ -19,10 +19,10 @@ faqs:
    a: "Not necessarily, though it warrants serious attention. Negative equity means accumulated losses exceed invested capital. Some businesses operate in negative equity intentionally, particularly when they're early-stage and pre-profit, or when they've borrowed heavily to fund growth. The question is whether cash flow can service the debt and whether the trajectory is improving. A CPA can help you understand whether the situation is structural or a short-term pattern."
  - q: "Can a balance sheet be manipulated?"
    a: "Yes, and understanding that is part of financial literacy. Companies can time asset purchases or delay recording liabilities to make a snapshot look better than reality. Aggressive depreciation schedules, inflated inventory valuations, and premature revenue recognition are all things that can distort the picture. That's why audited financial statements matter for any serious transaction, and why asking questions when numbers don't feel right is always the right move."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting across from a banker, a potential investor, or maybe just your own accountant, and someone slides a page of numbers in front of you. Three columns, a bunch of line items, totals at the bottom. Everyone in the room assumes you understand it. You nod. You don't fully understand it. This moment happens to smart, capable business owners regularly, and it doesn't have to.

@@ -6,12 +6,12 @@ slug: "current-business-lending-rates"
 description: "Live Prime Rate, Federal Funds Rate, and 10-Year Treasury benchmarks, refreshed monthly from Federal Reserve data, with a guide to how each one prices your business financing."
 image: "/img/heroes/6120252.jpg"
 categories: ["Financing"]
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 tags: ["lending rates", "business loans"]
 lastmod: 2026-07-08
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 ---
 
 Every business loan, line of credit, and card you carry is priced off one of the benchmarks below. The table pulls the current Prime Rate, Federal Funds Rate, and 10-Year Treasury yield directly from Federal Reserve data, refreshed monthly. If you have ever wondered why your variable-rate line moved when you did nothing, the answer is almost always a change in one of these three numbers.
@@ -36,4 +36,4 @@ The spread between the Fed Funds Rate and the 10-Year Treasury is also worth a g
 
 These figures come straight from a public Federal Reserve dataset and refresh on their own, so the page shows the same live benchmark to every reader and links back to the source. Use it to sanity-check any financing offer: if a lender's "great rate" is several points over the benchmark your loan should track, that gap is the real cost, and it is worth asking about before you sign.
 
-Sarah Johnson is a CPA who writes about small-business financing and cash flow at Small Biz Finance Guide.
+The Small Biz Finance Guide Editorial Team is a CPA who writes about small-business financing and cash flow at Small Biz Finance Guide.

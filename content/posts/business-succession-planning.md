@@ -19,10 +19,10 @@ faqs:
    a: "A buy-sell agreement is a legally binding contract between business co-owners that outlines what happens to an owner's share if they die, become disabled, want to retire, or have some other triggering event. If you have a business partner, yes, you genuinely need one. Skipping it is one of the most expensive mistakes a small business owner can make, because without it a partner's death or departure can leave the business in legal limbo and force a sale on the heirs' timeline rather than yours. Make sure yours sets the buyout price method and names the funding source, such as life insurance or installment payments."
  - q: "Should I tell my employees about my succession plans?"
    a: "This one's legitimately nuanced. Telling key employees early can help you retain them through a transition and gives you allies in the process. Telling the broader team too early can create anxiety and turnover. Most advisors suggest bringing in key managers once the plan is solidified but before any deal is actively in motion. Use your judgment based on your team's culture."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most business owners spend twenty years building something and about twenty minutes thinking about what happens to it when they're gone.   Succession planning? That was a conversation for later, always later.

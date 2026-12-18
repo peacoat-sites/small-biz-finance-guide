@@ -20,10 +20,10 @@ faqs:
    a: "Trade credit is a direct arrangement with a specific supplier, typically with no interest if paid on time. A business credit card is a revolving credit product with interest accruing on unpaid balances, accepted anywhere. They serve different purposes, and most businesses should have both once they're established."
  - q: "What if a supplier won't extend terms?"
    a: "Start by paying on time for three to six months, then ask again. You can also offer to pay via ACH or check (some suppliers charge fees for credit cards that make net terms more attractive to them). If a supplier flat-out won't offer terms no matter what, that's fine. Build your profile with others and revisit."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most business owners stumble onto trade credit by accident. A supplier mentions "net-30 terms" on an invoice, you nod like you understand, and later that night you're quietly googling it.

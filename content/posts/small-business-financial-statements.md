@@ -19,10 +19,10 @@ faqs:
    a: "This is a classic cash flow gap problem. Common causes include customers paying late, rapid growth that requires you to spend ahead of collecting revenue, or holding too much inventory. Your cash flow statement is where to start diagnosing this. Look at your accounts receivable aging report as well, which shows how long invoices have been outstanding. Tightening payment terms or offering early payment incentives can help close the gap."
  - q: "What do lenders actually look at when I apply for a business loan?"
    a: "Most lenders want to see at least two years of financial statements, sometimes three. They'll focus on revenue trends, your debt-to-income ratio, your net profit margin, and your cash flow from operations. A profitable income statement with a weak balance sheet (too much debt) or inconsistent cash flow can still result in a loan denial. This is exactly why maintaining clean, accurate financials year-round matters so much, not just at application time."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You got the business running. Customers are coming in, sales are happening, money is moving. But somewhere between the excitement of early momentum and the reality of actually *running* a company, you hit a wall. Your bookkeeper hands you three reports at the end of the month, or your accountant emails a PDF before tax season, and you stare at the numbers feeling like you're reading a foreign language. If that's where you are right now, you're not behind. You're exactly where most small business owners are when they first start taking their finances seriously. The goal here is simple: by the time you finish reading this, those documents won't feel intimidating anymore.

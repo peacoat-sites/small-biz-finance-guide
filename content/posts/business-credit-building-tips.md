@@ -6,10 +6,10 @@ description: "Discover proven business credit building tips to separate personal
 image: "/img/heroes/8937452.jpg"
 categories: ["Credit"]
 tags: ["business credit", "business loans"]
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "business-credit-building-tips"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

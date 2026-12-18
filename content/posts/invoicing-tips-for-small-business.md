@@ -20,10 +20,10 @@ faqs:
    a: "Yes. Almost always. A deposit, typically 25 to 50 percent upfront, does three things: it filters out clients who aren't serious, it covers your initial costs and time, and it creates a psychological commitment that makes the client more engaged in the project. I've rarely seen a client who refused a reasonable deposit become a great long-term customer."
  - q: "What's the best free invoicing tool for a solo freelancer?"
    a: "Wave is consistently solid. It's free, it handles invoicing and basic accounting, it sends automatic reminders, and it connects to a payment processor if you want to accept credit cards (fees apply for card processing). For most solo freelancers billing under six figures, Wave handles everything you need."
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You send the invoice. Then you wait. A week goes by. Then two. You follow up, feeling awkward about it, and the client responds with "Oh, I didn't get that" or "We'll process it next cycle." Meanwhile, your rent is due and your cash flow looks like a heart monitor after a sprint. If you've been in business more than six months, you know this feeling. And the frustrating part is that most of the pain is preventable.

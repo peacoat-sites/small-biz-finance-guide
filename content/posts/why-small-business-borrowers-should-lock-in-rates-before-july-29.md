@@ -7,10 +7,10 @@ description: "Discover why small business owners should secure fixed loan rates 
 image: "/img/heroes/3760067.jpg"
 categories: ["trending"]
 tags: ["lending rates", "business loans"]
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
-author_bio: "Sarah Johnson is the byline used at Small Biz Finance Guide for articles on small business accounting and tax basics. It is a pen name, not a CPA; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "why-small-business-borrowers-should-lock-in-rates-before-july-29"
 affiliate_disclosure: true
 lastmod: 2026-07-08

@@ -19,10 +19,10 @@ faqs:
    a: "It varies enormously depending on the grant, the applicant pool, and how well your application aligns with the funder's priorities. Some local grants have acceptance rates above 20%. National competitions with thousands of applicants might award 0.5% of the pool. There's no universal answer. What I can tell you is that owners who apply to 10 well-matched grants have a meaningfully better outcome than those who apply to one and wait."
  - q: "I don't have a formal business plan. Can I still apply?"
    a: "For many smaller grants and local programs, a full formal business plan isn't required. A clear, well-written executive summary describing your business, your market, your financials, and your goals will often suffice. That said, if you're targeting larger or more competitive grants, a professional business plan strengthens your application considerably. Resources like The Lean Startup by Eric Ries or Business Plan Pro software can help you build one efficiently. (Disclosure: this site may earn a commission on Amazon purchases.)"
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 $25,000. No loan. No debt. No equity traded away. That's what your competitor down the street just got, and they did it by applying for a small business grant.

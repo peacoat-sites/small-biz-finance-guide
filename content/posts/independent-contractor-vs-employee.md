@@ -20,10 +20,10 @@ faqs:
    a: "It matters a lot. Some states, California being the clearest example, have adopted very strict ABC tests that make it significantly harder to classify workers as independent contractors. Other states follow federal guidelines more closely. Always check your specific state's rules. A CPA or employment attorney in your state is the right person to ask."
  - q: "What if I've already been misclassifying workers? Is there a way to fix it?"
    a: "The IRS has a voluntary program called the Voluntary Classification Settlement Program (VCSP) that lets eligible businesses reclassify workers as employees and pay a reduced penalty for past misclassification, rather than waiting to get caught. It's not a free pass, but it's significantly less painful than a full audit. Consult a CPA before applying, because there are eligibility requirements and the decision has lasting implications for your payroll structure going forward."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You hire a talented web designer to rebuild your site. She works from home, sets her own hours, uses her own software, and you pay her a flat project fee. Six months later, the IRS sends a letter saying you misclassified her as an independent contractor when she should have been an employee. Now you owe back payroll taxes, penalties, and interest. This happens thousands of times every year, and most business owners caught in it had no idea they were breaking the rules.

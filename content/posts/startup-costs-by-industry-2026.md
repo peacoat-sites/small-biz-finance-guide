@@ -3,10 +3,10 @@ title: "How Much Does It Cost to Start a Business in 2026, by Industry?"
 slug: "how-much-does-it-cost-to-start-a-business-in-2026-by-industry"
 image: "/img/heroes/8970670.jpg"
 description: "Complete startup cost breakdown by industry type. From consulting ($8,500) to manufacturing ($500k+). SBA-sourced data with hidden costs breakdown."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 date: 2026-06-28
 lastmod: 2026-07-09
 featured_depth: true

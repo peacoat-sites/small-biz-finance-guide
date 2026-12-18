@@ -19,10 +19,10 @@ faqs:
    a: "For most small businesses, especially those under five years old, personal credit is a primary underwriting factor. Lenders don't have enough business history to rely solely on the business's profile, so they look at the owner as a proxy for financial behavior. A score above 700 generally opens up better products and better rates. Below 650, many traditional lenders will pass, and you'll be looking at higher-cost alternatives."
  - q: "Are online lenders ever worth the higher rates?"
    a: "Sometimes, yes. If you have a specific, short-term need like buying inventory ahead of a seasonal rush, and the math shows the profit from that inventory more than covers the higher borrowing cost, an online loan can make sense. Speed and accessibility have real value in certain situations. What I'd caution against is using high-rate debt to cover operating shortfalls or ongoing expenses. That's a cycle that's hard to break out of."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just got off a call with your bank. They quoted you an interest rate of 9.5% on a business term loan. Then a friend mentions her online lender offered her 24%. Another business owner in your Facebook group is bragging about his SBA loan at 6.8%. You're staring at three completely different numbers, and you have no idea if any of them are good, bad, or somewhere in between.

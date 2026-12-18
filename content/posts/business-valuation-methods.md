@@ -19,10 +19,10 @@ faqs:
    a: "If your business owns real property or significant equipment, it complicates the picture. Some buyers want to purchase the real estate along with the business. Others prefer a lease arrangement. The income approach typically values the business operations separately from the real estate, since a buyer might finance them differently. Get the real property appraised independently. Make sure you're not conflating the two, or you'll struggle to communicate the value clearly."
  - q: "When should I get a valuation if I'm not planning to sell?"
    a: "Honestly? Now. Owners often realize they need a number only when they are about to take on a partner, apply for an SBA loan, or draft a buy-sell agreement, and by then they have no idea what the business is worth. A buy-sell agreement without an agreed valuation method is a lawsuit waiting to happen. A partnership deal without knowing your starting value is a recipe for resentment. Getting a baseline valuation, even a rough one, while there's no pressure is far better than scrambling when there is. If you want to go deeper on the subject, Shannon Pratt's Valuing a Business i"
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just got an offer to buy your business. The number on the table either makes you feel robbed or handed the lottery. The problem? You have no idea which one it is. Owners often accept offers 40% below actual value without learning valuation basics. Others walk away from fair deals anchored to numbers pulled from nowhere. Both are avoidable. That's what this is for.

@@ -19,10 +19,10 @@ faqs:
    a: "Generally yes, business insurance premiums are deductible as an ordinary business expense. But deductibility depends on how your business is structured and how the premium is allocated, so confirm with your CPA rather than treating any article (including this one) as tax advice."
  - q: "How much general liability insurance do I actually need?"
    a: "The standard $1M per occurrence / $2M aggregate is the starting point and sufficient for most small businesses. But if you work with larger corporate clients, they may require $2M per occurrence in your contract. Check your client contracts and commercial lease before settling on limits, not after."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many small business owners start with a number already locked in their head: "I've heard it's like $500 a year, maybe $1,000 tops." Here's the problem. That assumption doesn't always sink you. But it does often enough that when reality hits, it hits hard.

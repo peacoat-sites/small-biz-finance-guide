@@ -19,10 +19,10 @@ faqs:
    a: "At minimum, one business checking account. Once your cash flow is more predictable, a second account for taxes (set aside 25 to 30 percent of net income there each month) and a third for operating reserves is a solid structure. Some business owners follow the Profit First model with even more accounts, but two to three handles most small business situations cleanly."
  - q: "Is business credit card interest tax deductible?"
    a: "Interest on credit cards used exclusively for business is generally deductible as a business expense. However, if you use a card for both personal and business spending, only the business portion is deductible, and you'll need documentation to support that split. This is another reason a dedicated business card, used only for business, makes your life easier. Consult your CPA to confirm what applies to your specific situation."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You opened your personal checking account last month and spent twenty minutes trying to figure out which Amazon charge was a business supply order and which one was the birthday gift you bought your nephew. If that sounds familiar, you're not alone. And the problem is costing you way more than just time.

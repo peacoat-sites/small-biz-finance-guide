@@ -20,10 +20,10 @@ faqs:
    a: "Yes. If you're working in the business, your compensation should be treated as an operating expense. If it isn't, your margins are overstated. This is especially important when you're evaluating whether the business can eventually support an employee doing your role, or when you're applying for financing. Lenders and buyers will include it whether you do or not."
  - q: "What should I do if my profit margins are too low?"
    a: "Start by figuring out which type of margin is the problem. Low gross margin usually means your pricing is too low or your direct costs are too high. Low operating margin usually means overhead is eating you alive. Low net margin might mean debt service or tax exposure. Each diagnosis has a different fix. Don't just raise prices reflexively. Do the math first, find the leak, and fix that specifically."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just quoted a client $850 for a job, they paid on the spot, and it felt like a win. But by the time you bought materials, drove to the site, paid your helper for three hours, and covered your share of that month's software subscription, you walked away with maybe $90. That's not a margin. That's a near-miss. And if you're running a business where that's happening regularly, you're not really making money, you're just staying busy.

@@ -19,10 +19,10 @@ faqs:
    a: "Some plans allow it, some don't. Fidelity's Solo 401(k), for instance, does not currently offer a loan provision. If loan access matters to you, confirm this with the provider before opening the account. Self-directed providers are more likely to offer it."
  - q: "What's the deadline to make contributions for 2024?"
    a: "If you're a sole proprietor filing a Schedule C, you have until your tax filing deadline, including extensions (so October 15, 2025 if you file an extension). But again: the plan itself must have been established by December 31, 2024. Contributions and plan establishment have different deadlines, and mixing them up is a costly mistake."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many self-employed business owners leave thousands of dollars a year in tax deductions unused. Not because they're doing anything wrong, but because nobody told them the Solo 401(k) existed.

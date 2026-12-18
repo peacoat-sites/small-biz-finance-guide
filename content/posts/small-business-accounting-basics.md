@@ -19,10 +19,10 @@ faqs:
    a: "Ordinary and necessary business expenses are generally deductible. That includes things like office supplies, software subscriptions, business travel, home office (under specific IRS rules), marketing costs, professional services, and business meals at 50%. The IRS small business tax center has detailed guidance on deductibility, and the rules have nuances depending on your business structure. I'd strongly recommend working with a CPA rather than guessing, especially on categories like vehicle use, home office, and meals. Getting these wrong is one of the most common audit triggers."
  - q: "What should I do if my books are already a mess?"
    a: "Start by not making it worse. Stop commingling funds today if you haven't already. Then decide whether you're going to clean it up yourself or hire a bookkeeper to do a 'catch-up' project. For most business owners, the catch-up is worth paying for, especially if you're more than a few months behind. A bookkeeper who does this regularly can often clean up six months of messy books in a few hours. Once it's clean, set up the monthly close process above and keep it that way. A resource like Bookkeeping for Small Business by Max Fallek can also help if you're committed to handling it yourself. (Af"
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You opened your business bank account on a Tuesday, landed your first client by Friday, and by the end of the month you have no idea where the money went. Sound familiar? A survey by Clutch found that 60% of small business owners don't feel knowledgeable about accounting or finance. That's not a character flaw. It's a gap in how entrepreneurship gets taught. Most people learn the product, the pitch, the hustle. Nobody hands you a manual for the books.

@@ -20,10 +20,10 @@ faqs:
    a: "Invoice financing (also called accounts receivable financing) is a loan against your receivables. You retain ownership of the invoices and collect payments yourself. The receivables serve as collateral. With factoring, you actually sell the invoices. Invoice financing tends to be quieter since your clients don't know about it, but it is debt on your books. The cost structures are different, and which one is better depends on your situation. Consult a CPA or financial advisor before choosing."
  - q: "Are there long-term contracts with factoring companies?"
    a: "Some factors require you to sign 12 to 24 month contracts with monthly minimum volumes. Others offer spot factoring or month-to-month terms. The longer the contract and the higher the minimum, the more locked in you are. If flexibility matters to you, negotiate hard on these terms or look specifically for spot factoring providers. Read the termination clause carefully; some have steep early exit fees."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You sent the invoice on March 3rd. It's now April 18th. Your client, a legitimate company (not a deadbeat), has a 60-day payment term. So you'll see the money around May 3rd. Meanwhile, your supplier wants payment in 15 days, your part-time contractor expects a check Friday, and your business checking account looks like it's on a diet. This cash flow gap kills otherwise healthy businesses. Invoice factoring exists to solve exactly this, and it's more accessible than most small business owners realize.

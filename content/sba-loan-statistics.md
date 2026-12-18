@@ -2,9 +2,9 @@
 title: "SBA Loan Statistics: 7(a) Loans by State and Industry (FY2026)"
 slug: "sba-loan-statistics"
 date: 2026-11-30
-author: "Sarah Johnson"
-author_slug: "sarah-johnson"
-author_title: "Accounting and Tax"
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "How many SBA 7(a) loans each state and industry got in fiscal 2026, typical loan sizes and rates, and default rates, calculated from the SBA's own loan-level data."
 categories: ["Financing"]
 featured_depth: true

@@ -20,10 +20,10 @@ faqs:
    a: "Contact every client with an invoice over 30 days old and ask for payment directly, not via automated reminder. A phone call or personal email recovers receivables faster than any dunning system. Then look at whether you have any assets or inventory you can liquidate, any upcoming expenses you can defer by a few weeks, and any client who'd prepay for future work in exchange for a modest discount."
  - q: "Do I really need a separate business bank account?"
    a: "Completely non-negotiable. Mixing personal and business finances makes it nearly impossible to track cash flow accurately, creates a tax mess, and can expose you to personal liability if you operate an LLC or corporation. Open one today if you haven't. Most business checking accounts are free or under $15 a month. There's no trade-off to weigh here."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most cash flow advice stops at "invoice faster and cut costs." That's not wrong, but it's roughly as useful as telling someone with a broken arm to "move it less." Technically correct. Completely misses the point.

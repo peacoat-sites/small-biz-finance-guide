@@ -19,10 +19,10 @@ faqs:
    a: "Realistically, plan for four to six months from initial lender conversation to closing. USDA review alone can take 60 to 90 days once your lender submits the guarantee request. If your documentation is complete and clean going in, you're less likely to face delays. Incomplete packages are a common cause of slow timelines, so before your lender submits, check that tax returns, financial statements, projections, collateral lists, and entity documents are all current and consistent with one another, and ask your lender for a written checklist of anything still missing."
  - q: "What collateral is required?"
    a: "The USDA requires that loans be 'adequately secured,' but unlike some programs, there's no hard minimum collateral ratio written in stone. Real estate and equipment are common forms of collateral. The lender and USDA will assess what's available and what the loan is being used for. Undercollateralized deals don't automatically fail, but they require a stronger case elsewhere, typically in cash flow and management strength."
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're running a business in a small town or rural community, you've probably hit a wall that urban entrepreneurs rarely think about. The bank is 45 minutes away. The SBA lender you called doesn't work in your area. And every time you search for funding, the results either don't apply to you or feel impossibly complicated. Here's something that might change that picture: the USDA runs a suite of business loan and grant programs specifically designed for rural areas, and most small business owners have never heard of them.

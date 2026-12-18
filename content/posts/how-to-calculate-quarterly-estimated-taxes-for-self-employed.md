@@ -20,10 +20,10 @@ faqs:
    a: "This is common for freelancers and seasonal businesses. The safest approach is to use the prior-year safe harbor method (100% of last year's tax, divided by four) so your payment amount doesn't depend on predicting an unpredictable income stream. Alternatively, you can use the 'annualized income installment method' on Form 2210, which allows you to calculate each quarter's payment based on what you actually earned through that point in the year. It's more paperwork, but it can reduce penalties if your income is back-loaded."
  - q: "Does a side hustle count if I have a W-2 job too?"
    a: "Yes, and this is a common situation. If you have a regular job with withholding and you also have freelance or side business income, you need to estimate whether your W-2 withholding plus any side income taxes will fall short of the $1,000 threshold. One option is to increase your W-2 withholding (by filing a new W-4 with your employer) to cover your side income taxes, which eliminates the need for separate quarterly payments. It's a clean solution if the side income is relatively predictable."
-author: "David Kim"
-author_slug: "david-kim"
-author_title: "Business Taxes"
-author_bio: "David Kim is the byline used at Small Biz Finance Guide for articles on small business tax planning and deductions. It is a pen name, not a tax professional; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most advice about quarterly estimated taxes starts in the wrong place. It leads with the IRS payment schedule, or maybe a vague warning about penalties, and skips the thing you actually need first: a clear picture of what you're estimating and why the math works the way it does. So let's fix that.

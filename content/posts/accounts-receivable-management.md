@@ -19,10 +19,10 @@ faqs:
    a: "Generally, if an invoice is 90 or more days past due, you've exhausted your internal follow-up process, and the client is unresponsive or disputing in bad faith, a collections agency is worth considering. The math is straightforward: recovering 50-60 cents on the dollar through a collections agency beats recovering zero. Make sure to check your contract for any dispute resolution clauses before escalating, and consult a business attorney for larger amounts or complex disputes."
  - q: "Can I require a credit card on file to reduce collection risk?"
    a: "Absolutely, and more businesses should do it. Requiring a credit card on file at the start of an engagement, charged automatically on invoice due dates, is completely standard in many industries. Clients who object strongly to this arrangement are sometimes a signal worth heeding. For recurring service relationships in particular, automatic payment via ACH or credit card is one of the most effective ways to eliminate late payment almost entirely. Make sure your payment processor agreement permits this practice and that your client agreement clearly authorizes the charges."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You did everything right. You landed the client, delivered the work, sent the invoice, and then... nothing. Two weeks pass. You follow up. Silence. Week five, you're staring at $14,000 sitting in your accounts receivable column that might as well be Monopoly money. Meanwhile, your rent is due, your supplier wants payment, and your bank account balance tells a completely different story than your profit and loss statement. This is the accounts receivable trap, and it catches good businesses every single day.

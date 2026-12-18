@@ -19,10 +19,10 @@ faqs:
    a: "At minimum, once a year. Ideally, also after any significant shift in your costs, after you complete a particularly high-value engagement, and any time you notice demand consistently outpacing your capacity. Many businesses tie their annual price review to the start of their fiscal year. Make it a calendar event so it actually happens. I'd also strongly recommend consulting a CPA as part of that review to make sure your pricing reflects your actual tax obligations and cost structure."
  - q: "Is discounting ever a good idea?"
    a: "Strategically, rarely. Tactically, sometimes. Discounting to fill capacity in a genuinely slow period is different from discounting as a default sales move. The problem with habitual discounting is that it trains buyers to wait for deals and undermines your anchor price. If you want to offer incentives, structure them differently: early payment discounts, bundled packages at a better per-unit rate, or loyalty pricing for long-term clients. These reward the right behavior without signaling that your standard rate is negotiable."
-author: "Rachel Green"
-author_slug: "rachel-green"
-author_title: "Financial Systems"
-author_bio: "Rachel Green is the byline used at Small Biz Finance Guide for articles on bookkeeping systems, reporting and planning for growth. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most small business owners set their prices once, early on, usually in a panic, and then never touch them again. A common pattern: a new owner checks what competitors charge, cuts their rate by 10% to "win business," and treats that number as fixed. Two years later, with costs climbed and 60-hour weeks spent grinding, the business feels like a treadmill. The price was the problem from day one. They just didn't realize it.

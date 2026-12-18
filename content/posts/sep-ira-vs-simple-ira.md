@@ -8,10 +8,10 @@ categories: ["Benefits"]
 tags: ["retirement plans", "taxes", "tax deductions"]
 slug: "sep-ira-vs-simple-ira"
 affiliate_disclosure: true
-author: "Amanda Pierce"
-author_slug: "amanda-pierce"
-author_title: "Cash Flow"
-author_bio: "Amanda Pierce is the byline used at Small Biz Finance Guide for articles on cash flow, invoicing and day-to-day business finance. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most articles comparing SEP IRAs and SIMPLE IRAs spend three paragraphs explaining what an IRA is before telling you anything useful. You already know what an IRA is. Let's skip straight to the part that actually matters for your business.

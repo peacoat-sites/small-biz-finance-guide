@@ -19,10 +19,10 @@ faqs:
    a: "Form 941 is the standard quarterly payroll tax return most employers file. Form 944 is an annual alternative for very small employers whose annual payroll tax liability is $1,000 or less. The IRS has to designate you as a 944 filer; you can't just choose it. If you're eligible, they'll notify you. When in doubt, file 941."
  - q: "Where can I get help setting this up without paying a fortune?"
    a: "Two good places to start are SCORE and the Consumer Financial Protection Bureau. SCORE offers free mentorship from retired business professionals, and many of their mentors have deep accounting and operations backgrounds. The Consumer Financial Protection Bureau's small business resources also offer clear, unbiased guidance on financial obligations for business owners. Neither is a substitute for a CPA for your specific situation, but both can help you get oriented before you pay for professional time."
-author: "Michael Torres"
-author_slug: "michael-torres"
-author_title: "Business Lending"
-author_bio: "Michael Torres is the byline used at Small Biz Finance Guide for articles on SBA loans, lines of credit and how lenders review applications. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Small Biz Finance Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Hiring a first employee often comes with a surprise: managing payroll withholding, deposits, and deadlines. Missing a payroll tax deposit by even a few days can trigger an IRS penalty. Many small business owners encounter payroll complications at the moment they're most excited about growth, when they're least prepared to handle complex tax rules.
