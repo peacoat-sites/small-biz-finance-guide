@@ -38,9 +38,9 @@ That one distinction shapes almost every other difference between them.
 | Employer match required | No | Yes |
 | Eligibility restrictions on plan changes | Flexible | 2-year waiting period to switch plans |
 
-For 2024, a SEP IRA lets you contribute up to 25% of each eligible employee's compensation, capped at $69,000 per person. If you're a solo operator or self-employed with no staff, that ceiling is genuinely meaningful. A profitable year can mean a very large tax-deferred contribution.
+For 2024, a SEP IRA let you contribute up to 25% of each eligible employee's compensation, capped at $69,000 per person, so check the IRS for current limits. If you're a solo operator or self-employed with no staff, that ceiling is genuinely meaningful. A profitable year can mean a very large tax-deferred contribution.
 
-A SIMPLE IRA caps employee deferrals at $16,000 in 2024, with a $3,500 catch-up contribution allowed if you're 50 or older. The employer match is typically either 2% of compensation for all eligible employees, or a dollar-for-dollar match up to 3% of compensation. Either way, the total going in per person is far lower than a SEP.
+A SIMPLE IRA capped employee deferrals at $16,000 in 2024, with a $3,500 catch-up contribution allowed if you were 50 or older, so check the IRS for current limits. The employer match is typically either 2% of compensation for all eligible employees, or a dollar-for-dollar match up to 3% of compensation. Either way, the total going in per person is far lower than a SEP.
 
 If you're self-employed, highly profitable, and want to shelter as much income as legally possible, the SEP IRA isn't even close. It wins by a wide margin.
 

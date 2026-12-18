@@ -73,7 +73,7 @@ The OBBBA didn't just tweak a few line items. It fundamentally changed how pass-
 
 A single-member LLC taxed as a sole proprietorship gets the QBI deduction. But at higher income levels, you might be leaving money on the table compared to an S-corp structure. An S-corp that hasn't recalculated reasonable compensation since 2023 may be running a system optimized for a tax law that doesn't exist anymore.
 
-This is actually the moment to sit with a CPA or tax advisor who works with small business owners and run the numbers fresh. Not because the rules will shift again, but because they just locked into something more permanent in ways that reward thinking ahead. I'm not saying you need to restructure everything. I'm saying the logic behind your current setup probably has a 2024 expiration date you haven't noticed.
+This is actually the moment to sit with a CPA or tax advisor who works with small business owners and run the numbers fresh. Not because the rules will shift again, but because they just locked into something more permanent in ways that reward thinking ahead. I'm not saying you need to restructure everything. I'm saying the logic behind your setup probably had a 2024 expiration date that you never noticed.
 
 The businesses ending 2026 with the best financials and lowest tax bills will be the ones that treated July 2026 as a planning deadline, not something to figure out after you file. The law changed. Your strategy needs to change with it.
 

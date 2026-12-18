@@ -46,7 +46,7 @@ C corporations don't qualify. The deduction was specifically designed for pass-t
 | Single | $191,950 | $241,950 |
 | Married Filing Jointly | $383,900 | $483,900 |
 
-For 2024, the thresholds sit at $191,950 for single filers and $383,900 for married filing jointly. Below those numbers, the deduction is relatively straightforward. You multiply your qualified business income by 20%, and that's your deduction, subject to an overall limit tied to taxable income.
+For 2024, the thresholds were $191,950 for single filers and $383,900 for married filing jointly. Below those numbers, the deduction is relatively straightforward. You multiply your qualified business income by 20%, and that's your deduction, subject to an overall limit tied to taxable income.
 
 Above those thresholds, things split depending on what kind of business you have.
 
