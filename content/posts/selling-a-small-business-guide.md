@@ -1,5 +1,5 @@
 ---
-title: "How To Sell Your Small Business For Maximum Value"
+title: "How to Sell Your Small Business for Maximum Value"
 date: 2026-05-26T16:34:10.157395+00:00
 draft: false
 description: "Learn how to sell your small business successfully with our step-by-step guide covering valuation, finding buyers, negotiations, and closing the deal for maximu"
