@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Hiring a first employee often comes with a surprise: managing payroll withholding, deposits, and deadlines. Missing a payroll tax deposit by even a few days can trigger an IRS penalty. Many small business owners encounter payroll complications at the moment they're most excited about growth, when they're least prepared to handle complex tax rules.
 
-Here's what I want you to know before we go any further. Payroll taxes are not optional, they're not flexible, and the IRS does not accept "I didn't know" as a defense. But once you understand the moving parts, this becomes manageable. Let's walk through it.
+Payroll taxes are not optional, they're not flexible, and the IRS does not accept "I didn't know" as a defense. But once the moving parts are understood, this becomes manageable. Let's walk through it.
 
 ---
 

@@ -63,7 +63,7 @@ Also worth understanding: bonus depreciation applies to used property now, not j
 
 ## The State Tax Problem Nobody Warns You About
 
-I'll be honest, this is the part that bites people. And it bites them hard.
+This is the part that bites people. And it bites them hard.
 
 California, New York, New Jersey, and Pennsylvania do not conform to federal bonus depreciation. That means if you take a $1.5 million bonus depreciation deduction on your federal return, you may still owe state income tax on that $1.5 million because your state doesn't recognize the deduction. You could have a federal tax liability near zero and still write a significant check to Sacramento or Albany.
 

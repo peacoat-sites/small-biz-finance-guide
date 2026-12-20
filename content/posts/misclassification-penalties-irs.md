@@ -30,8 +30,6 @@ Picture a business owner who has paid six contractors for three years. They are 
 
 Worker misclassification is one of the most expensive accidental mistakes a small business can make, and the IRS has been actively increasing enforcement pressure on it. This isn't a niche compliance issue. It's a trap that catches genuinely well-meaning owners because the rules are legitimately confusing, and the penalties are severe in a way that feels disproportionate until you understand the logic behind them.
 
-Let me walk you through what's actually at stake.
-
 ## What the IRS Is Looking For
 
 The government loses an enormous amount of revenue when workers are classified as independent contractors instead of employees. When someone is a W-2 employee, the employer pays half of their Social Security and Medicare taxes (FICA), withholds income tax, and reports everything. When someone is a 1099 contractor, none of that happens automatically. The worker is supposed to handle it themselves, but compliance rates among self-employed individuals are lower, and the IRS knows it.
@@ -50,7 +48,7 @@ What most people don't realize is that no single factor is automatically disqual
 | No 1099s filed | No | Unintentional | 3.0% of wages | 40% of employee share | Rates double without documentation |
 | Willful misclassification | Any | Willful | Full withholding owed | Full employer + employee shares | Most severe; no offsets allowed |
 
-This is where I want you to pay close attention, because the numbers are genuinely shocking if you haven't seen them laid out.
+This is where close attention matters, because the numbers are genuinely shocking if they haven't been laid out.
 
 Under Section 3509 of the Internal Revenue Code, if the IRS determines you misclassified employees, the penalties depend heavily on whether you filed 1099s for those workers and whether the misclassification was "intentional."
 

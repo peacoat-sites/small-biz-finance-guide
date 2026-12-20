@@ -61,7 +61,7 @@ Understanding where you fit starts with knowing which product you're actually co
 | Business Line of Credit | ~8% to 30%+ | 1 to 4 weeks | Flexible, ongoing capital needs |
 | Merchant Cash Advance | 1.2x to 1.5x factor (40% to 150%+ APR equivalent) | Same day to 2 days | Very short-term cash flow only |
 
-This is where most small business owners make mistakes, and honestly I get it. Lenders don't always present costs the same way.
+This is where most small business owners make mistakes, and it is easy to see why. Lenders don't always present costs the same way.
 
 **Step 1: Ask for the APR on everything.**
 

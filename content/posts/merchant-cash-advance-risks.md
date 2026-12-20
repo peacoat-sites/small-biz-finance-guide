@@ -29,8 +29,6 @@ If you're reading this, there's a decent chance someone already pitched you a me
 
 When considering an MCA, it's worth pausing to fully understand the terms. Many business owners who struggle with MCAs didn't fully understand what they were signing. That's not a character flaw. The contracts are deliberately complicated, the marketing is deliberately simple, and the cost structure is unlike anything else in finance.
 
-Let me walk you through what's actually happening.
-
 ## What a Merchant Cash Advance Actually Is
 
 A merchant cash advance isn't a loan. That's not a technicality. It matters enormously.

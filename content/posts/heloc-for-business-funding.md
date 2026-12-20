@@ -55,7 +55,7 @@ No, I'm not saying a HELOC is always cheaper. Points, appraisal fees, and annual
 
 ## The Tax Situation Is Genuinely Complicated
 
-I'm going to be honest here: consult a CPA before you do anything. I mean that.
+Consult a CPA before doing anything. This step matters.
 
 The 2017 Tax Cuts and Jobs Act changed the deductibility rules for home equity interest, and the current guidance is that interest on a HELOC is only deductible if the proceeds are used to "buy, build, or substantially improve" the home securing the loan. Business use doesn't qualify for that deduction under the personal mortgage interest rules. However, if you're using HELOC funds for business purposes, you may be able to deduct the interest as a business expense, because the IRS looks at how the money is actually used, not just the loan instrument.
 

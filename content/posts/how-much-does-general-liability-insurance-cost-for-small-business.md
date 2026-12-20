@@ -76,7 +76,7 @@ Here's how the underwriting logic works: insurers aren't just pricing your indus
 
 ## How Insurers Actually Decide What to Charge You
 
-I'll be honest: the underwriting process feels like a black box. That's somewhat intentional. Insurers run actuarial models you don't see. But understanding the broad logic helps you shop smarter.
+The underwriting process can feel like a black box. That's somewhat intentional. Insurers run actuarial models you don't see. But understanding the broad logic helps you shop smarter.
 
 General liability covers three core risks: bodily injury, property damage, and personal/advertising injury. The mix of your exposure in those three categories determines which underwriting bucket you land in. A consultant's biggest GL risk is probably advertising injury (think copyright infringement in marketing materials, defamation). A plumber's biggest risk is property damage (water line mishap, destroyed flooring). A yoga studio's biggest risk is bodily injury.
 

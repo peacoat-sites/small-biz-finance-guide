@@ -29,13 +29,13 @@ Most business owners spend years building something valuable, then give away a s
 
 ## What Your Business Is Actually Worth (And Why Your Number Probably Isn't It)
 
-I'll be honest: the valuation conversation is where most sellers get their first cold splash of water.
+The valuation conversation is where most sellers get their first cold splash of water.
 
 Owners typically anchor their price to what the business means to them, the years invested, the risk they took, the lifestyle it funded. Buyers anchor to something entirely different: transferable earnings, clean documentation, and how much risk they're taking on. Those two starting points are rarely close.
 
 The most common [valuation method for small businesses](/business-valuation-methods/) is a multiple of Seller's Discretionary Earnings, or SDE. SDE is essentially your net profit, plus the owner's salary, owner benefits, depreciation, amortization, and any one-time expenses. For most small businesses, buyers pay somewhere between 2x and 4x that number, though the range varies significantly by industry, growth trend, and how dependent the business is on you personally.
 
-Here's what surprised me: how much the multiple shifts based on factors sellers overlook. A business where you're the key salesperson, the primary relationship with every major client, and the only one who knows how the back-end systems work? That carries a steep discount in a buyer's mind. They're not just buying a business, they're buying a job they don't fully understand yet. A business with documented processes, a capable management layer, and diversified revenue across 10-15 clients? That trades at the higher end of the range.
+The multiple shifts significantly based on factors sellers overlook. A business where the owner is the key salesperson, the primary relationship with every major client, and the only one who knows how the back-end systems work? That carries a steep discount in a buyer's mind. They're not just buying a business, they're buying a job they don't fully understand yet. A business with documented processes, a capable management layer, and diversified revenue across 10-15 clients? That trades at the higher end of the range.
 
 A useful starting framework: look at your SDE honestly, then ask yourself what would happen to revenue on day one if you walked out the door at closing. The answer tells you more about your real valuation ceiling than any formula will.
 

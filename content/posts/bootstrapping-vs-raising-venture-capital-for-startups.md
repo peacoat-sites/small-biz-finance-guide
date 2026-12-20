@@ -41,7 +41,7 @@ Here's what most people gloss over. VC is not just expensive money. It's a busin
 
 ## The honest case for bootstrapping
 
-I'll be direct: for the majority of small businesses, bootstrapping is the right answer, and most of what gets written about venture capital is written by people who have financial incentives to make it sound like the default path.
+For the majority of small businesses, bootstrapping is the right answer, and most of what gets written about venture capital is written by people who have financial incentives to make it sound like the default path.
 
 The real advantage of bootstrapping isn't "control," even though that gets all the press. The real advantage is that it forces you to build something people will actually pay for right now. You can't survive on narrative. Revenue discipline gets baked into the culture early, and that tends to build more durable businesses.
 

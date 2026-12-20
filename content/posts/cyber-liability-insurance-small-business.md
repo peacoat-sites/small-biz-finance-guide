@@ -44,7 +44,7 @@ Cyber liability insurance covers your business when a data breach, cyberattack, 
 
 When you first look at these policies, it helps to know the coverage splits into two buckets.
 
-First-party coverage goes directly to you when your business takes the hit. The cost of notifying customers after a breach (which can run $5 to $10 per person if you've got a decent-sized list). Forensic investigation to figure out how the attack happened. Data recovery. Business interruption losses while your systems are down. Sometimes even the ransom payment itself if you've been hit with ransomware. That last one's increasingly common, and I want to be honest: paying a ransom doesn't guarantee you get your data back, and some insurers are starting to add restrictions, so read the fine print carefully.
+First-party coverage goes directly to you when your business takes the hit. The cost of notifying customers after a breach (which can run $5 to $10 per person if you've got a decent-sized list). Forensic investigation to figure out how the attack happened. Data recovery. Business interruption losses while your systems are down. Sometimes even the ransom payment itself if you've been hit with ransomware. That last one's increasingly common, but paying a ransom doesn't guarantee you get your data back, and some insurers are starting to add restrictions, so read the fine print carefully.
 
 Third-party coverage kicks in when someone sues you because your breach affected them. A customer whose social security number got exposed. A partner whose systems were compromised through yours. Legal defense costs, settlements, regulatory fines. These claims can be brutal. A single lawsuit from a handful of affected customers can cost more than most small businesses earn in a year.
 

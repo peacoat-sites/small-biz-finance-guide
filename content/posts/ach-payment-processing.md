@@ -30,8 +30,6 @@ Most small business owners set up ACH payments the same way they set up their em
 
 ACH doesn't get nearly enough credit from small business advisors. The conversation usually centers on merchant accounts, payment terminals, and Stripe fees. ACH tends to feel like a background utility, something banks handle invisibly. There is far more complexity hiding underneath something that looks so simple, and most small business owners are getting the short end of it.
 
-So let me give you the real story.
-
 ## What ACH Actually Is (and What It Isn't)
 
 ACH stands for Automated Clearing House. It's a network, operated by Nacha (formerly NACHA, the Electronic Payments Association), that processes electronic money transfers between U.S. bank accounts. When you pay your electric bill online, receive a direct deposit payroll, or set up a recurring subscription pulled straight from a checking account, that's almost certainly running through the ACH network.

@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most free accounting software for small business is either deliberately hamstrung or masquerading as "free forever" before the paywall hits. Wave is different.
 
-Here's what you need to know: Wave gives you genuinely free double-entry accounting, invoicing, and receipt scanning. Not a limited free tier. Not a 30-day trial. Actually free. The catch exists, but it's smaller than you'd expect. I'll walk you through exactly where the money comes in, but first, let me explain why most small business owners are overlooking this tool.
+Here's what you need to know: Wave gives you genuinely free double-entry accounting, invoicing, and receipt scanning. Not a limited free tier. Not a 30-day trial. Actually free. The catch exists, but it's smaller than you'd expect. This article explains exactly where the money comes in, but first, here is why most small business owners are overlooking this tool.
 
 ## What You Actually Get for Free
 
@@ -53,8 +53,6 @@ Wave Receipts, the iOS and Android app, scans receipt photos and pulls the data 
 | Inventory management | ✗ | N/A |
 | Project tracking & time billing | ✗ | N/A |
 
-I'll be direct about this part, since most reviews skip over it.
-
 Wave makes money on payment processing and payroll. Accept credit card payments through Wave invoices and you'll pay 2.9% plus $0.60 per transaction for Visa, Mastercard, and Discover, plus 3.4% and $0.60 for American Express. That's on par with Stripe or Square, maybe slightly steeper on AmEx. It's not predatory, just realistic.
 
 Payroll is the other paid feature. In 14 states offering "tax-service payroll" (Wave handles filings), it costs $40 a month plus $6 per active employee. In the rest, "self-service payroll" runs $20 monthly plus $6 per employee, but you're responsible for your own tax filings. Some owners can handle this. Others can't. If you're in a self-service state with two employees, you'll need to either spend time learning your state's payroll deposit requirements or hire a payroll service.
@@ -75,7 +73,7 @@ The reports look clean right out of the box. The P&L especially generates someth
 
 ## Where Wave Falls Short
 
-Let me be honest about the limits, because this tool isn't for everyone.
+This tool has limits and isn't for everyone.
 
 Inventory management is basically nonexistent. You can track inventory as a balance sheet item, but there's no native system for stock levels, cost of goods sold by SKU, or purchase orders. If you're selling products and have more than a handful of SKUs, you'll hit this wall fast. QuickBooks Online or Zoho Inventory will do better.
 

@@ -29,7 +29,7 @@ Many small business owners can tell you their bank balance to the dollar. Ask th
 
 ## What an Income Statement Actually Is (And What It's Not)
 
-I'll be honest: the name "income statement" isn't even universally agreed upon. You'll also hear it called a profit and loss statement, a P&L, or a statement of operations. They all refer to the same document. It's a financial report that shows your revenue, your expenses, and what's left over after you subtract one from the other, across a specific period of time. That last part matters: a week, a month, a quarter, a fiscal year. The period is the whole point.
+The name "income statement" isn't even universally agreed upon. You'll also hear it called a profit and loss statement, a P&L, or a statement of operations. They all refer to the same document. It's a financial report that shows your revenue, your expenses, and what's left over after you subtract one from the other, across a specific period of time. That last part matters: a week, a month, a quarter, a fiscal year. The period is the whole point.
 
 What surprises most people is what it doesn't show. An income statement doesn't tell you how much cash you actually have. It doesn't show what you owe or what's owed to you. Those are the jobs of your cash flow statement and your balance sheet, respectively. The income statement answers one specific question: was your business profitable during this window of time?
 
