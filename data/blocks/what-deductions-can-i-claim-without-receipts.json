@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Rebuild missing records",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "The thing that can go wrong at step 1 is mixing personal and business spending in one account. That makes every line harder to defend. If that's your situation, open a separate business account now."
+  }
+ }
+}
