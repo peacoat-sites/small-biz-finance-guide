@@ -69,7 +69,7 @@ If you know you need to replace equipment, upgrade technology, or build out a sp
 
 For financing, Section 179 works on equipment you've financed, not just purchased outright. You can take the full deduction in year one even if you're still making payments. That matters: you get the tax benefit now while the cash goes out over time. The Consumer Financial Protection Bureau's small business resources (consumerfinance.gov) include useful guidance on equipment financing structures if you're weighing your options.
 
-For readers wanting a deeper framework on business tax strategy, Mike Piper's *Taxes Made Simple* (available on Amazon, and yes, the site may earn a commission) is one of the clearest plain-language resources I've found for small business owners trying to understand how these deductions fit together.
+For readers wanting a deeper framework on business tax strategy, Mike Piper's *Taxes Made Simple* (available on Amazon, and yes, the site may earn a commission) is widely regarded as one of the clearest plain-language resources for small business owners trying to understand how these deductions fit together.
 
 ### FAQ
 

@@ -66,9 +66,9 @@ Here's how a lot of MCA funnels work. You take a $30,000 advance. You repay it o
 | Business Credit Card | 15%-24% APR typical | Short-term operating expenses | Consumer protection frameworks; CARD Act applies |
 | SBA 7(a) Loan | Varies; generally 7%-12% APR | General business needs; up to $5 million | Full Truth in Lending Act; usury protections |
 
-I'm not here to tell you MCAs are never appropriate. That would be dishonest.
+This article does not claim that MCAs are never appropriate. That would be dishonest.
 
-If you have a genuinely short-term, high-return opportunity (a big wholesale order you need to fulfill, a piece of equipment that breaks in your busiest season) and you have a clear, specific plan to repay the advance quickly, the math can sometimes work. The faster you repay, the lower your effective cost. That's the one scenario where a factor rate of 1.2 repaid in 90 days starts to look more like expensive credit card debt than a predatory trap.
+If you have a short-term, high-return opportunity (a big wholesale order you need to fulfill, a piece of equipment that breaks in your busiest season) and you have a clear, specific plan to repay the advance quickly, the math can sometimes work. The faster you repay, the lower your effective cost. That's the one scenario where a factor rate of 1.2 repaid in 90 days starts to look more like expensive credit card debt than a predatory trap.
 
 But that scenario describes a small fraction of MCA borrowers. Most are taking advances to cover operating shortfalls, not recoverable revenue bets. That's borrowing at 100% APR to pay regular bills, and that doesn't end well in most situations.
 

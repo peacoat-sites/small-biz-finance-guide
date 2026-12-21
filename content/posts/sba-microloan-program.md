@@ -77,7 +77,7 @@ This is where most guides fail you. They say "find a lender" and leave it at tha
 
 6. **Receive funds and start repaying.** Once approved, funds typically arrive within a few weeks. Your repayment schedule starts shortly after.
 
-If you want a strong foundation before that first meeting, Mike Michalowicz's *Profit First* ([available on Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X), note this site may earn a commission) is the best practical guide I know for making sure a small capital injection actually changes your business instead of disappearing into operating costs.
+If you want a strong foundation before that first meeting, Mike Michalowicz's *Profit First* ([available on Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X), note this site may earn a commission) is a widely cited practical guide for making sure a small capital injection actually changes your business instead of disappearing into operating costs.
 
 ## What the Money Can and Can't Be Used For
 

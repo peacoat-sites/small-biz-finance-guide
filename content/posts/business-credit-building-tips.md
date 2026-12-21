@@ -16,7 +16,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Many business owners find out they have no business credit the hard way. They go to apply for a line of credit, or try to get better payment terms with a supplier, and someone on the other end of the phone tells them their business "has no credit profile." That moment is frustrating and a little embarrassing, and it's completely unnecessary, because building business credit isn't complicated. It just requires doing a handful of unglamorous things in the right order.
 
-You might be wondering whether any of this actually matters if your business is profitable and you've been getting by fine. Fair question. Here's my honest answer: it matters a lot once it matters. Business credit determines whether you can get funding without personally guaranteeing everything, whether you pay deposit premiums with vendors, and whether a bank will even look at you during a rough quarter. Solid businesses can get caught flat-footed when the owner hasn't separated their financial identity from the company's, making it harder to secure funding or weather rough quarters.
+You might be wondering whether any of this actually matters if your business is profitable and you've been getting by fine. Fair question. The short answer: it matters a lot once it matters. Business credit determines whether you can get funding without personally guaranteeing everything, whether you pay deposit premiums with vendors, and whether a bank will even look at you during a rough quarter. Solid businesses can get caught flat-footed when the owner hasn't separated their financial identity from the company's, making it harder to secure funding or weather rough quarters.
 
 ## Make Sure Your Business Actually Exists on Paper
 
@@ -52,7 +52,7 @@ My strong opinion here: get one card, use it for recurring business expenses (so
 
 Keep utilization below 30% of your credit limit. Credit bureaus, both personal and commercial, view high utilization as a risk signal.
 
-One contrarian take I'll stand behind: I think people spend too much time optimizing business credit card rewards in the first two years. The sign-up bonus is nice, but your priority should be a card that reports to commercial bureaus and has terms you can actually manage. A $500 cash-back bonus means nothing if you're carrying a balance at 28% APR.
+One contrarian take: people spend too much time optimizing business credit card rewards in the first two years. The sign-up bonus is nice, but the priority should be a card that reports to commercial bureaus and has terms that can actually be managed. A $500 cash-back bonus means nothing when a balance is being carried at 28% APR.
 
 ## The Long Game: What Actually Moves Your Business Credit Score
 
@@ -62,13 +62,13 @@ Your business credit scores work differently from your personal FICO score. The 
 
 Length of credit history matters too, which is why you want to open those first vendor accounts and keep them open even after you've grown beyond needing them for supplies. Closing old accounts can shorten your average credit history.
 
-[SCORE mentorship resources](https://www.score.org/) have solid free guides on this if you want a deeper breakdown of how each bureau weighs different factors. It's genuinely useful material, and the mentors are free.
+[SCORE mentorship resources](https://www.score.org/) have solid free guides on this if you want a deeper breakdown of how each bureau weighs different factors. It's useful material, and the mentors are free.
 
 For anyone who wants to go deeper on the mechanics, *Business Credit Decoded* and Mike Michalowicz's *Profit First* (affiliate link, the site may earn a commission) are both worth reading. Not specifically about credit, but Michalowicz's framing of business finances changes how you think about cash flow, which affects how you manage trade accounts.
 
 ## Separate Your Personal Credit Completely
 
-The single most important thing you can do for your business's long-term financial health is stop using your personal credit for business expenses. I know that sounds simple. It almost never happens automatically.
+The single most important thing you can do for your business's long-term financial health is stop using your personal credit for business expenses. That sounds simple, but it almost never happens automatically.
 
 Open that business checking account if you haven't. Run all business revenue and expenses through it. Use your business credit card for business purchases. When you need a loan down the road, you want a business that can stand on its own financial record, not one that's tangled up in your personal tax returns and credit history. The goal is to eventually access funding based on what your business has done, not on your personal credit score.
 
@@ -94,7 +94,7 @@ No, and this catches people off guard. Some business cards report only to person
 
 #### Should I hire a company to build my business credit for me?
 
-I'd be careful here. There are legitimate credit consultants and CPAs who can help, and I'd always recommend consulting a CPA for decisions that touch your business finances. But the "business credit building" industry has a lot of overpriced services for things you can do yourself for free. Start with the foundation steps above before paying anyone to do it for you.
+Caution is warranted here. There are legitimate credit consultants and CPAs who can help, and consulting a CPA is always advisable for decisions that touch business finances. But the "business credit building" industry has a lot of overpriced services for things that can be done for free. Start with the foundation steps above before paying anyone to do it.
 
 ---
 

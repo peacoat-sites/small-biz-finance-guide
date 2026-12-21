@@ -37,7 +37,7 @@ This distinction trips up a lot of entrepreneurs, especially in the early years.
 
 ## The Anatomy of an Income Statement, Line by Line
 
-Let's walk through the actual structure. I'm going to use plain language here because the accounting terminology can make this feel more complicated than it is.
+The actual structure is outlined below. Plain language is used here because the accounting terminology can make this feel more complicated than it is.
 
 **Revenue (also called Sales or Gross Revenue)**
 This is the total amount your business billed or earned during the period, before anything is subtracted. If you run a landscaping company and invoiced $80,000 in services in Q2, that's your revenue figure. Note: in accrual accounting, revenue is recorded when it's earned, not when you receive the cash. In cash-basis accounting, it's when the money actually hits your account. The method matters, and if you're not sure which one you're using, that's a conversation to have with your CPA today.
@@ -113,7 +113,7 @@ These aren't failures of intelligence, they're failures of setup.
 
 **Ignoring the trend.** A 12% net margin this month isn't inherently good or bad without context. Is it better or worse than last month? Better or worse than this month last year? Context is everything.
 
-**Confusing profitability with cash flow.** I mentioned this above and I'm repeating it because it's the single most dangerous misunderstanding in small business finance. Profitable businesses fail because of cash flow problems. The income statement alone won't protect you.
+**Confusing profitability with cash flow.** This was mentioned above and is repeated here because it is the single most dangerous misunderstanding in small business finance. Profitable businesses fail because of cash flow problems. The income statement alone won't protect you.
 
 Resources like [SCORE's mentorship program](https://www.score.org/) offer free access to experienced business advisors who can help you interpret your financial statements if you feel lost in the numbers. It's worth using.
 

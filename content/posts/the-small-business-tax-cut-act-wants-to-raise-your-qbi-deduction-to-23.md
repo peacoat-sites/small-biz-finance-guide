@@ -47,7 +47,7 @@ When you're deciding whether to pay attention to a bill that isn't law yet, watc
 
 ## What This Means for Your Planning Right Now
 
-This is where I want to be direct with you, because the temptation is to either ignore the bill until it passes or start making business decisions as if it already has. Neither is the right move.
+This is where directness matters, because the temptation is to either ignore the bill until it passes or start making business decisions as if it already has. Neither is the right move.
 
 For 2026, plan around what's real: the 20% deduction, the $400 minimum, and the expanded phase-in thresholds. Make sure your entity structure is set up to actually capture the deduction you're entitled to. Many small business owners leave QBI money on the table because their bookkeeping isn't clean enough to clearly identify qualified business income, or because they haven't revisited their entity election in years.
 

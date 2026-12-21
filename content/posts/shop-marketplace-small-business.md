@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most articles about the SHOP Marketplace bury the useful stuff under three paragraphs of cheerful overview. Let me skip that part.
+Most articles about the SHOP Marketplace bury the useful stuff under three paragraphs of cheerful overview. This article skips that part.
 
 The Small Business Health Options Program, SHOP, is the ACA-created marketplace where businesses with 1 to 50 employees can buy group health and dental insurance. That's the whole concept. What matters is whether it actually saves you money and how to use it without wasting a Saturday.
 
@@ -57,7 +57,7 @@ The enrollment path is straightforward, if a little clunky:
 
 You create an employer account on HealthCare.gov/SHOP or your state exchange. You'll enter your business information: EIN, number of employees, location, payroll data. The system calculates your preliminary eligibility for the tax credit. Then you pick a plan or plans to offer, set your contribution level (you must contribute at least 50% of employee-only premiums), and your employees get a special enrollment link to make their selections.
 
-One thing I'd flag: the employee enrollment window matters. Employees typically have 30 days to elect coverage after you open enrollment. If they miss it, they wait for the next open enrollment period unless they have a qualifying life event. Set a deadline reminder and follow up. Small employers can lose employees from the plan if enrollment deadlines aren't tracked and followed up on.
+One thing worth flagging: the employee enrollment window matters. Employees typically have 30 days to elect coverage after you open enrollment. If they miss it, they wait for the next open enrollment period unless they have a qualifying life event. Set a deadline reminder and follow up. Small employers can lose employees from the plan if enrollment deadlines aren't tracked and followed up on.
 
 **Worked example 1:** A dental practice owner in Ohio with 18 employees, all earning under $50,000 per year, opened a SHOP account in April. She picked a mid-tier silver plan, contributed 60% of premiums, and enrolled 14 of 18 eligible employees. Her annual premium contribution came to roughly $52,000. After claiming the tax credit (she fell in the middle of the credit phase-out range), she recovered about $19,500 over the two-year credit window. That's real money, and she almost didn't bother because her broker told her SHOP "wasn't worth the hassle." It was.
 

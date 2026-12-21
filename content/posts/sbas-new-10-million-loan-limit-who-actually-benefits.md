@@ -22,7 +22,7 @@ Because here's what the headlines aren't leading with. The vast majority of smal
 
 The previous $5 million cumulative cap on SBA loans was set back in 2010. What that meant in practice: if you had a 7(a) loan and a 504 loan, your combined outstanding balance couldn't exceed $5 million total. The new rule decouples the two programs entirely. Eligible borrowers can now access up to $5 million through each program simultaneously, for a combined $10 million. That's a structural change, not just a higher ceiling.
 
-The 7(a) program is the SBA's workhorse, used for working capital, equipment, business acquisitions, and real estate. The 504 program is built specifically for long-term fixed assets, commercial real estate, and heavy equipment, and it runs through Certified Development Companies. Using them together isn't unusual for growing businesses that need both operating flexibility and real estate. The decoupling is genuinely useful for that specific use case. But the key phrase is "specific use case."
+The 7(a) program is the SBA's workhorse, used for working capital, equipment, business acquisitions, and real estate. The 504 program is built specifically for long-term fixed assets, commercial real estate, and heavy equipment, and it runs through Certified Development Companies. Using them together isn't unusual for growing businesses that need both operating flexibility and real estate. The decoupling is useful for that specific use case. But the key phrase is "specific use case."
 
 ## The Real Numbers Tell a Narrower Story
 
@@ -40,7 +40,7 @@ Let that sit for a second. We're celebrating a $10 million ceiling when nearly 9
 
 That doesn't make the rule change meaningless. It means the beneficiaries are a specific and narrow group: established businesses with significant assets, strong cash flow, and documented growth plans that require capital in the multiple millions. Think regional manufacturers expanding production capacity. Franchisees acquiring multiple locations. Commercial real estate operators. Healthcare practices buying a building and financing equipment simultaneously.
 
-For those businesses, this is genuinely significant. Before July 4, a business owner who had maxed out their 504 loan for a building had essentially hit the combined SBA ceiling even if they had untapped 7(a) capacity. That friction is gone now.
+For those businesses, this is significant. Before July 4, a business owner who had maxed out their 504 loan for a building had essentially hit the combined SBA ceiling even if they had untapped 7(a) capacity. That friction is gone now.
 
 ## Manufacturers Get Something Extra
 
@@ -50,15 +50,15 @@ The Made-in-America guarantee, paired with the higher combined ceiling, looks li
 
 ## The Part That Deserves Caution
 
-I'd be doing you a disservice if I didn't flag the thing that's nagging at me about this expansion. Buried in the same policy announcement is a provision that eliminates the ability to refinance merchant cash advance debt through SBA loans. On its face, that might sound like a cleanup measure. But Senators Ed Markey and Ron Wyden pushed back publicly, arguing that it closes off one of the only viable escape routes for small business owners drowning in high-cost MCA debt.
+One detail in this expansion deserves a flag. Buried in the same policy announcement is a provision that eliminates the ability to refinance merchant cash advance debt through SBA loans. On its face, that might sound like a cleanup measure. But Senators Ed Markey and Ron Wyden pushed back publicly, arguing that it closes off one of the only viable escape routes for small business owners drowning in high-cost MCA debt.
 
-They're not wrong to raise it. Merchant cash advances carry effective rates that can hit triple digits. For a distressed borrower who might have qualified for an SBA refinance as a lifeline, that door is now closed. The SBA's logic, as best I can read it, is probably about protecting the agency from underwriting situations where the underlying debt is already in trouble. But the practical effect lands hardest on small business owners who are already struggling, not on the growth-stage companies the $10 million cap is designed to serve.
+They're not wrong to raise it. Merchant cash advances carry effective rates that can hit triple digits. For a distressed borrower who might have qualified for an SBA refinance as a lifeline, that door is now closed. The SBA's logic, as far as can be read from the policy, is probably about protecting the agency from underwriting situations where the underlying debt is already in trouble. But the practical effect lands hardest on small business owners who are already struggling, not on the growth-stage companies the $10 million cap is designed to serve.
 
-Add in the macro backdrop, with business bankruptcies up 11% in 2025 and climbing, and you have a lending environment where the agency is simultaneously expanding its ceiling and tightening its risk floor. I understand the logic. I'm not sure the people it squeezes out will feel it that way.
+Add in the macro backdrop, with business bankruptcies up 11% in 2025 and climbing, and you have a lending environment where the agency is simultaneously expanding its ceiling and tightening its risk floor. The logic is understandable. The people it squeezes out may not see it that way.
 
 ## So Who Should Actually Pay Attention?
 
-Here's my honest take after working through all of this. If your business is generating meaningful revenue, has existing SBA debt, and is planning a capital-intensive expansion that would have bumped into the old $5 million combined ceiling, this is a real unlock. Talk to a Certified Development Company or an SBA preferred lender now, before the fiscal year ends, particularly if you're in manufacturing.
+For a business generating meaningful revenue, carrying existing SBA debt, and planning a capital-intensive expansion that would have bumped into the old $5 million combined ceiling, this is a real unlock. Talking to a Certified Development Company or an SBA preferred lender now, before the fiscal year ends, is worthwhile, particularly for businesses in manufacturing.
 
 If you're running a business with under 10 employees and your capital needs are in the $200,000 to $1 million range, the July 4 announcement changes almost nothing about your borrowing options. Your path is still through standard 7(a) processing, SBA microloans, or CDFI lenders, and the competitive dynamics there haven't shifted.
 

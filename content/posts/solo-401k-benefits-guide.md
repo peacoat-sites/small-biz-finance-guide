@@ -14,7 +14,7 @@ faqs:
  - q: "What happens to my Solo 401(k) if I hire an employee?"
    a: "Once you hire a non-spouse employee who meets the eligibility rules (generally 1,000+ hours per year and age 21+), the plan typically loses its one-participant status and you'd need to convert it to a regular 401(k) plan, which involves offering coverage to employees and additional compliance requirements. Talk to a plan administrator before hiring if this is on your radar."
  - q: "Is a SEP-IRA better than a Solo 401(k)?"
-   a: "For some people, yes. A SEP-IRA is easier to set up, has almost no paperwork, and allows large contributions (up to 25% of net compensation, same as the employer side of a Solo 401(k)). But it doesn't have an employee deferral component, so if your business income is lower, you can often contribute significantly more to a Solo 401(k). The SEP also doesn't allow Roth contributions. I generally lean toward the Solo 401(k) for anyone who wants flexibility, but the Consumer Financial Protection Bureau's small business resources has a solid comparison if you want a second read."
+   a: "For some people, yes. A SEP-IRA is easier to set up, has almost no paperwork, and allows large contributions (up to 25% of net compensation, same as the employer side of a Solo 401(k)). But it doesn't have an employee deferral component, so if your business income is lower, you can often contribute significantly more to a Solo 401(k). The SEP also doesn't allow Roth contributions. The Solo 401(k) generally suits anyone who wants flexibility, and the Consumer Financial Protection Bureau's small business resources has a solid comparison for a second read."
  - q: "Can I take a loan from my Solo 401(k)?"
    a: "Some plans allow it, some don't. Fidelity's Solo 401(k), for instance, does not currently offer a loan provision. If loan access matters to you, confirm this with the provider before opening the account. Self-directed providers are more likely to offer it."
  - q: "What's the deadline to make contributions for 2024?"
@@ -68,7 +68,7 @@ Once your plan assets hit $250,000, you'll need to file Form 5500-EZ annually wi
 
 ## A Note on the Spouse Provision
 
-If your spouse works in the business (even part-time, as long as they earn W-2 or self-employment income from it), they can also contribute to the Solo 401(k). That potentially doubles everything: two employee deferral contributions, two employer contributions. For a couple running a business together, this is one of the most powerful tax reduction strategies I know of. Worth asking about specifically if this is your situation.
+If your spouse works in the business (even part-time, as long as they earn W-2 or self-employment income from it), they can also contribute to the Solo 401(k). That potentially doubles everything: two employee deferral contributions, two employer contributions. For a couple running a business together, this is one of the most powerful tax reduction strategies available. Worth asking about specifically if this is your situation.
 
 ## What Most People Get Wrong
 

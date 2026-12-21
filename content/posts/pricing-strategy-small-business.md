@@ -16,9 +16,9 @@ faqs:
  - q: "What if competitors are charging much less than I want to charge?"
    a: "First, verify that they're actually profitable. Many small businesses are competing on price because they don't know their numbers. Second, ask yourself honestly whether you're offering something different enough to justify the gap. If yes, the answer is better positioning and clearer communication of that difference, not lower prices. If no, you have a differentiation problem that a pricing decision can't fix."
  - q: "How often should I review my pricing?"
-   a: "At minimum, once a year. Ideally, also after any significant shift in your costs, after you complete a particularly high-value engagement, and any time you notice demand consistently outpacing your capacity. Many businesses tie their annual price review to the start of their fiscal year. Make it a calendar event so it actually happens. I'd also strongly recommend consulting a CPA as part of that review to make sure your pricing reflects your actual tax obligations and cost structure."
+   a: "At minimum, once a year. Ideally, also after any significant shift in your costs, after you complete a particularly high-value engagement, and any time you notice demand consistently outpacing your capacity. Many businesses tie their annual price review to the start of their fiscal year. Make it a calendar event so it actually happens. Consulting a CPA as part of that review is also strongly recommended, to make sure your pricing reflects your actual tax obligations and cost structure."
  - q: "Is discounting ever a good idea?"
-   a: "Strategically, rarely. Tactically, sometimes. Discounting to fill capacity in a genuinely slow period is different from discounting as a default sales move. The problem with habitual discounting is that it trains buyers to wait for deals and undermines your anchor price. If you want to offer incentives, structure them differently: early payment discounts, bundled packages at a better per-unit rate, or loyalty pricing for long-term clients. These reward the right behavior without signaling that your standard rate is negotiable."
+   a: "Strategically, rarely. Tactically, sometimes. Discounting to fill capacity in a slow period is different from discounting as a default sales move. The problem with habitual discounting is that it trains buyers to wait for deals and undermines your anchor price. If you want to offer incentives, structure them differently: early payment discounts, bundled packages at a better per-unit rate, or loyalty pricing for long-term clients. These reward the right behavior without signaling that your standard rate is negotiable."
 author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -77,7 +77,7 @@ Here's a practical framework:
 
 ## The Psychology of Price: What Buyers Are Actually Thinking
 
-This is where pricing gets genuinely interesting, because buyers often react to price in ways that have little to do with the numbers themselves.
+This is where pricing gets interesting, because buyers often react to price in ways that have little to do with the numbers themselves.
 
 Buyers don't evaluate price in a vacuum. They evaluate it against a reference point, and that reference is often the first number they see. Economists call this anchoring, and it's one of the most reliable findings in behavioral economics. Show someone an expensive option first, and the mid-tier option suddenly looks reasonable by comparison. This is why pricing pages list the premium tier first.
 
@@ -119,7 +119,7 @@ A common and effective structure for service businesses:
 | Standard | Core plus support, faster turnaround | Most clients choose this; designed to be the obvious choice |
 | Premium | Full service, priority access, extras | Anchors the range; attracts top clients; makes Standard look reasonable |
 
-Price the Premium tier genuinely. Don't make it slightly more expensive than Standard. Make it substantially more expensive so it actually anchors the range.
+Price the Premium tier realistically. Don't make it slightly more expensive than Standard. Make it substantially more expensive so it actually anchors the range.
 
 The other packaging move: retainers over one-time projects. Retainers smooth cash flow, deepen client relationships, and reduce the constant drain of pitching new business. If your work allows for it, even a modest monthly retainer beats the feast-or-famine project cycle.
 

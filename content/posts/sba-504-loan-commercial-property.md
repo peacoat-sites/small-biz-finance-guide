@@ -29,7 +29,7 @@ Most small business owners think you buy [commercial property](/commercial-mortg
 
 ## What the SBA 504 Loan Actually Is (And What It Isn't)
 
-Let me kill the biggest misconception first. The SBA 504 is not a direct government loan. You don't walk into an SBA office and get a check. Three parties work together on this deal, and if you understand how each piece fits, everything else makes sense.
+The biggest misconception first: the SBA 504 is not a direct government loan. You don't walk into an SBA office and get a check. Three parties work together on this deal, and if you understand how each piece fits, everything else makes sense.
 
 Here's the structure: a private lender (bank, credit union) covers about 50% of the project cost. A Certified Development Company (CDC), a nonprofit intermediary certified by the SBA, covers roughly 40% through the SBA-backed portion. You bring 10% as a down payment. Special-use properties or startup businesses might need 15% or 20% down, but that 10% baseline is what makes this different from conventional commercial mortgages requiring 25% to 30%. The 504 only works for fixed assets. Real estate, major equipment, construction, renovation. Not working capital, not inventory, not paying off old debt. If someone pitches you a 504 for anything else, walk away.
 

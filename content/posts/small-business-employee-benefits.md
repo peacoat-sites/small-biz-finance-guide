@@ -28,15 +28,13 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most articles about small business employee benefits spend 800 words telling you that "benefits help attract talent" before getting to anything useful. You already know that. What you probably don't know is which benefits actually move the needle for small teams, what you can realistically afford before you're profitable, and where most owners waste money offering things their employees don't actually want.
 
-Let me fix that.
-
-The first thing to understand: you are not competing with Google's benefits package, and you shouldn't try. Small businesses that burn cash trying to match corporate perks usually end up cutting salaries or laying people off within two years. The goal isn't to match a Fortune 500. The goal is to offer something deliberate, sustainable, and genuinely valued by the specific humans you employ.
+The first thing to understand: you are not competing with Google's benefits package, and you shouldn't try. Small businesses that burn cash trying to match corporate perks usually end up cutting salaries or laying people off within two years. The goal isn't to match a Fortune 500. The goal is to offer something deliberate, sustainable, and valued by the specific humans you employ.
 
 ---
 
 ## Health Insurance: Your Biggest Lever, and Your Biggest Headache
 
-If you offer nothing else, offer this. Health insurance is consistently ranked the number-one benefit employees value, and it's one of the few things that can genuinely tip a candidate's decision. A solid job candidate weighing two similar offers will almost always take the one with real health coverage.
+If you offer nothing else, offer this. Health insurance is consistently ranked the number-one benefit employees value, and it's one of the few things that can tip a candidate's decision. A solid job candidate weighing two similar offers will almost always take the one with real health coverage.
 
 The hard truth: group health insurance for small businesses is expensive. Premiums vary dramatically by state, plan type, and workforce age, but for a small group plan you should expect employer costs somewhere in the range of $500 to $800+ per employee per month for a reasonable plan, often more in high-cost states. That's real money. (Consult a licensed insurance broker and your CPA before committing to any plan structure, because the tax treatment matters a lot here.)
 

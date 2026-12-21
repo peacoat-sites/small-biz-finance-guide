@@ -63,7 +63,7 @@ The [U.S. Small Business Administration (SBA)](https://www.sba.gov/) maintains a
 
 The flagship 7(a) program doesn't set a hard minimum personal score in the rules, but lenders do, and for the standard process they commonly look for scores in the high 600s. SBA Express and small-dollar loans often go through a score screen too. So a 7(a) at a 560 is a long shot unless you have strong collateral and cash flow.
 
-Microloans are the better bet. They come from nonprofit intermediaries rather than banks, cap at $50,000, and the intermediary makes the credit call. Many pair the loan with free coaching, which is genuinely useful if your credit problems came from a rough stretch rather than a bad model.
+Microloans are the better bet. They come from nonprofit intermediaries rather than banks, cap at $50,000, and the intermediary makes the credit call. Many pair the loan with free coaching, which is useful if your credit problems came from a rough stretch rather than a bad model.
 
 If you want to see what an SBA loan would cost before applying, the [SBA Loan Calculator](/sba-loan-calculator/) on this site will estimate payments and total interest.
 

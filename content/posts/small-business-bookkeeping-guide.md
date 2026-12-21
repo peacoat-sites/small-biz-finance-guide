@@ -91,7 +91,7 @@ Talk to your CPA before you decide. Changing accounting methods later requires I
 
 Good bookkeeping isn't a once-a-year scramble. It's a habit, and like most habits, the simpler the system, the more likely you'll stick to it.
 
-Here's the routine I recommend. Do this every month, ideally within the first week after the month closes.
+Here's the recommended routine. Do this every month, ideally within the first week after the month closes.
 
 **Step 1: Download and import your bank and credit card transactions.**
 Most accounting software connects directly to your bank. Sync the transactions and let the system pull them in. If you're still doing this manually, that's a project worth fixing.
@@ -130,7 +130,7 @@ The Consumer Financial Protection Bureau's small business resources emphasize th
 
 The software landscape has improved dramatically in the past decade. You no longer need to be technically savvy to keep decent books.
 
-**Wave** is free and genuinely capable for sole proprietors and very small businesses. It handles invoicing, expense tracking, and basic reporting. The free plan is enough for many service-based businesses with simple finances.
+**Wave** is free and capable for sole proprietors and very small businesses. It handles invoicing, expense tracking, and basic reporting. The free plan is enough for many service-based businesses with simple finances.
 
 **QuickBooks Online** is the industry standard. Your CPA almost certainly uses it or can work with it. Plans range from simple to complex, and the ecosystem of integrations is enormous. It's overkill for a one-person freelance business, but if you have employees, multiple revenue streams, or inventory, it's worth the subscription cost.
 

@@ -63,7 +63,7 @@ If the income approach is science, the market approach is detective work. You're
 
 For publicly traded companies, this is straightforward. Transaction data exists everywhere. For private small businesses, it's harder but doable. Databases like BizBuySell, Pratt's Stats, and DealStats aggregate historical sale data by industry, revenue, and earnings. Your business broker, CPA, or M&A advisor usually has access.
 
-The market approach is especially useful as a cross-check. If your income approach says your business is worth $1.2M but comparable businesses in your industry with similar revenue are selling for $650,000 to $800,000, that signals something worth taking seriously. Either your business is genuinely exceptional, or your assumptions are off.
+The market approach is especially useful as a cross-check. If your income approach says your business is worth $1.2M but comparable businesses in your industry with similar revenue are selling for $650,000 to $800,000, that signals something worth taking seriously. Either your business is exceptional, or your assumptions are off.
 
 "Comparable" does a lot of heavy lifting in that sentence. A restaurant with $800K revenue in a suburban strip mall isn't comparable to one with $800K revenue in a prime downtown location, even if the SDE looks similar on paper. Geography, customer concentration, lease terms, staff tenure, and brand recognition all matter. Use market comps as a reference range, not a verdict.
 

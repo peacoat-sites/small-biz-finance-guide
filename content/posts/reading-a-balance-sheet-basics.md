@@ -12,7 +12,7 @@ faqs:
  - q: "Do I need an accountant to understand my balance sheet?"
    a: "You don't need one to read it, but you should have one preparing it. A CPA or bookkeeper builds the balance sheet correctly and ensures it follows proper accounting standards. Understanding what you're looking at is your job. Making sure it was built accurately is theirs. For anything involving tax implications or a financing decision, always consult a CPA before acting on what you see."
  - q: "How often should I be looking at my balance sheet?"
-   a: "At minimum, monthly. I'd argue it should be part of a simple monthly financial review alongside your P&L and a cash flow statement. Looking only at year-end means you're getting bad news long after you could have done something about it."
+   a: "At minimum, monthly. It should be part of a simple monthly financial review alongside your P&L and a cash flow statement. Looking only at year-end means you're getting bad news long after you could have done something about it."
  - q: "What's the difference between book value and market value on a balance sheet?"
    a: "Book value is what an asset is recorded as on the balance sheet, usually original cost minus any depreciation. Market value is what that asset would actually sell for today. Real estate, equipment, and inventory can diverge significantly between book and market value. A building bought in 2005 for $300,000 might be worth $700,000 today, but it'll show at book value on the balance sheet, less depreciation. Keep that in mind when using balance sheets to assess actual business worth."
  - q: "My balance sheet shows negative equity. Is my business failing?"

@@ -23,7 +23,7 @@ faqs:
   - q: "How long should my campaign run?"
     a: "Thirty days is the most common recommendation, and it's well-supported by platform data. Campaigns longer than 30 days often lose momentum in the middle weeks. Shorter campaigns (15 to 21 days) can work if you have a strong pre-launch audience already built."
   - q: "Are Kickstarter rewards considered sales for sales tax purposes?"
-    a: "This varies by state and product type. Many states treat reward fulfillment as a taxable sale, particularly for physical goods. This is an area where you genuinely need a CPA who knows your state's rules, because getting it wrong can create an unexpected liability after the fact."
+    a: "This varies by state and product type. Many states treat reward fulfillment as a taxable sale, particularly for physical goods. This is an area where a CPA who knows the state's rules is needed, because getting it wrong can create an unexpected liability after the fact."
 ---
 
 Kickstarter is not a loan, not an investor, and not a grant. It's a pre-sale platform where strangers pay you money today in exchange for a product, perk, or experience you'll deliver later. That distinction matters enormously for how you plan your campaign, your finances, and your legal obligations.

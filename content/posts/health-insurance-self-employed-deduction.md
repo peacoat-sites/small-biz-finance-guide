@@ -50,7 +50,7 @@ What doesn't qualify: coverage available through a spouse's employer plan. This 
 
 ## The Net Profit Ceiling Nobody Talks About
 
-Here's the rule I think is most misunderstood: you can only deduct up to your net profit from self-employment. If your business lost money, or if your health insurance premiums exceed your net profit, your deduction caps at that net profit number.
+Here's the rule that is most often misunderstood: you can only deduct up to your net profit from self-employment. If your business lost money, or if your health insurance premiums exceed your net profit, your deduction caps at that net profit number.
 
 The calculation gets circular with a solo 401(k) or SEP-IRA. Your self-employed retirement contribution also reduces your net profit, which affects how much health insurance you can deduct. The IRS acknowledges this creates a loop requiring an iterative calculation. There are worksheets in IRS Publication 535 for exactly this reason. Most tax software handles it automatically, but if you're doing this by hand, get the worksheet or hire a CPA who knows it cold.
 
@@ -66,9 +66,9 @@ The [U.S. Small Business Administration (SBA)](https://www.sba.gov/) has plain-l
 
 ## How Much This Actually Saves You
 
-I won't throw out a specific dollar figure as "typical," because your tax bracket, state taxes, and net profit all shift the outcome. But the framework is straightforward: the deduction reduces your federal adjusted gross income, which lowers your federal income tax. Depending on your bracket, every $1,000 in premiums deducted might save you $120 to $370 in federal income tax. It does not reduce your self-employment tax, which is a separate 15.3% hit on net earnings that many people forget to account for.
+No specific dollar figure is offered as "typical," because tax bracket, state taxes, and net profit all shift the outcome. But the framework is straightforward: the deduction reduces your federal adjusted gross income, which lowers your federal income tax. Depending on your bracket, every $1,000 in premiums deducted might save you $120 to $370 in federal income tax. It does not reduce your self-employment tax, which is a separate 15.3% hit on net earnings that many people forget to account for.
 
-If you want to model this yourself, "J.K. Lasser's Your Income Tax" (available on [Amazon](https://www.amazon.com/s?k=jk+lasser+income+tax); the site may earn a commission) is updated annually and walks through Schedule 1 deductions in plain language. Not a page-turner, but genuinely useful if you actually want to understand your return.
+If you want to model this yourself, "J.K. Lasser's Your Income Tax" (available on [Amazon](https://www.amazon.com/s?k=jk+lasser+income+tax); the site may earn a commission) is updated annually and walks through Schedule 1 deductions in plain language. Not a page-turner, but useful if you actually want to understand your return.
 
 ---
 

@@ -54,7 +54,7 @@ If you're selling fewer than 50 orders a month, almost any platform will do. Onc
 
 Roughly 70% of online shopping carts get abandoned before purchase, according to data the Baymard Institute has tracked consistently for years. That's not a typo. Most of those abandonments are preventable: forced account creation, surprise shipping costs at checkout, too many form fields, and slow page loads are the top culprits.
 
-Fix the basics first. Enable guest checkout. Show shipping costs before the final step (or offer a shipping calculator early in the cart). Keep your checkout to as few fields as possible. And set up abandoned cart emails, which most major platforms include natively or via a simple integration. A three-email sequence (sent at 1 hour, 24 hours, and 72 hours after abandonment) is a standard setup and genuinely recovers sales.
+Fix the basics first. Enable guest checkout. Show shipping costs before the final step (or offer a shipping calculator early in the cart). Keep your checkout to as few fields as possible. And set up abandoned cart emails, which most major platforms include natively or via a simple integration. A three-email sequence (sent at 1 hour, 24 hours, and 72 hours after abandonment) is a standard setup and recovers sales.
 
 The payment processor choice also affects conversion. Offering PayPal alongside a card processor typically lifts conversions, especially on mobile. Stripe and Square both have solid small business pricing. Check the [IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) if you're new to collecting payments online; there are reporting obligations that kick in at certain thresholds and you want to know about them before tax season.
 

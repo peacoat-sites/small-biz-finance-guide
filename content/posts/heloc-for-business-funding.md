@@ -51,7 +51,7 @@ This structure often makes more sense than a traditional business loan, especial
 
 HELOCs are tied to the prime rate, which means the interest rate floats. In a rising rate environment that's a real risk. In a stable or declining one, you're often looking at rates that beat personal loans, credit cards, and many small business loans by a significant margin. As of mid-2026, HELOC rates at major lenders are generally running in the 7-9% range for well-qualified borrowers, which compares favorably against business lines of credit at 10-14% or [merchant cash advances](/merchant-cash-advance-risks/) that can carry effective APRs well above 30%.
 
-No, I'm not saying a HELOC is always cheaper. Points, appraisal fees, and annual fees add up. But on a dollar-for-dollar basis, for a borrower with good credit and meaningful equity, it's hard to beat on cost.
+A HELOC is not always cheaper. Points, appraisal fees, and annual fees add up. But on a dollar-for-dollar basis, for a borrower with good credit and meaningful equity, it's hard to beat on cost.
 
 ## The Tax Situation Is Genuinely Complicated
 
@@ -59,11 +59,11 @@ Consult a CPA before doing anything. This step matters.
 
 The 2017 Tax Cuts and Jobs Act changed the deductibility rules for home equity interest, and the current guidance is that interest on a HELOC is only deductible if the proceeds are used to "buy, build, or substantially improve" the home securing the loan. Business use doesn't qualify for that deduction under the personal mortgage interest rules. However, if you're using HELOC funds for business purposes, you may be able to deduct the interest as a business expense, because the IRS looks at how the money is actually used, not just the loan instrument.
 
-The research here is genuinely mixed on how cleanly this works in practice, and the documentation requirements are real. Keep your draw records, keep your business bank account separate, and get a CPA involved before you file. Don't assume either way.
+The research here is mixed on how cleanly this works in practice, and the documentation requirements are real. Keep your draw records, keep your business bank account separate, and get a CPA involved before you file. Don't assume either way.
 
 ## When a HELOC Makes Sense for Business Funding
 
-Here's where I'll take a stance, because I think a lot of the generic advice on this topic is either too enthusiastic or too scared.
+Much of the generic advice on this topic is either too enthusiastic or too scared, so a clear stance is worth taking here.
 
 A HELOC works well for business funding when you have a clear, short-to-medium-term need, a realistic repayment plan, and some cushion if things go sideways. Working capital gaps, initial inventory, a piece of equipment, or bridge funding while you wait on a larger business loan to close. These are good use cases. The draw-as-needed structure means you only pay interest on what you've actually pulled, which is a real advantage for uneven cash flow.
 

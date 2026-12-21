@@ -128,7 +128,7 @@ For deeper background on business financing structures, Mike Michalowicz's *[Pro
 
 Always consult a CPA before finalizing any financing decision that affects your tax position or personal liability.
 
-The SBA 7(a) is not a magic door. It's a well-structured, government-backed loan program that genuinely gives small businesses access to capital on reasonable terms, if you meet the requirements, prepare your documents properly, and choose the right lender. The businesses that get these loans aren't special. They're prepared. Start there.
+The SBA 7(a) is not a magic door. It's a well-structured, government-backed loan program that gives small businesses access to capital on reasonable terms, if you meet the requirements, prepare your documents properly, and choose the right lender. The businesses that get these loans aren't special. They're prepared. Start there.
 
 ---
 

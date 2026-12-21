@@ -59,7 +59,7 @@ Here's how it flows, from top to bottom.
 
 A common mistake is assuming a busy business with strong revenue is doing well. Operating expenses can quietly creep up over months while net income drops, even as the top line stays healthy. Busy doesn't always mean profitable. The income statement is what keeps you honest.
 
-Here's where I'll push back on conventional thinking: most people obsess over revenue growth and almost entirely ignore the operating expense line. That's backward. You can grow revenue forever and still go broke if expenses outpace it. Watch your operating ratio, operating expenses as a percentage of revenue. If it's climbing, fix it now, not when profit disappears.
+Here's where conventional thinking deserves pushback: most people obsess over revenue growth and almost entirely ignore the operating expense line. That's backward. You can grow revenue forever and still go broke if expenses outpace it. Watch your operating ratio, operating expenses as a percentage of revenue. If it's climbing, fix it now, not when profit disappears.
 
 One thing you might be wondering: what's a "good" profit margin? It depends heavily on your industry. Retail businesses often operate on thin margins of 2 to 5 percent. Service businesses can run much higher, sometimes 30 to 40 percent. Don't compare yourself to the wrong benchmark.
 
@@ -110,7 +110,7 @@ Here's a simple example of how they connect:
 | You buy $3,000 in equipment | No direct impact (it's an asset) | Equipment (asset) increases by $3,000 | Cash outflow of $3,000 |
 | You depreciate that equipment over time | Depreciation expense reduces net income | Asset value decreases on balance sheet | Non-cash: shown in operating activities |
 
-See how the same transaction shows up differently depending on which lens you're looking through? This is why a single statement never tells the whole story. For a deeper understanding of how these work together, books like [*Financial Intelligence for Entrepreneurs* by Karen Berman and Joe Knight](https://www.amazon.com/Financial-Intelligence-Entrepreneurs-Knowing-Numbers/dp/1422119157?tag=contentportfo-20) are genuinely excellent for non-accountants. *(As an Amazon Associate this site earns from qualifying purchases.)*
+See how the same transaction shows up differently depending on which lens you're looking through? This is why a single statement never tells the whole story. For a deeper understanding of how these work together, books like [*Financial Intelligence for Entrepreneurs* by Karen Berman and Joe Knight](https://www.amazon.com/Financial-Intelligence-Entrepreneurs-Knowing-Numbers/dp/1422119157?tag=contentportfo-20) are excellent for non-accountants. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
 ## How to Actually Use Your Financial Statements Month to Month
 
@@ -124,7 +124,7 @@ Knowing what the statements *are* is step one. Using them consistently is where 
 
 **Step 4: Check your cash flow statement.** Is your operating cash flow positive? If you're profitable but cash flow is negative, find the gap. Are customers slow to pay? Are you paying suppliers faster than you're collecting?
 
-**Step 5: Compare to your forecast.** If you have a budget or financial projection (and I'd strongly encourage you to build one), compare actuals to what you planned. The gaps are where your learning is.
+**Step 5: Compare to your forecast.** If you have a budget or financial projection (and building one is strongly encouraged), compare actuals to what you planned. The gaps are where your learning is.
 
 The IRS small business tax center also provides guidance on record-keeping requirements, and maintaining clean monthly financials makes tax time significantly less painful. Build this habit now rather than scrambling in April.
 

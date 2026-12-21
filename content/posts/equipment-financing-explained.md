@@ -93,9 +93,9 @@ Be skeptical of any lender who calls you unsolicited, pushes urgency hard, or wo
 
 Section 179 of the tax code lets you deduct the full purchase price of qualifying equipment in the year you put it into service, up to certain limits (limits adjust annually, so check current IRS guidance or ask your CPA). Bonus depreciation rules add another layer of potential deduction. These benefits apply to purchased equipment and some finance leases, but generally not to operating leases.
 
-This is genuinely one of those areas where a conversation with your CPA before you decide on loan versus lease can change the math significantly. There is no one-size-fits-all tax answer here because the right approach depends on your income, entity type, and current year tax situation.
+This is one of those areas where a conversation with your CPA before you decide on loan versus lease can change the math significantly. There is no one-size-fits-all tax answer here because the right approach depends on your income, entity type, and current year tax situation.
 
-For deeper reading on the financial structure side of these decisions, Mike Michalowicz's *[Profit First](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X?tag=contentportfo-20)* won't cover equipment financing specifically, but his framework for thinking about cash flow decisions is genuinely useful context.
+For deeper reading on the financial structure side of these decisions, Mike Michalowicz's *[Profit First](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X?tag=contentportfo-20)* won't cover equipment financing specifically, but his framework for thinking about cash flow decisions is useful context.
 
 ---
 

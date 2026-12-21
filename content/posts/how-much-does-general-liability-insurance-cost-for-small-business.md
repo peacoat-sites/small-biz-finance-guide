@@ -29,8 +29,6 @@ Many small business owners start with a number already locked in their head: "I'
 
 General liability insurance is one of those topics where the internet cranks out "average cost" articles giving you a number ($500 to $1,500 per year, always that one) and then tells you almost nothing useful about where your actual business lands. The more useful question is what drives the price. Premiums can vary a lot even within the same industry, based on factors most owners don't think about until they're already filling out the application.
 
-Let me give you the real picture.
-
 <div class="value-module">
  <div class="vm-head">Cost Factors That Actually Move Your Premium</div>
  <div class="vm-body">
@@ -44,17 +42,15 @@ Let me give you the real picture.
 
 The "$500 to $1,500" figure isn't false. It's just doing too much work. That range captures a freelance copywriter working from home at one end and a mid-sized landscaping company at the other. They're not the same risk. Calling them comparable is like saying "cars cost between $8,000 and $80,000" and patting yourself on the back for being helpful.
 
-Here's how I'd actually break it down:
-
-A solo consultant or freelancer in a low-risk field (marketing, writing, bookkeeping) genuinely finds solid coverage for $400 to $700 a year. Sometimes less if you bundle it into a business owner's policy.
+A solo consultant or freelancer in a low-risk field (marketing, writing, bookkeeping) finds solid coverage for $400 to $700 a year. Sometimes less if you bundle it into a business owner's policy.
 
 Retail shops with foot traffic typically run $800 to $2,000 a year. Square footage, inventory value, and location all move that needle.
 
-Contractors and trades are where it jumps. Plumbers, electricians, HVAC, roofers. A roofing contractor might pay $3,000 to $8,000 a year or more for general liability alone, sometimes way more if they're subcontracting work out. The liability exposure is genuinely different.
+Contractors and trades are where it jumps. Plumbers, electricians, HVAC, roofers. A roofing contractor might pay $3,000 to $8,000 a year or more for general liability alone, sometimes way more if they're subcontracting work out. The liability exposure is different.
 
 Food businesses surprise people. A food truck or small catering operation might run $1,200 to $3,500 a year. Food prep and public spaces carry bodily injury risk that other industries don't.
 
-These aren't guarantees. I'd be doing you a disservice to pretend they are. What they are is a reasonable place to anchor before you start collecting real quotes, which you absolutely have to do.
+These aren't guarantees, and it would be a disservice to pretend they are. What they are is a reasonable place to anchor before you start collecting real quotes, which you absolutely have to do.
 
 ## The Variables That Drive Your Number
 
@@ -82,13 +78,13 @@ General liability covers three core risks: bodily injury, property damage, and p
 
 When you apply for a quote, the insurer asks: "Based on what this business does, how often should we expect claims, and how big could they get?" Your NAICS code (industry classification) is the first filter. That code puts you in a loss history pool based on thousands of similar businesses. If plumbers as a class file more claims than software developers, plumbers pay more. Even if you specifically have a perfect record.
 
-That's the system. It's imperfect and sometimes penalizes genuinely careful operators. But it's the reality. Your individual behavior affects things over time (claims history, safety practices), but your industry classification dominates the short run.
+That's the system. It's imperfect and sometimes penalizes careful operators. But it's the reality. Your individual behavior affects things over time (claims history, safety practices), but your industry classification dominates the short run.
 
 ## Where to Actually Buy It
 
 You've got a few paths. They're not equally good for every situation.
 
-Direct online carriers like Next Insurance, Hiscox, and Thimble have made buying GL coverage genuinely fast. Quote in under ten minutes. Certificate of insurance within the hour. For low-risk businesses (freelancers, consultants, small retailers), this often works fine and sometimes gives you the best price. Next Insurance has priced competitively for specific trades, particularly construction-adjacent fields.
+Direct online carriers like Next Insurance, Hiscox, and Thimble have made buying GL coverage fast. Quote in under ten minutes. Certificate of insurance within the hour. For low-risk businesses (freelancers, consultants, small retailers), this often works fine and sometimes gives you the best price. Next Insurance has priced competitively for specific trades, particularly construction-adjacent fields.
 
 The downside is you might not catch what's excluded or limited. These are real policies. But customization is limited, and customer service when something actually goes wrong is more variable than with a traditional broker.
 

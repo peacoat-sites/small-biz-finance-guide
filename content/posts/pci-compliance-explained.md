@@ -63,7 +63,7 @@ Find out which SAQ your processor requires you to complete, and actually complet
 
 ## The "I Use a Big Processor So I'm Fine" Myth
 
-This is the one I push back on hardest, because it's so widespread and so wrong.
+This is the misconception most worth challenging, because it is so widespread and so wrong.
 
 Using Stripe, Square, or PayPal does not make you PCI compliant. It makes achieving compliance *easier*. There's a real difference. Those processors handle the parts of the standard that apply to their infrastructure. They don't handle the parts that apply to yours: your network configuration, your physical security, your employee access policies, your software on devices that connect to your payment terminal.
 
@@ -71,7 +71,7 @@ What Square will tell you, and what's technically true, is that they're "PCI com
 
 ## What a Breach Actually Costs
 
-The research here is genuinely mixed on average costs, and any specific number I give you would be misleading because it depends heavily on your transaction volume, which card brands were affected, whether you were compliant at the time, and your processor's specific contract terms. What I can tell you is that the cost structure typically includes per-card replacement fees (assessed by the card brands), forensic investigation costs (which you pay for), potential fines from your processor, and in some cases legal liability from affected cardholders.
+The research here is mixed on average costs, and any specific number would be misleading because it depends heavily on your transaction volume, which card brands were affected, whether you were compliant at the time, and your processor's specific contract terms. The cost structure typically includes per-card replacement fees (assessed by the card brands), forensic investigation costs (which you pay for), potential fines from your processor, and in some cases legal liability from affected cardholders.
 
 For a small business processing a moderate volume of transactions, a breach can easily run into the tens of thousands of dollars. Size does not protect you. Say a business runs two locations with modest sales. Replacement fees are assessed per card, and forensic investigation costs are a flat burden regardless of volume, so even a low-volume operation can face a bill it cannot absorb.
 

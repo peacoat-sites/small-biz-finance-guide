@@ -12,7 +12,7 @@ faqs:
  - q: "Do I need a business bank account if I'm a sole proprietor?"
    a: "Legally, no. Sole proprietors aren't required by law to maintain separate business accounts. But practically, yes. Without it, you'll struggle to accurately track deductible expenses, and you'll have a much harder time if you're ever audited. Any CPA worth their fee will tell you to open one before they agree to work with you. It also makes it dramatically easier to build a business credit profile over time."
  - q: "Can I use a personal account as a business account temporarily?"
-   a: "I understand why people do this, especially in the first 30 to 60 days of a new business when things feel uncertain. But the longer you wait, the messier it gets to unwind. If you've been mixing finances for more than a couple months, an accountant may need to reconstruct your books, which costs money. Open the business account early, even if you're still figuring out whether the business will survive."
+   a: "It is understandable why people do this, especially in the first 30 to 60 days of a new business when things feel uncertain. But the longer you wait, the messier it gets to unwind. If you've been mixing finances for more than a couple months, an accountant may need to reconstruct your books, which costs money. Open the business account early, even if you're still figuring out whether the business will survive."
  - q: "What's the minimum opening deposit for a business bank account?"
    a: "It varies widely. Some online banks like Novo or Mercury have no minimum opening deposit. Traditional banks typically require $25 to $100 to open, and some premium or interest-bearing business accounts require $1,000 or more. Always confirm the ongoing minimum balance requirement separately, as that's usually where fees hide."
  - q: "Do I need a separate account for each business I own?"
@@ -128,7 +128,7 @@ Many banks let you start the application online. For complex entity types, an in
 Most accounts have a minimum opening deposit. Transfer enough to meet it and cover any minimum balance requirement.
 
 **Step 7: Connect your accounting software.**
-Once the account is live, link it to QuickBooks, FreshBooks, Wave, or whichever platform you use. This is the step that makes bookkeeping manageable. If you're not using accounting software yet, this is the time to start. [Accounting Made Simple by Mike Piper](https://www.amazon.com/Accounting-Made-Simple-Explained-Pages/dp/0981454224?tag=contentportfo-20) is a genuinely useful, plain-English introduction if you want to understand what you're looking at. *(This site may earn a commission from qualifying Amazon purchases.)*
+Once the account is live, link it to QuickBooks, FreshBooks, Wave, or whichever platform you use. This is the step that makes bookkeeping manageable. If you're not using accounting software yet, this is the time to start. [Accounting Made Simple by Mike Piper](https://www.amazon.com/Accounting-Made-Simple-Explained-Pages/dp/0981454224?tag=contentportfo-20) is a useful, plain-English introduction if you want to understand what you're looking at. *(This site may earn a commission from qualifying Amazon purchases.)*
 
 ---
 

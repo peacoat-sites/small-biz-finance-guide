@@ -33,7 +33,7 @@ There are roughly 1,000 SBDC locations across all 50 states, Puerto Rico, the U.
 
 ## What SBDCs Actually Do
 
-The scope is wider than most people expect. Here's where SBDCs are genuinely strong:
+The scope is wider than most people expect. Here's where SBDCs are strong:
 
 **Business plan development.** Not just reviewing your draft but helping you build realistic financial projections, stress-test your assumptions, and structure the plan in a format lenders actually want to see. This alone is worth multiple sessions.
 
@@ -53,7 +53,7 @@ SBDC advisors are consultants, not implementers. They'll help you think through 
 
 The advisory relationship is also confidential. Your business information doesn't get shared with the SBA or any lender unless you authorize it. That matters if you're worried about disclosing sensitive numbers.
 
-One honest limitation: advisor quality genuinely varies. Some centers have retired executives with 30 years of real-world experience. Others have recent MBAs who are sharp but light on the practical side. If your first advisor isn't a good fit, ask to work with someone else. You're allowed to do that.
+One limitation: advisor quality varies. Some centers have retired executives with 30 years of real-world experience. Others have recent MBAs who are sharp but light on the practical side. If your first advisor isn't a good fit, ask to work with someone else. You're allowed to do that.
 
 ## How to Use an SBDC (the Right Way)
 

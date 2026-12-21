@@ -47,7 +47,7 @@ The 504 is a three-party structure, and most people don't know this going in.
 
 Here's how it works: you put in 10% as a down payment (sometimes 15% or 20% if the project is special-use property or if your business is less than two years old). A conventional lender, usually a bank, covers 50% as a first mortgage. A Certified Development Company (CDC) covers 40% through an SBA-backed debenture. CDCs are SBA-regulated nonprofits whose entire purpose is making 504 loans happen. You're coordinating two lenders, two closings, and often two sets of closing costs.
 
-That structure is why 504 loans take longer to close and cost more upfront. It's also why you can lock in a 20- or 25-year fixed rate on a large real estate loan at rates that genuinely compete with conventional commercial mortgages, sometimes beating them outright. The SBA publishes updated 504 debenture rates regularly. Recent cycles have shown effective fixed rates on 504 loans well below what most conventional commercial real estate lenders charge for comparable terms.
+That structure is why 504 loans take longer to close and cost more upfront. It's also why you can lock in a 20- or 25-year fixed rate on a large real estate loan at rates that compete with conventional commercial mortgages, sometimes beating them outright. The SBA publishes updated 504 debenture rates regularly. Recent cycles have shown effective fixed rates on 504 loans well below what most conventional commercial real estate lenders charge for comparable terms.
 
 The [U.S. Small Business Administration](https://www.sba.gov/) breaks down both programs in detail on their site, including current CDC lists by state. That's your reference when you're trying to figure out who actually administers the 504 piece in your market.
 
@@ -76,7 +76,7 @@ For shorter-term needs, working capital, acquisition financing, revolving credit
 
 Both programs require that your business is for-profit, operates in the U.S., meets SBA size standards (generally under 500 employees or under a certain revenue threshold depending on industry), and has "reasonable" owner equity and demonstrated repayment ability. Check the [IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) before you apply, because lenders will pull your transcripts and any tax issues slow things down considerably.
 
-The 7(a) has one additional eligibility test many people miss: you have to show you can't get financing on reasonable terms without the SBA guarantee. In practice this is less of a hurdle than it sounds, but it does mean lenders will want to see that you've been turned down or that conventional terms are genuinely not accessible to you.
+The 7(a) has one additional eligibility test many people miss: you have to show you can't get financing on reasonable terms without the SBA guarantee. In practice this is less of a hurdle than it sounds, but it does mean lenders will want to see that you've been turned down or that conventional terms are not accessible to you.
 
 504-specific disqualifiers worth knowing:
 

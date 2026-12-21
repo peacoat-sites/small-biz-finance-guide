@@ -89,7 +89,7 @@ Say you've got a year of expenses and a shoebox that's mostly empty. Here's a se
 
 The thing that can go wrong at step 1 is mixing personal and business spending in one account. That makes every line harder to defend. If that's your situation, open a separate business account now.
 
-**Example:** Suppose you drive 6,000 business miles in a year and have no log, only calendar entries and client invoices showing where you went. If the mileage rate were $0.70 per mile (a placeholder, not the current IRS figure), the deduction would be 6,000 × $0.70 = $4,200. If you reconstructed only 4,000 miles you could genuinely verify, the deduction would be $2,800. Claiming the lower, supportable number costs you $1,400 of deduction. Losing an audit on the higher one can cost you the deduction, tax on the adjustment, and possible penalties. At a combined 30% tax rate, the $1,400 difference is about $420 in tax, which is usually less than the downside.
+**Example:** Suppose you drive 6,000 business miles in a year and have no log, only calendar entries and client invoices showing where you went. If the mileage rate were $0.70 per mile (a placeholder, not the current IRS figure), the deduction would be 6,000 × $0.70 = $4,200. If you reconstructed only 4,000 miles you could verify, the deduction would be $2,800. Claiming the lower, supportable number costs you $1,400 of deduction. Losing an audit on the higher one can cost you the deduction, tax on the adjustment, and possible penalties. At a combined 30% tax rate, the $1,400 difference is about $420 in tax, which is usually less than the downside.
 
 ## Keeping records going forward
 

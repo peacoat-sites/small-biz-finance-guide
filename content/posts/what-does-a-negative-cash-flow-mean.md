@@ -98,7 +98,7 @@ If you're facing a gap that you can't bridge through operational changes quickly
 
 For deeper guidance on building a system around your numbers, [SCORE mentorship resources](https://www.score.org/) offer free one-on-one mentoring with experienced business owners who can help you work through cash flow planning without the billable hour.
 
-One thing to do early: build a 13-week cash flow forecast. Every week, map out expected inflows and outflows for the next 13 weeks. This turns cash flow from a backward-looking report into a forward-looking decision tool. You'll see a shortfall coming three weeks before it arrives, which gives you actual time to do something about it. A book like *Profit First* by Mike Michalowicz (available on [Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X); note the site may earn a commission) lays out a cash management approach that many small business owners find genuinely useful, even if you don't adopt the whole system.
+One thing to do early: build a 13-week cash flow forecast. Every week, map out expected inflows and outflows for the next 13 weeks. This turns cash flow from a backward-looking report into a forward-looking decision tool. You'll see a shortfall coming three weeks before it arrives, which gives you actual time to do something about it. A book like *Profit First* by Mike Michalowicz (available on [Amazon](https://www.amazon.com/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X); note the site may earn a commission) lays out a cash management approach that many small business owners find useful, even if you don't adopt the whole system.
 
 ## The Profit Problem Nobody Talks About
 

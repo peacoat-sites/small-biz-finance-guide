@@ -71,7 +71,7 @@ If you're manually categorizing every transaction, you're wasting time you don't
 
 **Recurring Transactions**
 
-Rent, subscriptions, retainers, loan payments: anything that repeats should be automated as a recurring transaction in QuickBooks. This prevents the "I forgot to record six months of rent" disaster, which is more common than you'd think and genuinely painful to reconstruct.
+Rent, subscriptions, retainers, loan payments: anything that repeats should be automated as a recurring transaction in QuickBooks. This prevents the "I forgot to record six months of rent" disaster, which is more common than you'd think and painful to reconstruct.
 
 **Reports That Actually Tell You Something**
 
@@ -85,7 +85,7 @@ Run the cash flow statement monthly. Your profit number can look fine while you'
 
 **Payroll Integration**
 
-QuickBooks Payroll is a separate add-on, currently ranging from about $45 to $125 per month plus a per-employee fee. It's not the cheapest option, but the integration is genuinely clean. For businesses with under 10 employees, I'd compare it against Gusto (which runs similarly priced but has a slightly better employee self-service portal) before committing. I don't have a strong preference between the two at the moment, honestly.
+QuickBooks Payroll is a separate add-on, currently ranging from about $45 to $125 per month plus a per-employee fee. It's not the cheapest option, but the integration is clean. For businesses with under 10 employees, comparing it against Gusto (which runs similarly priced but has a slightly better employee self-service portal) before committing is a reasonable step. Neither option has a clear edge at the moment.
 
 ## QuickBooks Online vs. QuickBooks Desktop
 
@@ -93,7 +93,7 @@ Desktop still exists, and some accountants still swear by it for manufacturing o
 
 The real-time access, the bank feed connections, the accountant collaboration features: these aren't gimmicks. With Online, your accountant can review your books remotely at any time, so nobody has to wait for a backup file to be emailed back and forth, which saves hours per quarter.
 
-Desktop is harder to mess up if you're going it alone, I'll grant that. But the industry has moved to Online, your future bookkeeper or CPA will expect Online, and Intuit's own product development is concentrated there.
+Desktop is harder to mess up for anyone going it alone, which is a fair point. But the industry has moved to Online, a future bookkeeper or CPA will expect Online, and Intuit's own product development is concentrated there.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">QuickBooks Online monthly cost by plan (2026)</div><div class="sc-row"><span class="sc-label">Simple Start</span><span class="sc-track"><span class="sc-bar" style="width:15%"></span></span><span class="sc-val">$35</span></div><div class="sc-row"><span class="sc-label">Essentials</span><span class="sc-track"><span class="sc-bar" style="width:28%"></span></span><span class="sc-val">$65</span></div><div class="sc-row"><span class="sc-label">Plus</span><span class="sc-track"><span class="sc-bar" style="width:42%"></span></span><span class="sc-val">$99</span></div><div class="sc-row"><span class="sc-label">Advanced</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$235</span></div><div class="sc-src">Source: Intuit QuickBooks pricing page, July 2026</div></div>
 

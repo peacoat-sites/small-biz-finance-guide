@@ -59,17 +59,17 @@ That quote matters. If you're buying a property your business will fully occupy,
 | SBA 7(a) | Flexible | Up to $5 million max | Smaller purchases, mixed-use | Guarantee fee applies |
 | CMBS | Typically 20%+ | Varies | Larger properties, investors | Not recommended for first-time small business owners |
 
-There's a lot of noise about commercial real estate financing options. I'm going to cut to the ones that actually matter for most small business owners.
+There's a lot of noise about commercial real estate financing options. This section covers the ones that actually matter for most small business owners.
 
 **Conventional commercial mortgages** come from banks and credit unions. They're relationship-driven loans, and this is where having a banking relationship before you need a loan pays off. Community banks are often more flexible than the big nationals for smaller deals (say, under $3 million). They're going to want 2 to 3 years of business tax returns, personal tax returns, a current balance sheet, profit and loss statements, and a rent roll if the property has tenants.
 
-**SBA 504 loans** are the workhorse for owner-occupied commercial real estate. The structure is a little unusual: a bank or credit union covers 50% of the project cost, a Certified Development Company (CDC) covers 40% backed by an SBA debenture, and you bring 10% down. The fixed-rate portion (the CDC piece) is tied to Treasury rates and has been one of the better deals out there for owner-occupied property. The catch is the property must be at least 51% owner-occupied, and the process is slower and more paperwork-heavy than a conventional loan. The SBA's own small business resources page (sba.gov) has the current CDC list and eligibility requirements, but I'd also point you toward the IRS small business tax center for understanding how the loan structure affects your depreciation and interest deductions.
+**SBA 504 loans** are the workhorse for owner-occupied commercial real estate. The structure is a little unusual: a bank or credit union covers 50% of the project cost, a Certified Development Company (CDC) covers 40% backed by an SBA debenture, and you bring 10% down. The fixed-rate portion (the CDC piece) is tied to Treasury rates and has been one of the better deals out there for owner-occupied property. The catch is the property must be at least 51% owner-occupied, and the process is slower and more paperwork-heavy than a conventional loan. The SBA's own small business resources page (sba.gov) has the current CDC list and eligibility requirements, and the IRS small business tax center is also a useful resource for understanding how the loan structure affects depreciation and interest deductions.
 
 **[SBA 7(a) loans](/sba-7a-loan-explained/)** can be used for real estate but are better suited to smaller purchases or mixed-use financing (equipment plus real estate, for example). The max is $5 million, and the terms are flexible, but you'll pay a guarantee fee.
 
 **CMBS loans** (Commercial Mortgage-Backed Securities) are for larger properties and investors. If you're a small business owner buying your first commercial property, this probably isn't your path.
 
-One thing I want to be direct about: bridge loans and hard money lenders exist, and they have a legitimate role in specific situations (property rehabilitation, fast closings, distressed purchases). But the rates are brutal, often 10% to 14%, and the terms are short. They're a tool of last resort, not a financing strategy.
+Bridge loans and hard money lenders exist, and they have a legitimate role in specific situations (property rehabilitation, fast closings, distressed purchases). But the rates are brutal, often 10% to 14%, and the terms are short. They're a tool of last resort, not a financing strategy.
 
 *For a solid foundational read on commercial real estate finance, [this copy of "The Complete Guide to Real Estate Finance for Investment Properties" by Steve Berges](https://www.amazon.com/dp/0471647128) is dated but structurally sound on the fundamentals. The site may earn a commission on purchases.*
 
@@ -99,7 +99,7 @@ The Consumer Financial Protection Bureau's small business resource center is wor
 
 ## What the Process Actually Looks Like
 
-Let me give you a realistic timeline, because "it varies" is useless advice.
+A realistic timeline follows, because "it varies" is useless advice.
 
 Pre-approval or term sheet: 1 to 3 weeks after submitting your full package. Some community banks can move faster.
 
@@ -117,7 +117,7 @@ The biggest mistake owner-occupants make is signing a purchase contract with a 4
 
 Get a pre-qualification letter before making an offer, and if possible get it from the lender you actually intend to use.
 
-*I'd also strongly recommend picking up a copy of [NOLO's "Every Landlord's Legal Guide"](https://www.amazon.com/dp/1413331181) if you're buying investment or mixed-use property. The site may earn a commission.*
+*Picking up a copy of [NOLO's "Every Landlord's Legal Guide"](https://www.amazon.com/dp/1413331181) is also strongly recommended for anyone buying investment or mixed-use property. The site may earn a commission.*
 
 **Get a written term sheet from at least two lenders before choosing one, so you can actually compare rates, fees, and prepayment penalties side by side.**
 

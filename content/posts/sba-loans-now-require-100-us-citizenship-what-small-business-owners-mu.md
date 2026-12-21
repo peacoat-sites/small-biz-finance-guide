@@ -41,11 +41,11 @@ The SBA's official announcement from March 9, 2026 is blunt: all owners, direct 
 
 The reach into indirect ownership is the surprising part. Most SBA rules focus on controlling interest or majority stakes. This draws a harder line than almost anything in the program's history. To check your own exposure, list every natural person who holds any share of the business, including through holding companies, trusts, or investor entities, and confirm each person's citizenship or national status before you apply.
 
-What caught me in the Nolo analysis from April 29, 2026 was the clarity on microloans. Some advocates thought microloans, which cap at $50,000 and serve very early-stage and underserved entrepreneurs, might escape the initial rule. They didn't. The April expansion removed that possibility entirely.
+The clarity on microloans stood out in the Nolo analysis from April 29, 2026. Some advocates thought microloans, which cap at $50,000 and serve very early-stage and underserved entrepreneurs, might escape the initial rule. They didn't. The April expansion removed that possibility entirely.
 
 ## The Alternatives Are Real, But They're Not Equivalent
 
-Affected business owners get pointed toward conventional bank loans, online lenders, CDFIs (Community Development Financial Institutions), and naturalization. Let me be straight about what those actually look like.
+Affected business owners get pointed toward conventional bank loans, online lenders, CDFIs (Community Development Financial Institutions), and naturalization. Here is a straightforward look at what those actually look like.
 
 Conventional bank loans carry higher rates than SBA products, demand stronger credit, and require more collateral. The SBA guarantee exists because conventional lenders won't take the risk profile many small business owners carry. Online lenders like Fundbox or OnDeck move faster but rates climb into double digits sometimes, and term structures don't match a 7(a) loan.
 

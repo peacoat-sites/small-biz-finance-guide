@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most free accounting software for small business is either deliberately hamstrung or masquerading as "free forever" before the paywall hits. Wave is different.
 
-Here's what you need to know: Wave gives you genuinely free double-entry accounting, invoicing, and receipt scanning. Not a limited free tier. Not a 30-day trial. Actually free. The catch exists, but it's smaller than you'd expect. This article explains exactly where the money comes in, but first, here is why most small business owners are overlooking this tool.
+Here's what you need to know: Wave gives you free double-entry accounting, invoicing, and receipt scanning. Not a limited free tier. Not a 30-day trial. Actually free. The catch exists, but it's smaller than you'd expect. This article explains exactly where the money comes in, but first, here is why most small business owners are overlooking this tool.
 
 ## What You Actually Get for Free
 
@@ -57,7 +57,7 @@ Wave makes money on payment processing and payroll. Accept credit card payments 
 
 Payroll is the other paid feature. In 14 states offering "tax-service payroll" (Wave handles filings), it costs $40 a month plus $6 per active employee. In the rest, "self-service payroll" runs $20 monthly plus $6 per employee, but you're responsible for your own tax filings. Some owners can handle this. Others can't. If you're in a self-service state with two employees, you'll need to either spend time learning your state's payroll deposit requirements or hire a payroll service.
 
-One more thing: H&R Block bought Wave in 2019, then sold it to private equity firm Francisco Partners in 2023. That ownership shuffle made some people nervous, and I get it. The product has held up fine, but the transparency around future development dropped compared to when Wave was independent. It's not a dealbreaker, but you should know it happened.
+One more thing: H&R Block bought Wave in 2019, then sold it to private equity firm Francisco Partners in 2023. That ownership shuffle made some people nervous, and the concern is understandable. The product has held up fine, but the transparency around future development dropped compared to when Wave was independent. It's not a dealbreaker, but it's worth knowing it happened.
 
 ## How the Setup Actually Works
 
@@ -85,7 +85,7 @@ Also, if you need project tracking, time-based billing with detailed timesheets,
 
 ## Who This Is Actually For
 
-Wave genuinely works for freelancers, consultants, sole proprietors, and small LLCs with under $500,000 annual revenue and no employees or maybe one or two. It's also a reasonable starting point for a brand-new business that doesn't know what it needs yet. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) consistently emphasize that clean financial records from day one prevent most of the cash flow and tax problems that kill early-stage businesses, and Wave gets you there without a $30-50 monthly subscription eating into your early margins.
+Wave works for freelancers, consultants, sole proprietors, and small LLCs with under $500,000 annual revenue and no employees or maybe one or two. It's also a reasonable starting point for a brand-new business that doesn't know what it needs yet. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) consistently emphasize that clean financial records from day one prevent most of the cash flow and tax problems that kill early-stage businesses, and Wave gets you there without a $30-50 monthly subscription eating into your early margins.
 
 If you want to go deeper on setting up books from scratch, Mike Piper's [*Accounting Made Simple*](https://www.amazon.com/Accounting-Made-Simple-Mike-Piper/dp/0981454224?tag=contentportfo-20) (that's an affiliate link) costs about $12 and pairs nicely with Wave for owners who want to understand what they're recording and why.
 

@@ -16,13 +16,13 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 Most small business owners heard the headline: the One Big Beautiful Bill Act brought back 100% bonus depreciation. What they didn't hear was the fine print that could make a real difference in how much of that benefit they actually keep. The strategy here is more nuanced than the press coverage suggests, particularly after the IRS issued Notice 2026-11 in January.
 
-Let me back up for context. Before the OBBBA was signed on July 4, 2025, bonus depreciation was in a painful phase-down triggered by the Tax Cuts and Jobs Act. By 2024, the rate had already fallen to 60%. It was scheduled to drop further and disappear entirely by 2027. The OBBBA reversed all of that permanently, restoring 100% bonus depreciation for qualified property acquired after January 19, 2025. At the same time, the law doubled the Section 179 expensing limit to $2.56 million for 2026, up from $1.22 million in 2024, with a phase-out threshold of $4.09 million. Both figures are now inflation-adjusted annually going forward.
+Some context helps here. Before the OBBBA was signed on July 4, 2025, bonus depreciation was in a painful phase-down triggered by the Tax Cuts and Jobs Act. By 2024, the rate had already fallen to 60%. It was scheduled to drop further and disappear entirely by 2027. The OBBBA reversed all of that permanently, restoring 100% bonus depreciation for qualified property acquired after January 19, 2025. At the same time, the law doubled the Section 179 expensing limit to $2.56 million for 2026, up from $1.22 million in 2024, with a phase-out threshold of $4.09 million. Both figures are now inflation-adjusted annually going forward.
 
 Two big tools. Similar surface purpose. Very different mechanics. And the wrong sequencing can cost you money.
 
 ## The Core Difference Most Owners Miss
 
-Here's where I want to slow down, because this is the part that gets glossed over in most summaries.
+This is the part that gets glossed over in most summaries, so it deserves a closer look.
 
 Section 179 and bonus depreciation both let you deduct the cost of equipment or other qualifying property immediately, rather than depreciating it over years. But they operate under different rules, and those rules matter depending on your situation.
 
@@ -73,11 +73,11 @@ Section 179 has its own state conformity issues, but they vary differently and s
 
 ## The R&D Deadline You Might Be About to Miss
 
-This is a separate provision, but it connects to the same law and I'd be doing you a disservice not to flag it. The OBBBA created a retroactive R&D election window that lets eligible small businesses claim refunds on 2022 through 2024 returns. The deadline for making that election is July 4, 2026. If this applies to you and you haven't acted, you have very little time.
+This is a separate provision, but it connects to the same law and is worth flagging. The OBBBA created a retroactive R&D election window that lets eligible small businesses claim refunds on 2022 through 2024 returns. The deadline for making that election is July 4, 2026. For businesses this applies to that haven't acted, there is very little time.
 
 RSM US detailed how IRS interim guidance under Notice 2026-11 is still pending final regulations, which adds some uncertainty to planning. The proposed regs aren't out yet, and that matters for edge cases, particularly around acquisition date rules and which assets qualify under the new permanent regime. If you're dealing with anything unusual, a property lease-to-own situation, a mid-year acquisition, or foreign-manufactured equipment, you want a CPA who's read the notice, not just the headlines.
 
-The honest bottom line is this: the OBBBA genuinely expanded what small business owners can do with depreciation, and the expanded Section 179 limits and restored bonus depreciation together are a real opportunity. But the opportunity is not one-size-fits-all. Your income level, your state, your growth trajectory, and your NOL position all change the answer. Get into the specifics with a qualified tax advisor before you place property in service and assume the deduction is locked in the way you think it is.
+The bottom line is this: the OBBBA expanded what small business owners can do with depreciation, and the expanded Section 179 limits and restored bonus depreciation together are a real opportunity. But the opportunity is not one-size-fits-all. Your income level, your state, your growth trajectory, and your NOL position all change the answer. Get into the specifics with a qualified tax advisor before you place property in service and assume the deduction is locked in the way you think it is.
 
 ## Sources
 

@@ -59,7 +59,7 @@ On disbursements, most startups undershoot. Founders often overlook annual subsc
 
 ## Assumptions Are Everything
 
-The numbers in your startup forecast are almost fictional. I don't mean that as an insult. It's just accurate. You don't know your conversion rate yet. You don't know your average contract value. You don't know how long deals actually take to close.
+The numbers in your startup forecast are almost fictional. That is not meant as an insult. It's just accurate. You don't know your conversion rate yet. You don't know your average contract value. You don't know how long deals actually take to close.
 
 What you do know is your assumptions. Write them down. Everywhere.
 

@@ -30,7 +30,7 @@ Most articles about HSAs for self-employed people spend three paragraphs explain
 
 So let's get into it.
 
-The short version: an HSA is one of the few genuinely triple-tax-advantaged accounts the U.S. tax code offers. Contributions go in pre-tax, growth is tax-free, and qualified withdrawals are tax-free. For a self-employed person paying both sides of payroll tax and likely no employer benefits, this matters more than it does for a W-2 employee.
+The short version: an HSA is one of the few triple-tax-advantaged accounts the U.S. tax code offers. Contributions go in pre-tax, growth is tax-free, and qualified withdrawals are tax-free. For a self-employed person paying both sides of payroll tax and likely no employer benefits, this matters more than it does for a W-2 employee.
 
 ## First, You Have to Actually Qualify
 

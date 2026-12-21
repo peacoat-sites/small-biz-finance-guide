@@ -51,7 +51,7 @@ Before buying, read the contract's resolution terms closely. Check the exact tri
 
 This is the part owners shouldn't skim. The Yahoo Finance report notes that state actions against Kalshi are mounting. New York's attorney general is seeking $3.6 billion from the company. In Utah, the attorney general moved to dismiss 14 criminal charges against Kalshi, though the dismissal was requested without prejudice, which means charges could be refiled later.
 
-Those facts don't tell us how the cases end. They do tell us the platform's legal footing in some states is contested. For a business, the practical questions are narrow: Could trading be restricted in your state? What happens to open positions or deposited funds if access changes? Does the platform's terms address that? I can't answer those for you, and the source doesn't either. A lawyer or accountant who knows your situation can.
+Those facts don't tell us how the cases end. They do tell us the platform's legal footing in some states is contested. For a business, the practical questions are narrow: Could trading be restricted in your state? What happens to open positions or deposited funds if access changes? Does the platform's terms address that? Those questions can't be answered here, and the source doesn't answer them either. A lawyer or accountant who knows your situation can.
 
 Also keep in mind the platform's main business, because most of the trading on Kalshi is in sports. Business hedging is a small slice of a platform built mostly around something else. Liquidity matters: thinly traded contracts can be hard to exit or price fairly.
 

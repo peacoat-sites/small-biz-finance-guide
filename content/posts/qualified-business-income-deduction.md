@@ -18,14 +18,14 @@ faqs:
  - q: "What if I have a loss? Does that affect the deduction?"
    a: "A net loss from a qualified business reduces your QBI. If the loss brings your total QBI negative, you don't get a deduction that year, and the negative QBI carries forward to reduce your deduction in future years. It's called a carryforward, and it matters for businesses with cyclical income."
  - q: "Should I restructure my business to maximize the QBI deduction?"
-   a: "Possibly, but not without running the full math first. Converting to an S corp solely to capture W-2 wage benefits for the QBI calculation can backfire if the payroll tax costs outweigh the income tax savings. The break-even point varies depending on your income, your state, your health insurance situation, and a dozen other factors. This one genuinely requires a CPA who knows your numbers, not a general rule of thumb."
+   a: "Possibly, but not without running the full math first. Converting to an S corp solely to capture W-2 wage benefits for the QBI calculation can backfire if the payroll tax costs outweigh the income tax savings. The break-even point varies depending on your income, your state, your health insurance situation, and a dozen other factors. This one requires a CPA who knows your numbers, not a general rule of thumb."
 author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Most tax advice about the qualified business income deduction starts in the middle. It assumes you already know what it is, skips right past the part where 20% of your income might just disappear from your taxable base, and then spends three paragraphs hedging about whether you qualify. Let me back up.
+Most tax advice about the qualified business income deduction starts in the middle. It assumes you already know what it is, skips right past the part where 20% of your income might just disappear from your taxable base, and then spends three paragraphs hedging about whether you qualify. A step back to the basics helps.
 
 The QBI deduction, created by the Tax Cuts and Jobs Act in 2017 and now permanent (Congress made the deduction permanent, so there is no expiration to worry about), lets eligible self-employed people and pass-through business owners deduct up to 20% of their qualified business income. Not a credit. A deduction. You're reducing the income that gets taxed, which means the actual dollar benefit depends on your marginal rate. If you're in the 22% bracket and you earn $100,000 in qualified business income, you could potentially deduct $20,000, saving roughly $4,400 in federal income tax.
 
@@ -74,7 +74,7 @@ If you're above the income thresholds and not an SSTB, apply the W-2 wage and pr
 
 Take the smaller number. That's your QBI deduction.
 
-It sounds like a lot of steps but it flows through IRS Form 8995 (the simpler version for most people under the threshold) or Form 8995-A (for higher-income filers and those with multiple businesses). Your tax software will walk you through it. For anyone with a more complex setup, though, doing it manually at least once helps you understand what's actually happening. Mike Piper's [*Taxes Made Simple*](https://www.amazon.com/Taxes-Made-Simple-Understand-Return/dp/0997061537?tag=contentportfo-20) is a genuinely useful plain-language resource if you want to go deeper without a law degree. *(As an Amazon Associate this site earns from qualifying purchases.)*
+It sounds like a lot of steps but it flows through IRS Form 8995 (the simpler version for most people under the threshold) or Form 8995-A (for higher-income filers and those with multiple businesses). Your tax software will walk you through it. For anyone with a more complex setup, though, doing it manually at least once helps you understand what's actually happening. Mike Piper's [*Taxes Made Simple*](https://www.amazon.com/Taxes-Made-Simple-Understand-Return/dp/0997061537?tag=contentportfo-20) is a useful plain-language resource if you want to go deeper without a law degree. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
 ## The Part Most Articles Skip: Planning Opportunities
 

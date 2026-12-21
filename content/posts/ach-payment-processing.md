@@ -40,7 +40,7 @@ It's also not a credit card transaction. No interchange fees, no card network, n
 
 The ACH network processes in batches, historically a few times per business day. Nacha has pushed same-day ACH processing aggressively, and as of this year, same-day ACH covers the vast majority of transactions under $1 million. But "same day" in ACH terms still means hours, not seconds. If you're expecting instant settlement, you'll be disappointed.
 
-ACH is genuinely underutilized by small businesses: most owners hear "two to three business day settlement" and tune out, but for recurring revenue, payroll, or B2B invoices over a few hundred dollars, it is almost always the right call on cost.
+ACH is underutilized by small businesses: most owners hear "two to three business day settlement" and tune out, but for recurring revenue, payroll, or B2B invoices over a few hundred dollars, it is almost always the right call on cost.
 
 Check out [ACH processing benchmarks and setup guides on SCORE](https://www.score.org/) to see how other small businesses in your industry are handling payment infrastructure.
 
@@ -81,7 +81,7 @@ Businesses that get into trouble with ACH are almost always the ones who set it 
 
 ## ACH for Payroll vs. ACH for Customer Payments: Two Different Animals
 
-I want to make this distinction clearly because people conflate them.
+This distinction is worth making clearly because people conflate them.
 
 Payroll ACH is your company pushing money out to employees' bank accounts. This is what payroll processors like Gusto, Rippling, ADP, and Paychex are doing under the hood when they run direct deposit. You're originating a credit to employees, and the liability mostly sits with your payroll processor. If you're running payroll manually through your bank, you need to understand funding cutoff times, because missing an ACH batch window by even a few hours means employees don't get paid on Friday.
 

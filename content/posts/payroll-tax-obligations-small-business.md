@@ -111,7 +111,7 @@ The IRS uses a multi-factor test to determine whether someone is really an emplo
 
 Misclassify an employee as a contractor and you can be held responsible for back payroll taxes, the employer's share of FICA, interest, and penalties. In some cases, willful misclassification carries criminal liability. This is one of the most common audit triggers for small businesses.
 
-If you're genuinely unsure about a worker's classification, the IRS Form SS-8 exists to request a formal determination. Before you make that call, talk to a CPA.
+If you're unsure about a worker's classification, the IRS Form SS-8 exists to request a formal determination. Before making that call, talk to a CPA.
 
 ---
 
@@ -130,7 +130,7 @@ For most small businesses with even one employee, a payroll service pays for its
 
 ---
 
-Payroll taxes are one of those areas where the cost of ignorance is genuinely higher than the cost of getting help. You don't need to become a tax expert. You need to understand the basic mechanics, build a system that keeps you compliant, and know when to call a professional. If you're just starting out, book an hour with a CPA before your first payroll runs. That one conversation is almost always worth more than any article you'll read, including this one.
+Payroll taxes are one of those areas where the cost of ignorance is higher than the cost of getting help. You don't need to become a tax expert. You need to understand the basic mechanics, build a system that keeps you compliant, and know when to call a professional. If you're just starting out, book an hour with a CPA before your first payroll runs. That one conversation is almost always worth more than any article you'll read, including this one.
 
 ---
 

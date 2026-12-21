@@ -58,7 +58,7 @@ For example, if a photography side business ran four consecutive loss years with
 
 This is the part most people underestimate. If you're in a cash-intensive business, you're in a higher-risk category full stop. Restaurants, car washes, nail salons, landscapers, contractors, food trucks. The IRS has industry-specific examination techniques for these sectors, and agents are trained to reconstruct income from indirect methods, like your bank deposits, cost of goods sold, or even your electricity usage, if they think your reported revenue is light.
 
-Consider a restaurant owner with genuinely tidy books, good POS records, and separate business and personal accounts. The audit came out clean. But it took five months and roughly $4,500 in CPA fees to get there. The trigger was that reported income was about 11% below the statistical median for similarly sized restaurants in the same zip code. That was enough.
+Consider a restaurant owner with tidy books, good POS records, and separate business and personal accounts. The audit came out clean. But it took five months and roughly $4,500 in CPA fees to get there. The trigger was that reported income was about 11% below the statistical median for similarly sized restaurants in the same zip code. That was enough.
 
 For example, if a restaurant with clean records reports income 11% below the local industry median, that variance alone can trigger a statistical review and a full IRS examination, resulting in months of professional fees even when no additional tax is ultimately assessed.
 

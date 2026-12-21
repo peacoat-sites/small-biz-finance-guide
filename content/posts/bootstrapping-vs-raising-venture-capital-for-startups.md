@@ -16,16 +16,16 @@ faqs:
  - q: "Can I raise venture capital if my business is already profitable?"
    a: "Yes, and you're actually in a stronger negotiating position than most founders. Investors are more interested in profitable businesses than they used to be. That said, if you're already profitable, the first question to ask yourself is whether you actually need outside capital, because the case for taking it gets harder when you've already solved the hardest part on your own."
  - q: "What's a realistic amount to raise for a first-time founder?"
-   a: "Pre-seed rounds today typically run between $250,000 and $1.5 million, depending heavily on your sector, location, and whether you have a working product. Seed rounds are usually $1 million to $4 million. These numbers move with market conditions, so treat them as rough guides rather than targets. I'd strongly recommend talking to a startup-experienced attorney before accepting any term sheet."
+   a: "Pre-seed rounds today typically run between $250,000 and $1.5 million, depending heavily on your sector, location, and whether you have a working product. Seed rounds are usually $1 million to $4 million. These numbers move with market conditions, so treat them as rough guides rather than targets. Talking to a startup-experienced attorney before accepting any term sheet is strongly recommended."
  - q: "Does bootstrapping mean I can never raise money later?"
-   a: "Not at all. Fundraises often go better after a founder has two or three years of organic growth to show. Coming to an investor with real revenue data and a proven model is genuinely advantageous, because the investor is pricing less risk. You're not closing a door by bootstrapping early."
+   a: "Not at all. Fundraises often go better after a founder has two or three years of organic growth to show. Coming to an investor with real revenue data and a proven model is advantageous, because the investor is pricing less risk. You're not closing a door by bootstrapping early."
  - q: "Should I talk to a CPA before deciding?"
    a: "Yes, actually, more than most founders expect to. The structure of how you take in investment, whether that's debt, equity, convertible notes, or SAFE agreements, has meaningful tax and legal implications. This is one area where spending $500 to $1,000 on a CPA and a startup attorney is easily worth it."
  - q: "What if I need money now but don't want to give up equity?"
    a: "Look at revenue-based financing, SBA loans, and business lines of credit before you consider equity. Revenue-based financing in particular has matured significantly and works well for businesses with predictable monthly revenue. You pay back a percentage of revenue until you've repaid a set amount. No equity lost, no board seats given up."
 lastmod: 2026-07-08
 ---
-Most people come to this question already leaning one way. Either they've watched too many TechCrunch headlines and think raising a seed round is what makes you a "real" startup, or they've heard some version of "control your destiny" so many times that bootstrapping feels like the only honorable path. Neither instinct is wrong, exactly. But both miss the actual question, which is: what does *your* business need, and what are you genuinely willing to trade?
+Most people come to this question already leaning one way. Either they've watched too many TechCrunch headlines and think raising a seed round is what makes you a "real" startup, or they've heard some version of "control your destiny" so many times that bootstrapping feels like the only honorable path. Neither instinct is wrong, exactly. But both miss the actual question, which is: what does *your* business need, and what are you willing to trade?
 
 Founders face this decision at every stage. Some are two weeks from launching. Some have already taken a meeting with a VC and are rattled by what they heard. The ones who make the best choice aren't necessarily the smartest people in the room. They understand the real tradeoffs before committing.
 
@@ -37,7 +37,7 @@ Bootstrapping means building on your own money, or your customers' money, or som
 
 Raising venture capital means accepting outside money in exchange for equity and, usually, some version of a seat at the table. You move faster (in theory). You can hire before you can afford to. But you've also made a deal: you're no longer just building a business. You're building toward an exit that justifies your investors' return. That is a fundamentally different goal than building a profitable company.
 
-Here's what most people gloss over. VC is not just expensive money. It's a business model change. The moment you take institutional capital, you're implicitly agreeing to swing for a very large outcome or fail trying. Most VCs need one portfolio company to return the whole fund. That's not a metaphor. It shapes every conversation you'll have with them about growth, burn rate, and timing. If you're building a business that could comfortably hit $5 million in annual revenue and run for 30 years, a VC firm is genuinely not interested. That's not an insult. It's just incompatible incentives.
+Here's what most people gloss over. VC is not just expensive money. It's a business model change. The moment you take institutional capital, you're implicitly agreeing to swing for a very large outcome or fail trying. Most VCs need one portfolio company to return the whole fund. That's not a metaphor. It shapes every conversation you'll have with them about growth, burn rate, and timing. If you're building a business that could comfortably hit $5 million in annual revenue and run for 30 years, a VC firm is not interested. That's not an insult. It's just incompatible incentives.
 
 ## The honest case for bootstrapping
 
@@ -53,11 +53,11 @@ The [U.S. Small Business Administration](https://www.sba.gov/) has solid resourc
 
 ## The honest case for venture capital
 
-VC makes sense in specific circumstances, and I want to be precise about what they are.
+VC makes sense in specific circumstances, and it helps to be precise about what they are.
 
 Your market has to be large enough to support a company that could plausibly be worth hundreds of millions of dollars. The timing has to matter, meaning a well-capitalized competitor could lock up the market if you don't move fast. Your business model has to be one where upfront capital actually creates compounding advantage, not just faster spending.
 
-Network effects. Proprietary technology with a long development runway. Physical infrastructure. Regulatory arbitrage windows. These are the situations where outside capital is genuinely strategic.
+Network effects. Proprietary technology with a long development runway. Physical infrastructure. Regulatory arbitrage windows. These are the situations where outside capital is strategic.
 
 And sometimes, it's about the network that comes with the money. The right early investor can open doors that take years to open on your own. That's real value. But it only holds if you're actually in a space where those relationships accelerate the thing you're building.
 

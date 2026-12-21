@@ -23,14 +23,12 @@ faqs:
   - q: "What's a 'reasonable salary' if I elect S-corp status?"
     a: "There's no IRS-published number, and that's intentional, it's supposed to reflect what you'd pay a third party to do the same work in your industry and location. Resources like the Bureau of Labor Statistics Occupational Employment Statistics, industry salary surveys, or a conversation with your CPA are the most defensible starting points. Setting your salary at $25,000 when you're running a $400,000 revenue business is the kind of thing that gets flagged."
   - q: "Do I need a separate business bank account to pay myself from an LLC?"
-    a: "You don't legally need one in most states, but operating without one is genuinely risky. Mixing personal and business funds, 'commingling' is the legal term, is one of the main ways the liability protection of an LLC gets pierced in court. A separate account also makes bookkeeping infinitely cleaner and makes it possible to actually document owner's draws. Open one. It takes 20 minutes and usually costs nothing at an online bank like Relay or Mercury."
+    a: "You don't legally need one in most states, but operating without one is risky. Mixing personal and business funds, 'commingling' is the legal term, is one of the main ways the liability protection of an LLC gets pierced in court. A separate account also makes bookkeeping infinitely cleaner and makes it possible to actually document owner's draws. Opening one is advisable. It takes 20 minutes and usually costs nothing at an online bank like Relay or Mercury."
 ---
 
 Many LLC owners have been running their business for six, eight, sometimes twelve months before anyone sits them down and actually explains this. They've been doing whatever felt reasonable, transferring money when the account looked healthy, paying themselves "when there's enough," keeping their fingers crossed that it all washes out at tax time. It doesn't, and the IRS notice that arrives later is never fun.
 
 Here's what nobody tells you clearly at the start: how you pay yourself from an LLC depends almost entirely on how that LLC is taxed. Not how it's structured legally. How it's taxed. And you might not even know which category you're in.
-
-Let me fix that.
 
 ## How Your LLC Is Taxed Changes Everything
 
@@ -46,7 +44,7 @@ If you've never filed Form 2553 and nobody's mentioned it to you, you're probabl
 
 ## Owner's Draws: The Default Path
 
-For most single-member and multi-member LLCs, the mechanics of paying yourself are genuinely simple, almost anticlimactically so. You transfer money from your business bank account to your personal bank account. That's it. No payroll software. No withholding. No forms filed in the moment.
+For most single-member and multi-member LLCs, the mechanics of paying yourself are simple, almost anticlimactically so. You transfer money from your business bank account to your personal bank account. That's it. No payroll software. No withholding. No forms filed in the moment.
 
 What you do need to do is keep records. Every draw should be documented: date, amount, and a note that it's an owner's draw. In QuickBooks, you'd categorize it under "Owner's Draw" or "Owner's Equity." In a spreadsheet, you'd log it manually. Either way, your bookkeeper or CPA needs to be able to look at that transaction and know it wasn't a business expense, because if you accidentally code it as an expense, you've just understated your taxable income, which is a problem.
 
@@ -56,7 +54,7 @@ Best practice is to create a dedicated "Owner's Draw" equity account on day one 
 
 ## The S-Corp Payroll Path
 
-If your LLC has elected S-corp status, you're in a different situation. And if you're running a profitable LLC, let's say net income above $50,000 to $60,000 a year, it's probably worth looking at this election seriously. The self-employment tax savings can be substantial, though I'd be cautious about anyone giving you a specific dollar figure without knowing your full situation.
+If your LLC has elected S-corp status, you're in a different situation. And if you're running a profitable LLC, for example one with net income above $50,000 to $60,000 a year, it's probably worth looking at this election seriously. The self-employment tax savings can be substantial, though caution is warranted with anyone giving a specific dollar figure without knowing your full situation.
 
 Here's the basic structure: as an S-corp, you pay yourself a W-2 salary first. That salary must be "reasonable" for the work you're doing, the IRS has audited S-corps specifically because owners were setting artificially low salaries to minimize payroll taxes. Don't play games here. Research what someone in your role, your industry, your geography would realistically earn. Then pay yourself that. Whatever profit remains after your salary, operating expenses, and taxes can come out as a shareholder distribution, which is not subject to self-employment tax.
 
@@ -73,7 +71,7 @@ Running S-corp payroll requires actual payroll software or a payroll service: Gu
 | LLC taxed as S-corp | W-2 salary + distributions | Yes | On W-2 salary only | Medium-High |
 | LLC taxed as C-corp | W-2 salary + dividends | Yes | On W-2 salary only | High |
 
-The C-corp column is included for completeness, but honestly, very few small LLCs elect C-corp status, it usually only makes sense if you're raising venture capital or have specific reasons to retain earnings at the corporate level. If someone's pushing you toward a C-corp for a typical small business, I'd ask a lot of questions.
+The C-corp column is included for completeness, but very few small LLCs elect C-corp status. It usually only makes sense when raising venture capital or when there are specific reasons to retain earnings at the corporate level. If someone is pushing a typical small business toward a C-corp, it is worth asking a lot of questions.
 
 ## The Tax Side You Can't Ignore
 

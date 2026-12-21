@@ -47,7 +47,7 @@ Start with people who've already bought. If you have customers, talk to them. No
 
 If you're pre-revenue, you'll need to work from interviews with people who match your target market, public reviews of competitors (Amazon reviews, G2 reviews, and Reddit threads are all underrated), and any available industry data. The [U.S. Small Business Administration](https://www.sba.gov/) publishes market research guides under its "Starting a Business" resources that point you toward census data, industry reports, and local demographic tools.
 
-Here's the frame I'd suggest working through for each persona:
+Here's a frame that can be worked through for each persona:
 
 1. **Who they are** (role, company size, context, day-to-day responsibilities)
 2. **What they're trying to get done** (the "job" they're hiring your product to do, in their own words)

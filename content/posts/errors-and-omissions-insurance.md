@@ -18,7 +18,7 @@ faqs:
  - q: "Is errors and omissions insurance required by law?"
    a: "Not usually, though some licensed professions (attorneys, certain financial advisors, healthcare providers) are required to carry it by their licensing body or state regulation. More commonly, clients and contracts require it. You may not legally have to have it, but a Fortune 500 client probably won't sign with you without proof of coverage."
  - q: "What's a 'claims-made' policy and why does it matter?"
-   a: "A claims-made policy covers claims filed while the policy is active, regardless of when the work was done. If you let coverage lapse and a claim comes in later, you're not covered. This is why maintaining continuous coverage, and verifying your retroactive date when you switch carriers, is genuinely important, not fine-print stuff."
+   a: "A claims-made policy covers claims filed while the policy is active, regardless of when the work was done. If you let coverage lapse and a claim comes in later, you're not covered. This is why maintaining continuous coverage, and verifying your retroactive date when you switch carriers, is important, not fine-print stuff."
  - q: "How much E&O coverage do I actually need?"
    a: "Match your limit to your largest realistic contract exposure, not your average project. If your biggest client relationship represents $2 million in potential liability if something goes wrong, a $500K policy isn't doing much work for you. A common starting point for small service businesses is $1 million per-occurrence / $2 million aggregate, but your broker should stress-test that against your actual client contracts."
  - q: "Can a client sue me even if I didn't do anything wrong?"
@@ -30,7 +30,7 @@ Many service businesses buy E&O insurance only after something bad happens. A cl
 
 Errors and omissions insurance, sometimes called professional liability insurance depending on who you're talking to, is the coverage that protects you when a client says your work, your advice, or your service caused them financial harm. Not physical harm (that's general liability's job). Financial harm. The stuff that comes with invoices and depositions attached.
 
-If you're reading this, you might be wondering whether you actually need it, how much it costs, or whether your [general liability policy](/how-much-does-general-liability-insurance-cost-for-small-business/) already covers this. Those are exactly the right questions. Let me work through them.
+If you're reading this, you might be wondering whether you actually need it, how much it costs, or whether your [general liability policy](/how-much-does-general-liability-insurance-cost-for-small-business/) already covers this. Those are exactly the right questions. The sections below work through them.
 
 ---
 
@@ -42,7 +42,7 @@ E&O policies typically cover:
 
 - Legal defense costs
 - Settlements and judgments up to your policy limit
-- Claims arising from services you performed in the past (with "prior acts" coverage, which I'll get to)
+- Claims arising from services you performed in the past (with "prior acts" coverage, covered below)
 - Mistakes, oversights, and failures to deliver what was promised
 
 What they don't cover tends to trip people up. Intentional misconduct is out. Bodily injury is out. Claims arising from services you haven't disclosed to your insurer are usually out. Most E&O policies are written on a "claims-made" basis, meaning the policy in force at the time the claim is *filed* is what pays, not the policy you had when you did the work. If you let coverage lapse between policies, you can have a gap that leaves you completely exposed for past work.
@@ -84,7 +84,7 @@ Five things that move your premium the most:
 4. **Policy limits.** A $1 million per-claim / $2 million aggregate limit costs more than $500K / $1M.
 5. **Deductible.** Higher deductibles lower premiums. Choose a deductible you could pay out of cash reserves without a crisis. For example, if a $5,000 deductible would force you onto a credit card, a $2,500 deductible is the safer choice even though the premium is higher.
 
-You might be wondering if you can self-insure by just having savings. Some very low-exposure businesses can, but I'd be careful with that logic. One determined client with a savvy attorney can wipe out years of premium savings in legal fees alone.
+You might be wondering if you can self-insure by just having savings. Some very low-exposure businesses can, but caution is warranted with that logic. One determined client with a savvy attorney can wipe out years of premium savings in legal fees alone.
 
 ---
 
