@@ -1,9 +1,9 @@
 ---
 title: "Do I Need QuickBooks for My Small Business Finances?"
 date: 2026-07-13T22:37:02.930138+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Most small businesses benefit from QuickBooks Online, and the right plan depends on whether you sell inventory. See plan fits, setup steps and mistakes."
+description: "QuickBooks Online suits most small businesses. Service firms fit Simple Start or Essentials; product sellers need Plus. See startup setup steps."
 image: "/img/heroes/8297351.jpg"
 categories: ["Accounting"]
 tags: ["accounting software", "bookkeeping", "invoicing"]
@@ -24,6 +24,8 @@ faqs:
     a: "No. It organizes your financial data in a way that makes preparing taxes easier, but it does not file anything. QuickBooks Self-Employed has a TurboTax integration, but for a business with any complexity, you still want a CPA reviewing and filing."
   - q: "What happens to my data if I cancel QuickBooks?"
     a: "You can export your data as a file before canceling, but access to the live software ends. Intuit gives you a read-only period of about one year for Online accounts after cancellation. Don't assume your data is portable forever; export it before you close the account."
+  - q: "What is the best QuickBooks plan for a startup?"
+    a: "It depends on whether the startup sells physical products. Service startups usually do well on Simple Start (about $35 a month) or Essentials (about $65), while product sellers with real volume should begin on Plus (about $99) for inventory tracking."
 ---
 
 **QuickBooks Online suits most small businesses, and the right plan depends mainly on whether the business sells physical products.** Service businesses under $1 million in revenue generally fit Simple Start (about $35 a month) or Essentials (about $65). Product sellers with real volume should start at Plus (about $99), which includes inventory tracking.
@@ -48,6 +50,19 @@ Intuit almost always runs a promotion (currently 50% off for the first three mon
 Most service-based businesses with under $1 million in revenue belong on Simple Start or Essentials. The features collecting dust in Plus are inventory tracking and project profitability, neither of which matters if you're a landscaper who doesn't resell products. A service business without product resale doesn't need these tools.
 
 If you sell physical goods with any real volume, skip Essentials entirely and go straight to Plus. Tracking inventory in Essentials is like trying to navigate without a map: technically possible, practically painful.
+
+## How to set up QuickBooks for a new business
+
+A startup should pick the plan first, open a dedicated business bank account, and then build the books in a fixed order. Doing the steps in this sequence keeps the data clean from the first transaction.
+
+1. **Choose the plan.** Service businesses with under $1 million in revenue generally fit Simple Start (about $35 a month) or Essentials (about $65). Businesses selling physical products with real volume should start at Plus (about $99), which includes inventory tracking.
+2. **Open a business checking account.** Do this before connecting anything, so personal and business expenses never mix in the bank feed.
+3. **Trim the chart of accounts.** Delete the default accounts that are not needed, add ones that fit the business, and turn on account numbers under Settings > Chart of Accounts before adding transactions.
+4. **Build bank rules in the first week.** Rules such as "any transaction from Comcast goes to Utilities" auto-categorize most of the books by month two.
+5. **Automate recurring items.** Rent, subscriptions, retainers and loan payments belong in recurring transactions.
+6. **Reconcile monthly.** Match QuickBooks to the bank statement and record invoice payments inside QuickBooks, not around it.
+
+Tax treatment of specific expenses is a question for a CPA.
 
 ## Setting Up Your Chart of Accounts (Don't Botch This Part)
 
