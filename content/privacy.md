@@ -5,7 +5,7 @@ layout: "page"
 lastmod: 2026-07-15
 ---
 
-**Effective date: March 1, 2026 · Last updated: July 15, 2026**
+**Effective date: March 1, 2026 · Last updated: December 22, 2026**
 
 Small Biz Finance Guide ("we," "us," or "our") operates smallbizfinanceguide.com (the "Site"). This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.
 
@@ -42,34 +42,28 @@ We use Google Analytics to understand site traffic. IP anonymization is enabled.
 
 ## 4. Google AdSense and DoubleClick
 
-We use Google AdSense to display advertisements. Google and its partners use cookies, including the DoubleClick (IDE) cookie, to serve ads based on your visits to this Site and other sites (interest-based advertising).
+We use Google AdSense to display ads. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this Site or other websites. Google's advertising cookies, including the DoubleClick (IDE) cookie, let Google and its partners show you ads based on those visits.
 
 To opt out of personalized advertising:
-- Visit [Google Ad Settings](https://www.google.com/settings/ads)
+- Visit [Google Ads Settings](https://www.google.com/settings/ads)
 - Visit [www.aboutads.info/choices](http://www.aboutads.info/choices/) (DAA opt-out)
 - Visit [www.networkadvertising.org/choices](http://www.networkadvertising.org/choices/) (NAI opt-out)
 
 ---
 
-## 5. Amazon Associates
-
-This Site participates in the Amazon Services LLC Associates Program. When you click Amazon affiliate links and make purchases, Amazon sets cookies to track referrals. We earn a small commission at no additional cost to you. See [Amazon's Privacy Notice](https://www.amazon.com/privacy/) for details.
-
----
-
-## 6. How We Use Your Information
+## 5. How We Use Your Information
 
 We use collected information to operate and improve the Site, respond to inquiries, analyze usage trends, and display relevant advertising. We do **not** sell your personal information to third parties.
 
 ---
 
-## 7. Data Retention
+## 6. Data Retention
 
 We retain any personal information you provide only as long as necessary to fulfill the purpose for which it was provided, unless a longer retention period is required by law.
 
 ---
 
-## 8. Your Rights
+## 7. Your Rights
 
 **GDPR (European residents):** You have the right to access, rectify, erase, or restrict processing of your personal data. Contact us at privacy@smallbizfinanceguide.com to exercise these rights.
 
@@ -81,13 +75,13 @@ We retain any personal information you provide only as long as necessary to fulf
 
 If you are a California resident, the California Consumer Privacy Act (CCPA/CPRA) gives you the right to request access to or deletion of the personal information we hold about you, and to opt out of the sale or sharing of personal information. We do not sell personal information. If you are in the European Economic Area or the United Kingdom, the GDPR gives you rights of access, rectification, erasure, portability, and objection to processing. To exercise any of these rights, contact us using the details below.
 
-## 9. Changes to This Policy
+## 8. Changes to This Policy
 
 We may update this Privacy Policy periodically. The effective date at the top of this page will reflect the most recent revision. Continued use of the Site constitutes acceptance of any updated policy.
 
 ---
 
-## 10. Contact
+## 9. Contact
 
 Questions about this Privacy Policy? Contact us at:
 
