@@ -35,7 +35,7 @@ The exception is a set of expenses with stricter rules, and that's where people 
 
 The IRS standard, laid out in Publication 583 (Starting a Business and Keeping Records) and Publication 463 (Travel, Gift, and Car Expenses), is that you keep records that support the income, deductions, and credits on your return. It doesn't say "receipts." It says "adequate records or sufficient evidence."
 
-For most ordinary business expenses, that means being able to show four things: what you spent, when, who you paid, and why it was business-related. A [credit card](/small-business-credit-card-guide/) statement covers the first three. You supply the fourth.
+For most ordinary business expenses, that means being able to show four things: what you spent, when, who you paid, and why it was business-related. A [credit card](/can-i-get-a-business-loan-with-bad-credit/) statement covers the first three. You supply the fourth.
 
 Think of it as a hierarchy. Receipts and invoices are strongest. Statements are next. Your own written notes, made close to the time, come after that. Reconstructed memory a year later is weakest, and it's the one an auditor trusts least.
 

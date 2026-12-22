@@ -61,14 +61,6 @@ Here's something that rarely gets taught: never use "miscellaneous" or "other" a
 
 ## Cash vs. Accrual Accounting: Choosing the Right Method
 
-| Scenario | Cash Basis | Accrual Basis |
-|---|---|---|
-| You invoice a client $5,000 in December, they pay in January | Revenue recorded in January | Revenue recorded in December |
-| You receive a $2,000 supply bill in November, pay in December | Expense recorded in December | Expense recorded in November |
-| Year-end picture | Shows actual cash position | Shows true earnings/obligations |
-| Complexity | Lower | Higher |
-| Best for | Service businesses, sole props | Inventory-based, growing companies |
-
 This is a decision that affects how your entire financial picture looks, and most small business owners pick a method without understanding what they're actually choosing.
 
 **Cash basis accounting** records revenue when you receive the money and expenses when you pay them. It's simpler, more intuitive, and works well for businesses with straightforward cash flow. A freelancer who gets paid immediately after completing work is a natural fit for cash basis.

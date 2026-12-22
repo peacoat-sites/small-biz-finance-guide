@@ -29,7 +29,7 @@ faqs:
 
 Most coverage of revolving credit facilities makes them sound like a sophisticated instrument reserved for mid-market companies with a CFO and a syndicated bank group. That framing is wrong, and it leaves a lot of small business owners either ignoring a tool that would actually help them, or misusing one because nobody explained the mechanics honestly.
 
-Here's what a revolving credit facility actually is: a pre-approved credit limit you can draw from, repay, and draw from again, repeatedly, over the life of the agreement. Think of it like a [business credit card](/business-credit-card-vs-personal-credit-card-for-llc/) with a much larger limit, lower interest rates, and actual underwriting behind it. You're not taking a lump-sum loan. You're accessing a pool of capital as you need it, paying interest only on what you've drawn, and restoring your available balance as you pay it back.
+Here's what a revolving credit facility actually is: a pre-approved credit limit you can draw from, repay, and draw from again, repeatedly, over the life of the agreement. Think of it like a [business credit card](/business-credit-building-tips/) with a much larger limit, lower interest rates, and actual underwriting behind it. You're not taking a lump-sum loan. You're accessing a pool of capital as you need it, paying interest only on what you've drawn, and restoring your available balance as you pay it back.
 
 That last part is where the "revolving" comes in, and it's the feature that makes this instrument genuinely different from a term loan.
 

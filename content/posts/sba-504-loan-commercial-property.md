@@ -67,15 +67,6 @@ Expect 60 to 90 days minimum, sometimes longer. Conventional loans move faster. 
 
 ## 504 vs. SBA 7(a) for Real Estate: A Direct Comparison
 
-| Feature | SBA 504 | SBA 7(a) |
-|---|---|---|
-| Primary use | Fixed assets (real estate, equipment) | Broader: working capital, real estate, acquisition |
-| Loan maximum | $5.5 million (CDC portion) | $5 million total |
-| Down payment | As low as 10% | Typically 10-20% |
-| Rate structure | Fixed (CDC portion) | Fixed or variable |
-| Use for working capital | No | Yes |
-| Processing complexity | Higher | Moderate |
-
 People constantly ask whether a 504 or a 7(a) loan works better for commercial property. Here's the breakdown:
 
 | Feature | SBA 504 | SBA 7(a) |

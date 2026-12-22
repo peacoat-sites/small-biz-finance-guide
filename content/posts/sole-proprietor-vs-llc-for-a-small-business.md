@@ -43,7 +43,7 @@ Start with the basics. A sole proprietorship is automatic. You start selling ser
 
 An LLC (Limited Liability Company) is a separate legal entity you create by filing Articles of Organization with your state. As of July 2026, filing fees range from $50 in Kentucky to $500 in Massachusetts, with most states landing somewhere between $50 and $200. Some states also charge annual fees or franchise taxes, California, infamously, charges an $800 annual minimum franchise tax no matter what your LLC earns.
 
-What surprises many business owners is how *similar* the tax treatment actually is by default. Unless you elect otherwise, a single-member LLC is taxed exactly like a sole proprietorship: everything flows to your Schedule C. Same forms, same self-[employment tax](/schedule-se-self-employment-tax/) rate (15.3% on your net earnings up to the Social Security wage base, currently $168,600 for 2026, then 2.9% above that). The protection is real. The default tax difference is not.
+What surprises many business owners is how *similar* the tax treatment actually is by default. Unless you elect otherwise, a single-member LLC is taxed exactly like a sole proprietorship: everything flows to your Schedule C. Same forms, same self-[employment tax](/why-do-i-owe-taxes-this-year/) rate (15.3% on your net earnings up to the Social Security wage base, currently $168,600 for 2026, then 2.9% above that). The protection is real. The default tax difference is not.
 
 ## Liability: What "Protection" Actually Means in Practice
 

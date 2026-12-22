@@ -87,12 +87,6 @@ The cleanest approach is to open a dedicated personal account for HELOC draws, t
 
 ---
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
----
-
 ## Sources and References
 
 This guide draws on federal small-business and financial authorities:

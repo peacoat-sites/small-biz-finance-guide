@@ -96,6 +96,8 @@ Customer support is also inconsistent. Support quality can vary, especially duri
 
 Scenario: A restaurant owner with 23 employees and tip reporting requirements tried Gusto Plus → found that tip allocation for IRS Form 8027 required a workaround → ultimately switched to a hospitality-specific payroll provider. Gusto isn't built for every industry vertical.
 
+For most small businesses with under 50 employees, Gusto is as good as payroll software gets at this price point. It won't solve every problem, it won't replace a good bookkeeper, and you should absolutely run any major decisions by your CPA. But if you want payroll taxes handled correctly, a self-service portal your employees will actually use, and benefits administration that doesn't require a HR department to manage, Gusto is a very reasonable place to land.
+
 ## Sources
 
 - [Gusto Pricing Page](https://gusto.com/product/payroll): Current plan structure and per-person fees, verified July 2026
@@ -105,8 +107,6 @@ Scenario: A restaurant owner with 23 employees and tip reporting requirements tr
 - [SECURE 2.0 Act Summary, IRS](https://www.irs.gov/retirement-plans/secure-20-act): Tax credits for small business retirement plan setup
 
 ---
-
-For most small businesses with under 50 employees, Gusto is as good as payroll software gets at this price point. It won't solve every problem, it won't replace a good bookkeeper, and you should absolutely run any major decisions by your CPA. But if you want payroll taxes handled correctly, a self-service portal your employees will actually use, and benefits administration that doesn't require a HR department to manage, Gusto is a very reasonable place to land. 
 
 *Photo: [Vlad Bagacian](https://www.pexels.com/@vladbagacian) via Pexels*
 

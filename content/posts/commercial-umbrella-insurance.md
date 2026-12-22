@@ -87,12 +87,6 @@ If you want to go deeper on commercial insurance structuring before your broker 
 
 ---
 
-## Sources
-
-- [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk)
-
----
-
 ## Sources and References
 
 This guide draws on federal small-business and financial authorities:

@@ -51,7 +51,7 @@ I'll be direct here: RBF is a solid tool for a specific type of business. It's n
 
 The ideal candidate is a company with consistent monthly revenue, ideally recurring or subscription-based, that needs capital to accelerate growth rather than survive a crisis. SaaS companies, e-commerce brands with predictable repeat purchase rates, digital agencies with retainer revenue: these are the businesses where RBF shines. A three-year-old SaaS platform doing $85,000 in monthly recurring revenue (MRR) that wants $300,000 to hire two engineers is a textbook use case.
 
-Where it tends to go sideways is with seasonal businesses or any company using the capital to plug a [cash flow](/how-to-improve-cash-flow-in-a-small-business/) hole rather than fund growth. For example, a restaurant group that takes an RBF advance to cover payroll during a slow stretch faces real risk. If revenue is lumpy and the remittance percentage stays fixed, during dead months even the "flexible" payment can be brutal. Businesses in that situation may make it work, but it can be close. RBF assumes revenue keeps flowing. If yours doesn't, the flexibility disappears fast.
+Where it tends to go sideways is with seasonal businesses or any company using the capital to plug a [cash flow](/what-does-a-negative-cash-flow-mean/) hole rather than fund growth. For example, a restaurant group that takes an RBF advance to cover payroll during a slow stretch faces real risk. If revenue is lumpy and the remittance percentage stays fixed, during dead months even the "flexible" payment can be brutal. Businesses in that situation may make it work, but it can be close. RBF assumes revenue keeps flowing. If yours doesn't, the flexibility disappears fast.
 
 The other business type to approach with caution: companies that are growing so fast that they'll accidentally pay the advance off in five months. You'll end up with an effective APR in the 80s, and there are almost certainly cheaper options for a business in hypergrowth.
 
@@ -100,6 +100,8 @@ Most RBF agreements have a floor. If your revenue falls below a certain threshol
 
 RBF is not a trap. The "your payments flex with your revenue" pitch is accurate under normal conditions and may not hold under stress conditions. Know the difference before you sign.
 
+One last thing worth saying: RBF is a legitimate, useful financing tool that the small business world has underused for years, partly because the marketing around it has been either confusing or oversold. It's not cheap capital. It's fast, flexible capital with a real cost. If that cost makes sense for your growth plan, it can be a great fit. If it doesn't, there are better options. A good CPA (and I'd always recommend consulting one before taking on any significant financing) can help you model the real cost against your specific margins and growth trajectory before you commit.
+
 ## Sources
 
 - [Biz2Credit Small Business Credit Survey (2025)](https://www.biz2credit.com): Annual survey tracking small business loan approval rates and awareness of funding options across U.S. markets.
@@ -109,8 +111,6 @@ RBF is not a trap. The "your payments flex with your revenue" pitch is accurate 
 - Lighter Capital (2024 State of Revenue-Based Financing Report): Industry data on RBF deal volume, factor rate ranges, and sector concentration by revenue type.
 
 ---
-
-One last thing worth saying: RBF is a legitimate, useful financing tool that the small business world has underused for years, partly because the marketing around it has been either confusing or oversold. It's not cheap capital. It's fast, flexible capital with a real cost. If that cost makes sense for your growth plan, it can be a great fit. If it doesn't, there are better options. A good CPA (and I'd always recommend consulting one before taking on any significant financing) can help you model the real cost against your specific margins and growth trajectory before you commit.
 
 *Photo: [Bia Limova](https://www.pexels.com/@bia-limova-1908542654) via Pexels*
 

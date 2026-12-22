@@ -62,15 +62,21 @@
     <hr class="bec-divider">
 
     <!-- Section B: SE Tax -->
-    <p class="bec-section-title">Section B — Self-Employment Tax Estimator</p>
+    <p class="bec-section-title">Section B: Self-Employment Tax Estimator</p>
     <div class="bec-grid">
       <label>Annual Net Profit ($)
         <input type="number" id="se-profit" value="75000" min="0" step="1000" oninput="seCalc()">
       </label>
+      <label>Tax Year
+        <select id="se-year" onchange="seCalc()">
+          <option value="184500">2026</option>
+          <option value="192300">2027</option>
+        </select>
+      </label>
     </div>
 
     <div class="bec-results">
-      <div class="rc"><span class="rl">SE Tax Owed</span><span class="rv" id="se-tax">—</span><span class="rs">15.3% of 92.35%</span></div>
+      <div class="rc"><span class="rl">SE Tax Owed</span><span class="rv" id="se-tax">—</span><span class="rs">on 92.35% of profit</span></div>
       <div class="rc"><span class="rl">Deductible Half</span><span class="rv" id="se-deduct">—</span><span class="rs">above-the-line deduction</span></div>
       <div class="rc"><span class="rl">Effective SE Rate</span><span class="rv" id="se-rate">—</span><span class="rs">of net profit</span></div>
       <div class="rc"><span class="rl">Quarterly Est. Tax</span><span class="rv" id="se-quarterly">—</span><span class="rs">SE tax ÷ 4</span></div>
@@ -78,7 +84,7 @@
 
     <div class="bec-callout" id="se-callout" style="display:none"></div>
 
-    <p class="bec-note">⚠ Disclaimer: This tool provides estimates only and does not constitute tax or financial advice. SE tax figures are based on the 2024 self-employment tax rate of 15.3% applied to 92.35% of net profit. Income tax is not included. Consult a CPA or tax professional for personalized guidance.</p>
+    <p class="bec-note">⚠ Disclaimer: This tool provides estimates only and does not constitute tax or financial advice. Self-employment tax is 12.4% Social Security plus 2.9% Medicare on 92.35% of net profit. The Social Security part stops at <a href="https://www.ssa.gov/oact/cola/cbb.html" rel="noopener" target="_blank">$184,500 for 2026</a> and $192,300 for 2027. Income tax and the 0.9% Additional Medicare Tax are not included, and any W-2 wages you have would lower the Social Security part. Consult a CPA or tax professional for personalized guidance.</p>
   </div>
 </div>
 
@@ -118,9 +124,10 @@
 
   function seCalc(){
     var profit = parseFloat(document.getElementById('se-profit').value)||0;
-    if(profit<=0){ return; }
+    if(profit<=0){ ['se-tax','se-deduct','se-quarterly'].forEach(function(i){document.getElementById(i).textContent='$0';}); document.getElementById('se-rate').textContent='0%'; document.getElementById('se-callout').style.display='none'; return; }
+    var base = parseFloat(document.getElementById('se-year').value);
     var netEarnings = profit * 0.9235;
-    var seTax = netEarnings * 0.153;
+    var seTax = netEarnings<400 ? 0 : Math.min(netEarnings, base) * 0.124 + netEarnings * 0.029;
     var deductHalf = seTax / 2;
     var effectiveRate = (seTax / profit) * 100;
     var quarterly = seTax / 4;

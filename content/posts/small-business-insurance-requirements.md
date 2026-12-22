@@ -34,7 +34,7 @@ When researching insurance, it's important to understand that some insurance is 
 
 **Legally required insurance** varies by state and business type, but two types show up almost everywhere.
 
-**[Workers' Compensation Insurance](/workers-comp-insurance-small-business/)** is mandatory in most states if you have employees. The threshold varies wildly. Some states require it the moment you hire your first employee. Others allow exceptions for very small employers or certain industries. If you're about to add your first staff member, make sure you understand your state's specific rules before that first paycheck goes out, because getting this wrong doesn't just mean a fine. It means you're personally liable if a worker gets hurt on the job.
+**[Workers' Compensation Insurance](/small-business-employee-benefits/)** is mandatory in most states if you have employees. The threshold varies wildly. Some states require it the moment you hire your first employee. Others allow exceptions for very small employers or certain industries. If you're about to add your first staff member, make sure you understand your state's specific rules before that first paycheck goes out, because getting this wrong doesn't just mean a fine. It means you're personally liable if a worker gets hurt on the job.
 
 **Commercial Auto Insurance** is required if your business owns a vehicle. Personal auto policies don't cover vehicles used primarily for business. A lot of owners miss this one because they drive their personal truck to job sites and assume they're covered. They're not.
 
@@ -86,7 +86,7 @@ Some industries carry unique requirements that go beyond general coverage.
 
 **Home-based businesses** are often the most underinsured. A homeowner's policy excludes most business activities. If clients visit your home, if you store inventory, or if a business-related incident occurs at your home address, you may have zero coverage without a home-based business endorsement or a separate BOP. Check your [home office deduction rules](/home-office-deduction-rules/) for related tax treatment of your workspace, but don't confuse the tax question with the insurance question. They're separate.
 
-**Freelancers and independent contractors** often skip coverage entirely because they think it's for "real" companies. It's not. If a client claims your work caused them financial harm, you're personally liable without E&O coverage. And depending on your classification, your client's insurance may not protect you at all. Understanding the distinction between [independent contractor vs employee](/independent-contractor-vs-employee/) status matters here, because it affects your coverage obligations and your exposure.
+**Freelancers and independent contractors** often skip coverage entirely because they think it's for "real" companies. It's not. If a client claims your work caused them financial harm, you're personally liable without E&O coverage. And depending on your classification, your client's insurance may not protect you at all. Understanding the distinction between [independent contractor vs employee](/misclassification-penalties-irs/) status matters here, because it affects your coverage obligations and your exposure.
 
 ## What Business Insurance Actually Costs
 

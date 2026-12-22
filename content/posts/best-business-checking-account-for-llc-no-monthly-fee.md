@@ -53,15 +53,6 @@ Read the fee schedule, not the marketing page, before opening. FDIC-insured bank
 
 ## A Practical Comparison of No-Fee Business Checking Options
 
-| Account | Monthly Fee | Cash Deposits | Transaction Limits | Best For |
-|---|---|---|---|---|
-| **Relay** | $0 (standard tier) | No direct cash deposits | Unlimited | LLCs needing strong bookkeeping integrations |
-| **Bluevine** | $0 | Via Green Dot locations (fees apply) | Unlimited | LLCs that want to earn interest on balances |
-| **Mercury** | $0 | No direct cash deposits | Unlimited | Tech-forward LLCs, startups |
-| **Novo** | $0 | No direct cash deposits | Unlimited | Freelancers, solo LLCs, small service businesses |
-| **Chase Business Complete** | $15 (waivable) | Yes, at branches | 20 free teller/paper transactions | LLCs needing in-person banking |
-| **Lili** | $0 (basic tier) | Via Green Dot (fees apply) | Unlimited | Sole proprietors, freelancers |
-
 The landscape has changed significantly in recent years. Here are some commonly recommended options with their honest trade-offs:
 
 | Account | Monthly Fee | Cash Deposits | Transaction Limits | Best For |

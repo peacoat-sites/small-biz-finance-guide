@@ -37,7 +37,7 @@ Here's what most people don't realize: net 30 vendor accounts aren't just a paym
 
 ## What a Net 30 Account Actually Is
 
-Simple version: you buy something today, you have 30 days to pay the bill. No interest (usually), no credit check in the traditional sense, no bank involved. The vendor is essentially extending you short-term [trade credit](/trade-credit-for-business/).
+Simple version: you buy something today, you have 30 days to pay the bill. No interest (usually), no credit check in the traditional sense, no bank involved. The vendor is essentially extending you short-term [trade credit](/can-i-get-a-business-loan-with-bad-credit/).
 
 The more useful version: a net 30 account is a trade line. When the vendor reports your payment history to the business credit bureaus, which are Dun & Bradstreet, Experian Business, and Equifax Business (separate from your personal credit), it starts building a documented record that other lenders and vendors can pull later. That's the part most new business owners completely miss.
 

@@ -112,7 +112,7 @@ If you're a newer business, have limited credit history, or your clients are lar
 
 If building your business credit is a longer-term priority, understanding [how to build your business credit score](/business-credit-building-tips/) will eventually open doors to cheaper financing options, including credit lines with better terms. Factoring can serve as a bridge while you build that foundation.
 
-For businesses considering other funding routes, the guide on [how to get a small business loan](/how-to-get-a-small-business-loan/) covers options that may complement or eventually replace factoring as your financial profile strengthens.
+For businesses considering other funding routes, the guide on [how to get a small business loan](/can-i-get-a-business-loan-with-bad-credit/) covers options that may complement or eventually replace factoring as your financial profile strengthens.
 
 ## When Factoring Makes Sense (and When It Doesn't)
 
@@ -132,7 +132,7 @@ Factoring is a practical solution in specific situations. It's not a fix for fun
 
 Run the math before you commit. If your net margin on a project is 8% and factoring costs you 3%, you've just cut your effective profit by more than a third. That's a real cost. For some businesses it's worth it. For others it's a slow bleed.
 
-Keeping a tight handle on your broader cash flow picture matters here. The [cash flow management guide](/how-to-improve-cash-flow-in-a-small-business/) is a solid resource for understanding whether factoring is addressing a structural problem or just masking one.
+Keeping a tight handle on your broader cash flow picture matters here. The [cash flow management guide](/what-does-a-negative-cash-flow-mean/) is a solid resource for understanding whether factoring is addressing a structural problem or just masking one.
 
 ---
 

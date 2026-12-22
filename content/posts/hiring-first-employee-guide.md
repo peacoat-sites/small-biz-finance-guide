@@ -57,7 +57,7 @@ A lot of owners hire reactively. They're overwhelmed, revenue is up, so they bri
 
 Before hiring, it is wise to have at least three to six months of that employee's total cost in accessible cash or a confirmed line of credit. Total cost means more than just wages. Payroll taxes, workers' compensation insurance, benefits if you offer them, and the time you'll spend training add real weight to that number. The fully loaded cost of an employee is typically 1.25 to 1.4 times their base wage, and that's a conservative estimate.
 
-Take a hard look at your [cash flow management](/how-to-improve-cash-flow-in-a-small-business/) before you commit. If your numbers are inconsistent or you're not sure what's actually coming in versus going out, that's the first thing to fix.
+Take a hard look at your [cash flow management](/what-does-a-negative-cash-flow-mean/) before you commit. If your numbers are inconsistent or you're not sure what's actually coming in versus going out, that's the first thing to fix.
 
 Also ask yourself: is this person going to generate revenue, save you time that you'll convert to revenue, or just cost money? All three can be valid. But you should know the answer before you sign an offer letter.
 
@@ -120,7 +120,7 @@ Payroll taxes are deposited on a schedule set by the IRS, either monthly or semi
 
 Use payroll software from day one. Tools like Gusto, QuickBooks Payroll, or ADP handle withholding calculations, tax deposits, and year-end W-2 forms automatically. The cost is modest compared to the time and error risk of doing it manually. For the mechanics in plain English, our [payroll basics for small business](/payroll-basics-small-business/) guide breaks it down.
 
-One more thing: as a business owner, your own estimated tax situation may shift once you're an employer. If you're not already filing quarterly, now's the time to get that sorted out. [Quarterly estimated taxes for small businesses](/how-to-calculate-quarterly-estimated-taxes-for-self-employed/) covers what you need to know.
+One more thing: as a business owner, your own estimated tax situation may shift once you're an employer. If you're not already filing quarterly, now's the time to get that sorted out. [Quarterly estimated taxes for small businesses](/why-do-i-owe-taxes-this-year/) covers what you need to know.
 
 ---
 

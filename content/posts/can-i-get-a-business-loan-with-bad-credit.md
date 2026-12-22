@@ -94,7 +94,7 @@ Applying everywhere at once is a mistake. Each hard inquiry can ding your score 
 
 Not everyone should. If the business is losing money month after month and the loan would only extend the runway, new debt rarely fixes it. If the need is a one-time gap and you have receivables coming in, factoring or a short line might do the job. If the purchase would produce revenue (a machine, a truck, inventory with a known buyer), [equipment financing](/equipment-financing-explained/) or a secured loan is easier to justify.
 
-Another honest alternative: wait six months and repair first. Paying down [credit card](/small-business-credit-card-guide/) balances to under 30% of limits, bringing delinquent accounts current, and disputing errors can lift a score enough to change which tier of lender you qualify for. A few months of patience can cut the cost of money substantially.
+Another honest alternative: wait six months and repair first. Paying down [credit card](/can-i-get-a-business-loan-with-bad-credit/) balances to under 30% of limits, bringing delinquent accounts current, and disputing errors can lift a score enough to change which tier of lender you qualify for. A few months of patience can cut the cost of money substantially.
 
 Other routes worth a look: a personal loan secured by a savings account or car (cheaper than most bad-credit business debt, though it puts personal property at risk), vendor terms, a co-signer or partner with stronger credit, grants from local economic development groups, and crowdfunding.
 

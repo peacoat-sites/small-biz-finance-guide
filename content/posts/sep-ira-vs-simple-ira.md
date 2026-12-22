@@ -54,7 +54,7 @@ With a SEP IRA, if you have employees, you generally have to contribute the same
 
 The SIMPLE IRA splits the cost differently. Employees fund most of their own savings through payroll deferrals. Your match is predictable and relatively modest. For a business with several employees who are willing to participate, that structure can actually be cheaper than a SEP if your staff is actively contributing.
 
-One thing worth knowing: the SIMPLE IRA has stricter eligibility rules around plan amendments and termination. You generally can't replace a SIMPLE IRA with another plan mid-year. The IRS [requires a two-year waiting period](https://www.irs.gov/retirement-plans/simple-ira-plan) before SIMPLE IRA funds can be rolled into a different plan type without penalty. That's not a deal-breaker, but it's the kind of detail that bites you if you're not aware of it going in.
+One thing worth knowing: the SIMPLE IRA has stricter eligibility rules around plan amendments and termination. You generally can't replace a SIMPLE IRA with another plan mid-year. The IRS [requires a two-year waiting period](https://www.irs.gov/retirement-plans/simple-ira-withdrawal-and-transfer-rules) before SIMPLE IRA funds can be rolled into a different plan type without penalty. That's not a deal-breaker, but it's the kind of detail that bites you if you're not aware of it going in.
 
 ## Setup and Ongoing Administration
 

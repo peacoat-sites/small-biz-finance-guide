@@ -108,7 +108,7 @@
     var annualRate = parseFloat(document.getElementById('lc-rate').value)||0;
     var n = parseInt(document.getElementById('lc-term').value)||36;
     var rev = parseFloat(document.getElementById('lc-revenue').value)||0;
-    if(P<=0||annualRate<=0||n<=0){ return; }
+    if(P<=0||annualRate<=0||n<=0){ ['lc-monthly','lc-interest','lc-total','lc-payoff'].forEach(function(i){document.getElementById(i).textContent='-';}); document.getElementById('lc-callout').style.display='none'; return; }
 
     var r = annualRate/100/12;
     var payment = P * r / (1 - Math.pow(1+r,-n));
@@ -128,7 +128,7 @@
     var msgs = [];
     if(rev>0){
       var dscr = rev/payment;
-      msgs.push('Your <b>DSCR</b> (debt service coverage ratio) is <b>'+dscr.toFixed(2)+'x</b>. Most lenders require ≥1.25x.');
+      msgs.push('Revenue covers the payment <b>'+dscr.toFixed(1)+' times</b>. Lenders look at DSCR instead, which uses net operating income after expenses, and commonly want 1.25 or more.');
     }
     msgs.push('Interest cost is <b>'+((totalInterest/P)*100).toFixed(1)+'%</b> of your principal over the loan life.');
     callout.innerHTML = msgs.join(' &nbsp;·&nbsp; ');
@@ -139,7 +139,7 @@
     var P = parseFloat(document.getElementById('fr-principal').value)||0;
     var factor = parseFloat(document.getElementById('fr-factor').value)||0;
     var months = parseFloat(document.getElementById('fr-months').value)||0;
-    if(P<=0||factor<=1||months<=0){ return; }
+    if(P<=0||factor<=1||months<=0){ ['fr-total','fr-daily','fr-apr','fr-cost'].forEach(function(i){document.getElementById(i).textContent='-';}); document.getElementById('fr-callout').style.display='none'; return; }
 
     var totalRepay = P * factor;
     var cost = totalRepay - P;
@@ -166,7 +166,7 @@
     document.getElementById('fr-cost').textContent = fmt(Math.round(cost));
 
     var callout = document.getElementById('fr-callout');
-    callout.innerHTML = 'A factor rate of <b>'+factor.toFixed(2)+'</b> on a '+months+'-month term is equivalent to an APR of roughly <b>'+apr.toFixed(1)+'%</b>. Factor-rate products (MCAs) are typically far more expensive than traditional bank loans — compare carefully before signing.';
+    callout.innerHTML = 'A factor rate of <b>'+factor.toFixed(2)+'</b> on a '+months+'-month term is equivalent to an APR of roughly <b>'+apr.toFixed(1)+'%</b>. Factor-rate products (MCAs) are typically far more expensive than traditional bank loans, so compare carefully before signing.';
     callout.style.display='block';
   }
 

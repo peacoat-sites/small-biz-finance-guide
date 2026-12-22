@@ -24,15 +24,6 @@ What the OBBBA did is genuinely different. It didn't tweak the credit. It rebuil
 
 ## What Actually Changed, and Why the Numbers Matter Now
 
-| Feature | Pre-2026 (Old 45F) | 2026 Forward (OBBBA) |
-|---|---|---|
-| Credit rate | 25% of qualified expenses | 50% of qualified expenses |
-| Annual cap | $150,000 | $600,000 (inflation-indexed from 2027) |
-| Facility ownership required? | Effectively yes for most | No, third-party contracts qualify |
-| Resource pooling allowed? | No | Yes, small businesses can jointly contract |
-| Gross receipts threshold | N/A | Under $32 million average annual |
-| Carryforward period | 20 years | 20 years |
-
 The headline figure is a fourfold increase in both the credit rate and the cap for eligible small businesses. If your business has average annual gross receipts under $32 million, you can now claim 50% of qualified childcare expenses as a dollar-for-dollar tax credit, up from the old 25%. And the annual ceiling jumped from $150,000 to $600,000, with inflation indexing starting in 2027.
 
 Let that sink in for a second. A dollar-for-dollar credit, not a deduction. Every dollar you spend on qualified childcare expenses returns fifty cents directly off your federal tax bill, up to $600,000 in credit per year. That's $1.2 million in qualifying childcare spending before you hit the ceiling. For most small businesses, you'll never get close to that cap, but the point is that the credit is now worth pursuing even at modest spending levels.

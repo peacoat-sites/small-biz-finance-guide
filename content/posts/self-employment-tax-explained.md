@@ -27,7 +27,7 @@ faqs:
     a: "The IRS charges an underpayment penalty. It's not a flat fee; it's interest-based and calculated per quarter on what you should have paid. As of August 2026, the rate runs around 7% annually. It's not catastrophic, but there's no good reason to pay it when the quarterly system is straightforward once you understand it. A book like Taxes for the Self-Employed by Barbara Weltman (Amazon, affiliate link) can walk you through a full year of planning in plain language if you prefer to manage this yourself."
 ---
 
-15.3%. That's the self-[employment tax](/schedule-se-self-employment-tax/) rate, and if nobody warned you about it before you started freelancing or launched your business, finding out at tax time can feel like a gut punch.
+15.3%. That's the self-[employment tax](/why-do-i-owe-taxes-this-year/) rate, and if nobody warned you about it before you started freelancing or launched your business, finding out at tax time can feel like a gut punch.
 
 Most people already know they owe *something* extra. What they don't know is why, how it's calculated, or what they can do to soften the hit. If you're wondering whether you're about to owe money you don't have, this article covers what you need to know.
 

@@ -120,12 +120,6 @@ And if the numbers get complicated, work with a CPA who knows your industry. The
 
 ---
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
----
-
 ## Sources and References
 
 This guide draws on federal small-business and financial authorities:

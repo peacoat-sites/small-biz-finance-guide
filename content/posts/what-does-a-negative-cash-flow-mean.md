@@ -57,7 +57,7 @@ This gap between profit and cash is why the cash flow statement exists. If you'r
 
 Seasonal businesses run negative in their slow months. A landscaping company in January, a beach rental shop in October. That's not a failure, it's a business model that requires planning for uneven cash distribution across the year.
 
-**Example:** Assume a retail shop earns 60% of its annual revenue in October through December, and roughly 10% in each of the other three quarters. With fixed costs like rent and payroll running year-round, the other nine months will likely show operating cash flow that's flat or negative. If the business saved enough from Q4, it covers those months. If it didn't, it borrows. The statement looks alarming in June. The business is fine.
+**Example:** Assume a retail shop earns 60% of its annual revenue in October through December, and the other 40% spread across the rest of the year. With fixed costs like rent and payroll running year-round, the other nine months will likely show operating cash flow that's flat or negative. If the business saved enough from Q4, it covers those months. If it didn't, it borrows. The statement looks alarming in June. The business is fine.
 
 Startups and early-stage businesses almost always run negative cash flow for their first year or two. They're spending on inventory, equipment, buildout, marketing, and payroll before revenue has scaled to match. This is expected. Investors and lenders who understand business know to look at the trajectory, not the absolute number.
 

@@ -46,7 +46,7 @@ Exempt status requires two things: the employee meets a salary basis test (curre
 
 Misclassifying a customer service manager or inside sales rep as exempt can result in back pay claims. These cases are expensive and almost always avoidable with a conversation with someone who understands employment law. [SCORE](https://www.score.org/) offers free mentorship and can connect you with advisors who've been through exactly this.
 
-The other high-risk category is [independent contractors](/independent-contractor-vs-employee/). Misclassifying a worker as a 1099 contractor when they functionally operate as an employee doesn't just affect overtime, it creates a cascade of tax, benefits, and liability exposure. The IRS and the DOL both have their own tests for this, and they don't entirely agree with each other, which is its own kind of fun.
+The other high-risk category is [independent contractors](/misclassification-penalties-irs/). Misclassifying a worker as a 1099 contractor when they functionally operate as an employee doesn't just affect overtime, it creates a cascade of tax, benefits, and liability exposure. The IRS and the DOL both have their own tests for this, and they don't entirely agree with each other, which is its own kind of fun.
 
 ## Calculating Overtime Correctly
 

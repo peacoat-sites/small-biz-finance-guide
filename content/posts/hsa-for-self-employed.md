@@ -93,12 +93,6 @@ The dependent coverage gap. If your adult child is on your health insurance but 
 
 ---
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
----
-
 ## Sources and References
 
 This guide draws on federal small-business and financial authorities:

@@ -153,12 +153,6 @@ The home office deduction is legitimate, valuable, and completely doable if you 
 
 ---
 
-## Sources
-
-- [Alpha En](https://www.pexels.com/@alphaen)
-
----
-
 ## Sources and References
 
 This guide draws on federal small-business and financial authorities:

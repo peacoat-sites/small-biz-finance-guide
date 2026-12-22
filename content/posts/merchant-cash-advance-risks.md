@@ -33,9 +33,9 @@ When considering an MCA, it's worth pausing to fully understand the terms. Many 
 
 A merchant cash advance isn't a loan. That's not a technicality. It matters enormously.
 
-When you take an MCA, a funder gives you a lump sum of cash in exchange for a percentage of your future sales, or more commonly now, a fixed daily or weekly withdrawal from your bank account. Because it's structured as a purchase of future receivables and not a loan, it sits outside most of the regulations that govern traditional lending. There's no APR disclosure required. No usury law cap in many states. No Truth in Lending Act protection.
+When you take an MCA, a funder gives you a lump sum of cash in exchange for a percentage of your future sales, or more commonly now, a fixed daily or weekly withdrawal from your bank account. Because it's structured as a purchase of future receivables and not a loan, it sits outside most of the regulations that govern traditional lending. There's no APR disclosure required. No usury law cap in many states. The federal Truth in Lending Act doesn't help either: it covers consumer credit, not business financing.
 
-The cost is expressed as a "factor rate," usually somewhere between 1.1 and 1.5. So if you borrow $50,000 at a factor rate of 1.4, you repay $70,000. That sounds manageable until you realize that $70,000 might be due in six months. You're looking at an effective APR north of 80%, sometimes over 150%. Factor rates on renewal MCAs can push the equivalent APR past 200%. The [IRS small business tax center](https://www.irs.gov/businesses/small-employees) won't help you here. Neither will the fine print on the MCA funder's website. You have to do the math yourself, or have someone do it for you.
+The cost is expressed as a "factor rate," usually somewhere between 1.1 and 1.5. So if you borrow $50,000 at a factor rate of 1.4, you repay $70,000. That sounds manageable until you realize that $70,000 might be due in six months. You're looking at an effective APR north of 80%, sometimes over 150%. Factor rates on renewal MCAs can push the equivalent APR past 200%. The [IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) won't help you here. Neither will the fine print on the MCA funder's website. You have to do the math yourself, or have someone do it for you.
 
 ## The Real Risks You Need to Understand
 
@@ -60,11 +60,11 @@ Here's how a lot of MCA funnels work. You take a $30,000 advance. You repay it o
 | Financing Option | Typical Cost | Best Use Case | Regulatory Protection |
 | --- | --- | --- | --- |
 | Merchant Cash Advance | 1.1-1.5 factor rate (80%-200%+ effective APR) | Short-term, high-return opportunities only | Minimal; no APR disclosure or usury caps in many states |
-| SBA Microloan | Varies by lender; generally 8%-13% APR | Small businesses under $50,000 need | Full SBA protections; Truth in Lending Act applies |
+| SBA Microloan | Varies by lender; generally 8%-13% APR | Small businesses under $50,000 need | SBA program rules apply; loans up to $50,000 |
 | Equipment Financing | Varies; typically 6%-15% APR | Equipment purchase tied to revenue generation | Standard loan regulations apply |
 | Invoice Factoring | 1.5%-5% of invoice value | B2B businesses with outstanding receivables | Regulated as commercial financing |
 | Business Credit Card | 15%-24% APR typical | Short-term operating expenses | Consumer protection frameworks; CARD Act applies |
-| SBA 7(a) Loan | Varies; generally 7%-12% APR | General business needs; up to $5 million | Full Truth in Lending Act; usury protections |
+| SBA 7(a) Loan | Varies; generally 7%-12% APR | General business needs; up to $5 million | SBA caps the interest rate lenders can charge |
 
 This article does not claim that MCAs are never appropriate. That would be dishonest.
 

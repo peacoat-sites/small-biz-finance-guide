@@ -58,14 +58,6 @@ The business must also be for-profit, physically located in the United States, a
 
 ## The Most Common SBA Loan Programs, Compared
 
-| Program | Loan Limit | Best For | Typical Term |
-|---|---|---|---|
-| 7(a) Standard | Up to $5 million | General business purposes, working capital, acquisitions | Up to 10 years (25 for real estate) |
-| SBA 504 | Up to $5.5 million (CDC portion) | Major fixed assets: real estate, heavy equipment | 10, 20, or 25 years |
-| SBA Microloan | Up to $50,000 | Startups, very small businesses, underserved borrowers | Up to 6 years |
-| SBA Express | Up to $500,000 | Faster approvals (36-hour turnaround for SBA decision) | Up to 10 years |
-| Community Advantage | Up to $350,000 | Mission-based lenders, underserved markets | Up to 10 years |
-
 Not every SBA loan is the same. Choosing the wrong program is a preventable mistake that costs time.
 
 | Program | Loan Limit | Best For | Typical Term |

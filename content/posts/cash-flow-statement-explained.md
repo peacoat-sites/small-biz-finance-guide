@@ -90,13 +90,6 @@ Did you borrow? Pay down debt? Pull cash as an owner draw? This tells you if ope
 **Step 7: Add all three sections together.**
 That result is your net change in cash for the period. Add it to your starting cash balance and you should land on your ending cash balance, which should match your bank account (allowing for timing differences).
 
-| Section | Key Question It Answers | Healthy Sign |
-|---|---|---|
-| Operating Activities | Is the core business generating cash? | Consistently positive |
-| Investing Activities | What are we spending on long-term assets? | Negative but purposeful |
-| Financing Activities | How are we funding the business? | Not perpetually dependent on debt |
-| Net Change in Cash | Did we end up with more or less cash? | Positive or intentionally managed |
-
 ## Direct vs. Indirect Method: Which One You'll Actually See
 
 Two ways exist to present operating activities. The **indirect method** starts with net income and works backward through adjustments. This is what you'll see 99% of the time with small businesses. Your bookkeeper uses it. Your accounting software uses it.
@@ -141,12 +134,6 @@ The cash flow statement isn't glamorous. Nobody prints it and frames it. But the
 ---
 
 *This article is for general informational purposes only and does not constitute financial, tax, or legal advice. Business finance and tax rules vary by entity type, state, and individual circumstances. Consult a qualified CPA, enrolled agent, or business attorney for advice specific to your situation.*
-
----
-
-## Sources
-
-- [Bia Limova](https://www.pexels.com/@bia-limova-1908542654)
 
 ---
 

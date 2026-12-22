@@ -95,16 +95,6 @@ That's genuinely healthy for a small food service business. But here's the thing
 
 This is where a lot of business owners get into trouble. They hear "20% profit margin" and either panic because they're at 8% or celebrate because they're at 22%, without knowing what's normal for their sector.
 
-| Industry | Typical Gross Margin | Typical Net Margin |
-|---|---|---|
-| Software / SaaS | 70-85% | 15-25% |
-| Professional Services (consulting, legal) | 50-70% | 15-30% |
-| Retail (general) | 25-50% | 2-6% |
-| Restaurant / Food Service | 30-70% | 3-9% |
-| Construction / Trades | 20-35% | 2-8% |
-| eCommerce | 30-50% | 4-10% |
-| Healthcare Services | 35-55% | 6-15% |
-
 These ranges are approximate and vary significantly based on business model, geography, and scale. Treat them as benchmarks, not targets carved in stone. If you're a retailer running a 4% net margin, you're not doing poorly. If you're a consultant running 4%, something is seriously off.
 
 I always recommend new clients spend an hour with [SCORE's mentorship resources](https://www.score.org/) to get industry-specific guidance, especially if they don't yet have a bookkeeper or accountant helping them out. It's free, and the mentors have often run businesses in your exact sector.

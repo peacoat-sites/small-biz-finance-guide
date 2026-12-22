@@ -73,7 +73,7 @@ One thing that table doesn't capture: state taxes. Not every state conforms to t
 
 ## The self-employment tax angle (it's more nuanced than the internet suggests)
 
-You've probably read that S-corps save you on self-[employment tax](/schedule-se-self-employment-tax/). This is true, but often overstated.
+You've probably read that S-corps save you on self-[employment tax](/why-do-i-owe-taxes-this-year/). This is true, but often overstated.
 
 With an S-corp, you're required to pay yourself a "reasonable salary" for the work you do. That salary is subject to payroll taxes (Social Security and Medicare, totaling 15.3% up to the wage base, and 2.9% above it). Profits above your salary pass through without the SE tax hit.
 

@@ -1,5 +1,5 @@
 ---
-title: "1,000 Small Businesses Trust SBDC for Growth Support"
+title: "What Is an SBDC? Free Help for Small Business Owners"
 date: 2026-11-17T04:12:01.311808+00:00
 draft: false
 description: "Discover how Small Business Development Centers help entrepreneurs with funding, planning, and training to scale their ventures successfully."

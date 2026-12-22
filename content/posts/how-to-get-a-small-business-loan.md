@@ -74,7 +74,7 @@ Not every loan is the right loan. Picking the wrong product can cost you thousan
 
 **Equipment Financing** ties the loan to a specific piece of equipment, which serves as collateral. That makes approval easier and rates more competitive. If you're buying machinery, vehicles, or technology, this is usually the cleanest structure.
 
-**[Invoice Financing / Factoring](/invoice-factoring-explained/)** lets you borrow against your outstanding receivables. If you have $50,000 in unpaid invoices sitting there while you can't make payroll, this can be a lifeline. It costs more than traditional lending, but it's faster and doesn't always require great credit.
+**[Invoice Financing / Factoring](/)** lets you borrow against your outstanding receivables. If you have $50,000 in unpaid invoices sitting there while you can't make payroll, this can be a lifeline. It costs more than traditional lending, but it's faster and doesn't always require great credit.
 
 **Microloans** are small loans (typically under $50,000) offered through nonprofit lenders, community development financial institutions (CDFIs), and SBA intermediaries. Excellent for startups or businesses that don't yet qualify for traditional financing.
 

@@ -39,7 +39,7 @@ I'll be honest: I used a SEP-IRA myself for the first four years after going ind
 
 Both plans share the same IRS contribution ceiling for 2026: $70,000 (plus a $7,500 catch-up if you're 50 or older, but only for the Solo 401(k) side). But the way you get there is completely different, and that difference is where most people get confused.
 
-A SEP-IRA works on one lever: employer contributions only. The IRS caps those at 25% of net self-employment income (after the deduction for half of self-[employment tax](/schedule-se-self-employment-tax/)). So if your net SE income is $120,000, your maximum SEP contribution is roughly $27,500. Not bad. But nowhere near the $70,000 ceiling.
+A SEP-IRA works on one lever: employer contributions only. The IRS caps those at 25% of net self-employment income (after the deduction for half of self-[employment tax](/why-do-i-owe-taxes-this-year/)). So if your net SE income is $120,000, your maximum SEP contribution is roughly $27,500. Not bad. But nowhere near the $70,000 ceiling.
 
 The Solo 401(k) has two levers. You're wearing two hats: employee and employer. As the "employee," you can defer up to $23,500 of your compensation in 2026, dollar for dollar, before the 25% employer calculation even starts. Then, as the "employer," you can contribute an additional 25% of net SE income on top. That double-stacking is what makes the Solo 401(k) so powerful at moderate income levels, say, $80,000 to $200,000, where the SEP alone would leave you well under the cap.
 
@@ -109,6 +109,8 @@ SEP-IRA: Open it at any brokerage, fill out IRS Form 5305-SEP (one page, literal
 
 One thing nobody tells you: when you call to open a Solo 401(k) at a large custodian, the phone rep will often ask you to confirm your business has no full-time employees. Make sure you understand the eligibility rules before that call, because answering incorrectly can create problems later.
 
+But please: don't make this decision based on an article alone, including this one. The numbers above are current as of July 2026, but your specific situation, your income, your business structure, your other accounts, deserves a real conversation with a CPA who knows your file. The plan type matters less than actually opening something and funding it consistently. That 13% figure doesn't have to include you.
+
 ## Sources
 
 - [IRS Publication 560, Retirement Plans for Small Business (2026)](https://www.irs.gov/pub/irs-pdf/p560.pdf): Official IRS guidance on SEP, SIMPLE, and qualified plans for self-employed individuals, including current contribution limits.
@@ -118,8 +120,6 @@ One thing nobody tells you: when you call to open a Solo 401(k) at a large custo
 - [IRS Form 5500-EZ Instructions (2026)](https://www.irs.gov/forms-pubs/about-form-5500-ez): Required annual filing for Solo 401(k) plans when plan assets exceed $250,000.
 
 ---
-
-But please: don't make this decision based on an article alone, including this one. The numbers above are current as of July 2026, but your specific situation, your income, your business structure, your other accounts, deserves a real conversation with a CPA who knows your file. The plan type matters less than actually opening something and funding it consistently. That 13% figure doesn't have to include you.
 
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*
 

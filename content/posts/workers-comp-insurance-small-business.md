@@ -42,7 +42,7 @@ What's actually covered:
 - **Death benefits**: Money to dependents if someone dies at work
 - **Employer liability**: Your legal defense costs if they sue outside the workers' comp system
 
-Now the holes. Workers' comp won't touch injuries that happen off the clock, injuries from intoxication or self-harm, or claims from independent contractors. That last one kills a lot of small business owners. If you're calling workers contractors just to skip payroll taxes but they work like employees, you're still liable. The line between employee and contractor is real and auditors take it seriously. You can read more in this breakdown of [independent contractor vs employee](/independent-contractor-vs-employee/) classification rules.
+Now the holes. Workers' comp won't touch injuries that happen off the clock, injuries from intoxication or self-harm, or claims from independent contractors. That last one kills a lot of small business owners. If you're calling workers contractors just to skip payroll taxes but they work like employees, you're still liable. The line between employee and contractor is real and auditors take it seriously. You can read more in this breakdown of [independent contractor vs employee](/misclassification-penalties-irs/) classification rules.
 
 ## Who Is Required to Carry It
 

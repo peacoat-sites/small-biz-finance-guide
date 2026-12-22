@@ -91,6 +91,8 @@ For example, in a two-person LLC with 50/50 ownership generating $200,000 in net
 
 For example, if an e-commerce business owner elects S-corp treatment after two years of growing revenue, pays himself a $70,000 salary, and takes $60,000 in distributions on $130,000 in net profit, using a payroll service and filing quarterly 941s means payroll tax is assessed on $70,000 instead of $130,000, saving a meaningful amount relative to the default single-member structure, with exact savings depending on the owner's deduction profile as calculated by a CPA before making the election.
 
+If you want a solid foundational book on small business finances, Mike Piper's *Accounting Made Simple* (available on Amazon, the site may earn a small commission) has been around for years and remains one of the clearest explanations of the basic mechanics for non-accountants.
+
 ## Sources
 
 - [IRS Publication 535 (Business Expenses)](https://www.irs.gov/publications/p535): Covers deductibility rules for business income and how owner's draws work under pass-through taxation.
@@ -98,8 +100,6 @@ For example, if an e-commerce business owner elects S-corp treatment after two y
 - [U.S. Small Business Administration (SBA)](https://www.sba.gov/): Plain-language guidance on business structures, estimated taxes, and self-employment tax obligations.
 - [IRS Publication 505 (Tax Withholding and Estimated Tax)](https://www.irs.gov/publications/p505): The definitive guide for calculating and paying quarterly estimated taxes.
 - [IRS Form 2553](https://www.irs.gov/forms-pubs/about-form-2553): Election by a Small Business Corporation, the form required to elect S-corp tax treatment for your LLC.
-
-If you want a solid foundational book on small business finances, Mike Piper's *Accounting Made Simple* (available on Amazon, the site may earn a small commission) has been around for years and remains one of the clearest explanations of the basic mechanics for non-accountants.
 
 ---
 

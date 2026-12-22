@@ -32,7 +32,7 @@
     <div class="lsw-result-header" id="lsw-rh"></div>
     <div class="lsw-verdict" id="lsw-rv"></div>
     <ul class="lsw-reasons" id="lsw-rl"></ul>
-    <div class="lsw-cpa-note">&#128269; Consult a CPA or business attorney before making this decision &mdash; tax implications vary by state and situation.</div>
+    <div class="lsw-cpa-note">&#128269; Consult a CPA or business attorney before making this decision, because tax implications vary by state and situation.</div>
     <button class="lsw-restart" onclick="lswRestart()">Start Over</button>
   </div>
 </div>
@@ -42,7 +42,7 @@
 var Qs=[
   {q:"What is your estimated annual net profit from self-employment?",opts:["Under $40,000","$40,000 – $80,000","$80,000 – $150,000","Over $150,000"]},
   {q:"How many owners or members will the business have?",opts:["Just me (sole owner)","2–3 partners","4 or more owners"]},
-  {q:"Do you want to pay yourself a formal salary through the business?",opts:["No preference","Yes — I want to run payroll and pay myself a salary","No — I prefer distributions only"]},
+  {q:"Do you want to pay yourself a formal salary through the business?",opts:["No preference","Yes, I want to run payroll and pay myself a salary","No, I prefer distributions only"]},
   {q:"Which state are you forming the business in?",opts:["California","Texas","Florida","New York","Washington","Colorado","Illinois","Ohio","Georgia","Pennsylvania","Other state"]},
   {q:"How comfortable are you with business paperwork and compliance requirements?",opts:["I want the simplest possible structure","I can handle payroll, annual reports, and extra filings"]}
 ];
@@ -103,17 +103,17 @@ function showResult(){
     var reasons=['Your profit level ('+profit+') is high enough that SE tax savings may outweigh S-Corp setup and payroll costs.'];
     if(answers[2]===1)reasons.push('You\'re comfortable running payroll, which is required for S-Corp owners.');
     if(answers[4]===1)reasons.push('You\'re willing to handle additional filings (Form 2553 election, payroll taxes, annual reports).');
-    if(answers[3]===0)reasons.push('Note: California charges an extra $800/year minimum franchise tax and additional fees for S-Corps — factor this into your calculation.');
+    if(answers[3]===0)reasons.push('Note: California charges an extra $800/year minimum franchise tax and additional fees for S-Corps, so factor this into your calculation.');
     reasons.push('An S-Corp requires only one class of stock, which works well for solo owners or simple partner arrangements.');
     rl.innerHTML=reasons.map(function(r){return '<li>'+r+'</li>';}).join('');
   } else {
     // LLC recommendation
     rh.textContent='Based on your answers: An LLC Is Likely the Better Starting Point';
-    rv.innerHTML='<strong>A single-member or multi-member LLC</strong> offers simplicity, flexibility, and lower compliance costs at your current stage. At '+profit+' in annual profit, the administrative overhead of S-Corp status (payroll, quarterly taxes, extra filings) often exceeds the SE tax savings. <em>You can always elect S-Corp taxation later</em> by filing IRS Form 2553 if your profits grow.';
-    var reasons=['An LLC has minimal ongoing compliance requirements — no mandatory payroll, no corporate formalities.'];
+    rv.innerHTML='<strong>A single-member or multi-member LLC</strong> offers simplicity, flexibility, and lower compliance costs at your current stage. '+(answers[0]>=2?'At '+profit+' in annual profit an S-Corp election could still save self-employment tax, but your other answers point to keeping things simple first. Ask a CPA to run the numbers.':'At '+profit+' in annual profit, the overhead of S-Corp status (payroll, quarterly taxes, extra filings) often exceeds the tax savings.')+' <em>You can always elect S-Corp taxation later</em> by filing IRS Form 2553 if your profits grow.';
+    var reasons=['An LLC has minimal ongoing compliance requirements: no mandatory payroll, no corporate formalities.'];
     if(answers[1]>=1)reasons.push('Multi-member LLCs allow flexible profit-sharing arrangements without S-Corp stock restrictions (S-Corps can\'t have different share classes).');
     if(answers[0]<=1)reasons.push('At '+profit+' profit, SE tax savings from an S-Corp election often don\'t justify the added complexity and cost.');
-    if(answers[4]===0)reasons.push('You prefer simplicity — LLCs have far fewer annual compliance requirements than S-Corps.');
+    if(answers[4]===0)reasons.push('You prefer simplicity, and LLCs have far fewer annual compliance requirements than S-Corps.');
     reasons.push('LLC is the most common structure for new small businesses and provides strong liability protection from day one.');
     rl.innerHTML=reasons.map(function(r){return '<li>'+r+'</li>';}).join('');
   }

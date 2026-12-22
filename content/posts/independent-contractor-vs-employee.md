@@ -58,19 +58,6 @@ You can find the IRS's own breakdown of these factors at the [IRS small business
 
 ## Contractor vs. Employee: A Practical Comparison
 
-| Factor | Independent Contractor | Employee |
-|---|---|---|
-| Who controls how work is done | Worker decides | Employer directs |
-| Equipment and tools | Worker provides their own | Employer often provides |
-| Works for multiple clients | Common and expected | Usually exclusive |
-| Set hours required | No, flexible | Often yes |
-| Ongoing, indefinite relationship | Less common | Typical |
-| Training provided by business | Rarely | Often |
-| Can they profit or lose money | Yes, they take on risk | No, they receive a wage |
-| Benefits (health, PTO, etc.) | Not provided | Often provided |
-| Tax withholding | Handles their own | Employer withholds |
-| Written contract | Standard | Less critical legally |
-
 Here's a side-by-side look at the key differences so you can see where a specific worker might fall.
 
 | Factor | Independent Contractor | Employee |
