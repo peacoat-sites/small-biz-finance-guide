@@ -3,7 +3,7 @@ title: "Tax Deductions Without Receipts: What the IRS Actually Allows"
 date: 2026-12-20T00:08:46.063434+00:00
 draft: false
 description: "Learn which tax deductions you can claim without receipts and documentation requirements the IRS accepts instead."
-image: ""
+image: "/img/heroes/3570239.jpg"
 categories: ["Taxes"]
 tags: ["tax deductions", "taxes", "compliance", "bookkeeping"]
 author: "Small Biz Finance Guide Editorial Team"

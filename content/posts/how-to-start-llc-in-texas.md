@@ -3,7 +3,7 @@ title: "Start an LLC in Texas: Steps, Costs, and Filing Requirements"
 date: 2026-12-16T09:41:25.755437+00:00
 draft: false
 description: "Learn how to form an LLC in Texas with our step-by-step guide covering filing requirements, costs, and what you need to know before starting."
-image: ""
+image: "/img/heroes/8117590.jpg"
 categories: ["Business Structure"]
 tags: ["business structure", "compliance", "startup funding"]
 author: "Small Biz Finance Guide Editorial Team"

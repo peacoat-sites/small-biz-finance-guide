@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
+image: "/img/heroes/8475171.jpg"
 ---
 Thinking about ditching your steady paycheck for that business idea you can't stop thinking about? Before you file the paperwork or tell your boss you're out, you need to be honest about where you actually stand right now.
 

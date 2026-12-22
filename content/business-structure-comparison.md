@@ -4,7 +4,7 @@ hide_title: true
 date: 2026-01-01
 draft: false
 description: "Compare sole proprietorship, partnership, LLC, S-corp, and C-corp on liability protection, taxes, and setup, so you pick the right structure for your business."
-image: "https://images.pexels.com/photos/3184603/pexels-photo-3184603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/7731330.jpg"
 author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 categories: ["structure", "strategy"]
