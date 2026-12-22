@@ -47,6 +47,8 @@ If your terms are Net 30 and your DSO is 52, you have a problem. If your DSO is 
 
 Most small business owners accept whatever payment terms the client suggests, or they copy what a competitor does, without thinking through the real cost. That's a mistake.
 
+![A cash box with envelopes, a coin and an hourglass on top](/img/heroes/z2-accounts-receivable-management.jpg)
+
 Your payment terms are a policy, not a courtesy. They set expectations, create legal standing if a dispute arises, and directly control your cash flow. Get them in writing every single time, ideally signed as part of a contract or service agreement.
 
 Here are the most common structures:

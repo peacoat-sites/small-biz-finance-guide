@@ -39,6 +39,8 @@ The maximum loan amount is $5 million. The SBA guarantees up to 85% on loans of 
 
 Here's where most coverage goes soft. Articles list the official eligibility criteria, which are accurate but incomplete. Yes, your business must be for-profit, operate in the U.S., meet the SBA's size standards (which vary by industry), and have reasonable owner equity invested. You can check size standards on the [IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) for tax classification purposes, but the SBA's own size standards tool on their website is where you verify eligibility.
 
+![A handshake under a striped shop awning](/img/heroes/z2-sba-7a-loan-explained.jpg)
+
 What articles rarely say plainly: the SBA sets the floor, but the lender sets the real bar.
 
 The SBA doesn't approve your loan. The participating lender does. The SBA's guarantee only kicks in after you've been approved by a bank or credit union that participates in the program. Each lender applies its own underwriting criteria on top of SBA minimums. One bank might want a 680 credit score and two years of profitable tax returns. Another might go down to 640 with strong collateral. A third might reject a restaurant and happily fund a manufacturing operation.

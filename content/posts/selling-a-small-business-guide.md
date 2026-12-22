@@ -45,6 +45,8 @@ For a deeper look at valuation mechanics and positioning before sale, [*The Art 
 
 If you're planning to sell in the next 12 to 24 months, the single best use of your time right now is making your business look the way it would if you were trying to impress the most skeptical buyer imaginable.
 
+![A key passed from one hand to another in front of a large ribbon](/img/heroes/z2-selling-a-small-business-guide.jpg)
+
 That means three years of clean, accurate financial statements. Not shoebox receipts. Not a QuickBooks file your bookkeeper kind of keeps updated. Formal profit and loss statements, balance sheets, and cash flow statements, ideally prepared or reviewed by a CPA. Buyers and their lenders need to verify your numbers, and anything that looks inconsistent will either kill the deal or drop your price.
 
 Here's a practical pre-sale checklist:

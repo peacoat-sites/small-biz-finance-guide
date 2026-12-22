@@ -51,6 +51,8 @@ Section 179 cannot create a tax loss. Your total Section 179 deduction for the y
 
 What this means practically: if your business is in a down year, or if you're a startup that hasn't turned a profit yet, Section 179 might deliver less immediate benefit than you expect. Bonus depreciation, which operates under different rules, can sometimes work better in those situations. The two provisions can also be stacked strategically in the same year, which is worth discussing with your accountant if you're making a significant equipment purchase.
 
+![A delivery van, an oven and a computer lined up](/img/heroes/z2-section-179-deduction-guide.jpg)
+
 ## How to Actually Claim It
 
 You'll file IRS Form 4562 with your tax return. That's where all depreciation and amortization gets reported, and Section 179 goes in Part I.

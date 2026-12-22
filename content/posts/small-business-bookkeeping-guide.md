@@ -43,6 +43,8 @@ Bookkeeping isn't optional once you start taking money in. The IRS expects you t
 
 The [chart of accounts](/small-business-accounting-basics/) is the skeleton of your entire bookkeeping system. Get it right from the start and everything else becomes easier. Get it wrong and you'll be untangling category errors for years.
 
+![An open ledger book with a pencil, a coffee cup and a shoebox of receipts](/img/heroes/z2-small-business-bookkeeping-guide.jpg)
+
 A chart of accounts is simply a list of all the financial "buckets" where transactions get sorted. It breaks into five major categories:
 
 1. **Assets** - What your business owns (cash, accounts receivable, equipment, inventory)

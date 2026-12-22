@@ -58,6 +58,8 @@ A second workspace can [cost you this deduction in an audit](/small-business-aud
 
 Once you've confirmed you qualify, pick your calculation method. The IRS gives you two paths, and which one makes sense depends on your specifics.
 
+![A small desk with a lamp and chair inside the outline of a house](/img/heroes/z2-home-office-deduction-rules.jpg)
+
 ### The Simplified Method
 
 Multiply the square footage of your office by $5. That's it. The maximum deduction is 300 square feet, which caps out at $1,500.

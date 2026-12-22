@@ -55,6 +55,8 @@ If you sell physical goods with any real volume, skip Essentials entirely and go
 
 A startup should pick the plan first, open a dedicated business bank account, and then build the books in a fixed order. Doing the steps in this sequence keeps the data clean from the first transaction.
 
+![A laptop on a shop counter between bar shapes and a cash register](/img/heroes/z2-quickbooks-for-small-business.jpg)
+
 1. **Choose the plan.** Service businesses with under $1 million in revenue generally fit Simple Start (about $35 a month) or Essentials (about $65). Businesses selling physical products with real volume should start at Plus (about $99), which includes inventory tracking.
 2. **Open a business checking account.** Do this before connecting anything, so personal and business expenses never mix in the bank feed.
 3. **Trim the chart of accounts.** Delete the default accounts that are not needed, add ones that fit the business, and turn on account numbers under Settings > Chart of Accounts before adding transactions.

@@ -46,6 +46,8 @@ For 2024, you could contribute up to $23,000 as the "employee" (your elective de
 
 Let's say you're a self-employed graphic designer making $120,000 in net income. With a traditional IRA, your 2024 deductible contribution caps at $7,000. With a Solo 401(k), you might contribute $23,000 as the employee portion alone, then add a profit-sharing contribution on top. We're potentially talking about a deduction that's four to five times larger.
 
+![A small tree growing out of a coin jar on a desk](/img/heroes/z2-solo-401k-benefits-guide.jpg)
+
 What that saves in actual taxes depends on your bracket. Always run these numbers with a CPA first. But at a 24% federal rate, the difference between a $7,000 IRA deduction and a $40,000 Solo 401(k) deduction is roughly $7,920 in federal taxes saved in a single year. Every year.
 
 There's also a Roth option at many providers. You contribute after-tax dollars to the employee deferral portion, growth is tax-free, and qualified withdrawals in retirement are tax-free. If you expect to be in a higher bracket later, or you're younger with decades of compounding ahead, the Roth Solo 401(k) deserves serious consideration.

@@ -57,6 +57,8 @@ Here's what makes CDFIs structurally different from a conventional bank:
 
 Not every business owner needs a CDFI. If you have strong credit, two-plus years of solid revenue, and clean financials, a conventional SBA loan or bank line of credit will likely give you better terms. Start there.
 
+![A street of small shops with a person carrying a large coin](/img/heroes/z2-cdfi-lender-small-business.jpg)
+
 But a CDFI is worth a serious look if you fall into any of these categories:
 
 - Your personal credit score is below 680
