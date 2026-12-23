@@ -42,14 +42,14 @@ That third requirement trips people up constantly. An owner can buy solid group 
 
 The credit is also only available for two consecutive tax years per business. That's a hard cap, and a lot of owners don't realize they're burning a year when they sign up. Plan accordingly.
 
-Who benefits most in practice: a cleaning company with 12 employees earning $38,000 per year average. Two years of 50% credits on premiums that might run $4,000 to $6,000 annually per employee adds up fast. A professional services firm with 22 employees earning $75,000 average? The math doesn't work. They'd get a partial or zero credit, and they should probably shop outside SHOP for more plan variety.
+For example, suppose a cleaning company has 12 employees averaging $38,000 a year. It could be a good candidate for the credit during the two-year window. Now suppose a professional services firm has 22 employees averaging $75,000. That wage level is too high for the credit, so the firm should probably shop outside SHOP for more plan variety.
 
 ## How the Enrollment Process Actually Works
 
 | Scenario | Employee Count | Avg Annual Wage | Annual Premium Contribution | Tax Credit (2-Year Window) | Net Cost After Credit |
 | --- | --- | --- | --- | --- | --- |
 | Dental practice (Ohio) | 18 | Under $50,000 | ~$52,000 | ~$19,500 | ~$84,500 |
-| Food truck (Tennessee) | 8 | $34,000 | Higher via SHOP | ~$11,200 | Higher overall |
+| Hypothetical food truck (Tennessee) | 8 | $34,000 | Higher via SHOP | ~$11,200 | Higher overall |
 
 As of July 2026, SHOP operates primarily through HealthCare.gov for most states, though a handful of states run their own SHOP exchanges. California (Covered California for Small Business), New York, and Colorado run independent state exchanges with their own plan inventories and rules.
 
@@ -59,17 +59,15 @@ You create an employer account on HealthCare.gov/SHOP or your state exchange. Yo
 
 One thing worth flagging: the employee enrollment window matters. Employees typically have 30 days to elect coverage after you open enrollment. If they miss it, they wait for the next open enrollment period unless they have a qualifying life event. Set a deadline reminder and follow up. Small employers can lose employees from the plan if enrollment deadlines aren't tracked and followed up on.
 
-**Worked example 1:** A dental practice owner in Ohio with 18 employees, all earning under $50,000 per year, opened a SHOP account in April. She picked a mid-tier silver plan, contributed 60% of premiums, and enrolled 14 of 18 eligible employees. Her annual premium contribution came to roughly $52,000. After claiming the tax credit (she fell in the middle of the credit phase-out range), she recovered about $19,500 over the two-year credit window. That's real money, and she almost didn't bother because her broker told her SHOP "wasn't worth the hassle." It was.
-
 ## The Plan Selection Reality Check
 
 SHOP plan availability varies dramatically by state and county. In a metro area like Chicago or Atlanta, you'll likely find multiple carriers offering tiered metal plans (bronze, silver, gold). In rural counties, you might find one carrier, sometimes zero.
 
 That's not a complaint, just a fact to plan around. If you're in a thin market, SHOP may not have competitive options compared to what a broker can source in the private group market. Before you commit to SHOP purely for the tax credit, price out alternatives. The credit is worth something, but paying 20% more in premiums to qualify for a 30% credit isn't always a net win, depending on your employee wage profile.
 
-It's worth running the numbers both ways before recommending SHOP. The tax credit can be attractive, but clients may end up paying more net through SHOP than through a standard group plan.
+It's worth running the numbers both ways before choosing SHOP. The tax credit can be attractive, but a business may end up paying more net through SHOP than through a standard group plan.
 
-**Worked example 2 (hypothetical):** Say a food truck operator in rural Tennessee has 8 employees and checks SHOP availability. There is one carrier, limited plan selection, and premiums about 15% higher than the same network through a local group broker. Average FTE wages are $34,000, so the business qualifies for a credit. Suppose the two-year credit recovers roughly $11,200, while the higher premiums add about $13,000 in extra cost over the same period. The credit doesn't cover the extra cost, so the owner comes out about $1,800 behind by using SHOP. Buying outside SHOP is the better choice here. Run this same comparison with your own quotes before you decide.
+**Worked example (hypothetical):** Say a food truck operator in rural Tennessee has 8 employees and checks SHOP availability. There is one carrier, limited plan selection, and premiums about 15% higher than the same network through a local group broker. Average FTE wages are $34,000, so the business qualifies for a credit. Suppose the two-year credit recovers roughly $11,200, while the higher premiums add about $13,000 in extra cost over the same period. The credit doesn't cover the extra cost, so the owner comes out about $1,800 behind by using SHOP. Buying outside SHOP is the better choice here. Run this same comparison with your own quotes before you decide.
 
 ## What SHOP Doesn't Cover (And the Workarounds)
 
@@ -79,7 +77,7 @@ SHOP also doesn't solve the small group underwriting problem entirely. If you ha
 
 One often-overlooked resource: [SCORE](https://www.score.org/) offers free mentorship through retired executives, and several of their mentors have direct experience helping small businesses set up benefits packages. If you want a second opinion before committing to a plan structure, it's a free call. No reason not to use it.
 
-**Worked example 3:** A two-location pet grooming business in suburban Phoenix offered SHOP coverage to 11 full-time employees starting two years ago. They used SHOP for two years, claimed the maximum credit both years, then transitioned to a private group plan through a PEO (professional employer organization) once the credit expired, which actually gave them better plan options and consolidated HR administration. Using SHOP as a two-year bridge while building company revenue is a completely legitimate strategy. Think of it that way if you're a young business.
+Using SHOP as a two-year bridge while building company revenue is a completely legitimate strategy. Once the credit expires, compare private group plans, including those offered through a PEO (professional employer organization). Think of it that way if you're a young business.
 
 ## Sources
 

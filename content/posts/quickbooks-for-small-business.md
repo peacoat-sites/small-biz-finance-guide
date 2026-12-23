@@ -120,7 +120,7 @@ Desktop is harder to mess up for anyone going it alone, which is a fair point. B
 
 **Reconciling never.** Monthly bank reconciliation, where you match QuickBooks to your actual bank statement, is not optional. It's how you catch errors, duplicates, and outright fraud. The reconciliation tool in QuickBooks is good. Use it.
 
-**Ignoring the accounts receivable.** Scenario: a consulting firm sends invoices in QuickBooks but records payments by hand as journal entries. Six months in, QuickBooks shows $47,000 in unpaid invoices, all of which are actually paid. The fix took a CPA about four hours to unwind. Always mark invoices as paid through QuickBooks, not around it.
+**Ignoring the accounts receivable.** For example, suppose a consulting firm sends invoices in QuickBooks but records payments by hand as journal entries that are never applied to those invoices. QuickBooks could keep showing the invoices as unpaid even though the money has arrived, and untangling that might take a CPA's help. Always mark invoices as paid through QuickBooks, not around it.
 
 For tax decisions specifically, please consult a CPA. QuickBooks tracks your numbers; it doesn't interpret them, and the line between a deductible expense and a non-deductible one is often not where owners assume it is.
 

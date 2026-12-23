@@ -33,11 +33,11 @@ Here's what you need to know: Wave gives you free double-entry accounting, invoi
 
 The accounting module is the real deal. Double-entry bookkeeping, [customizable chart of accounts](/small-business-accounting-basics/), bank and credit card connections, transaction categorization, profit and loss statements, balance sheets, cash flow statements. These are the things accountants actually care about when you hand over your books at tax time.
 
-Wave connects to most major U.S. and Canadian banks through Plaid. The connection isn't always flawless, and you'll occasionally need to re-authenticate, but it works reliably about 90% of the time. For free software, that's solid.
+Wave connects to most major U.S. and Canadian banks through Plaid. The connection isn't always flawless, and you'll occasionally need to re-authenticate, but it generally works reliably. For free software, that's solid.
 
 Invoicing is also free and surprisingly good. You can build clean, branded invoices, set up recurring billing, and send payment reminders automatically. The templates aren't fancy, but they look professional enough for most small businesses.
 
-Wave Receipts, the iOS and Android app, scans receipt photos and pulls the data into your transactions. It's imperfect, maybe 70-80% accurate, but still beats a shoe box.
+Wave Receipts, the iOS and Android app, scans receipt photos and pulls the data into your transactions. It's imperfect, but still beats a shoe box.
 
 ## Where Wave Makes Its Money (And Where Costs Creep In)
 

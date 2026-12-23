@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You opened your business bank account on a Tuesday, landed your first client by Friday, and by the end of the month you have no idea where the money went. Sound familiar? A survey by Clutch found that 60% of small business owners don't feel knowledgeable about accounting or finance. That's not a character flaw. It's a gap in how entrepreneurship gets taught. Most people learn the product, the pitch, the hustle. Nobody hands you a manual for the books.
+You opened your business bank account on a Tuesday, landed your first client by Friday, and by the end of the month you have no idea where the money went. Sound familiar? Many small business owners don't feel knowledgeable about accounting or finance. That's not a character flaw. It's a gap in how entrepreneurship gets taught. Most people learn the product, the pitch, the hustle. Nobody hands you a manual for the books.
 
 This is that manual.
 
@@ -68,7 +68,7 @@ This accounting choice trips up more small business owners than almost anything 
 
 **Accrual basis accounting** records income when you earn it (invoice goes out, check doesn't matter) and expenses when they're incurred (bill arrives, payment date doesn't matter). More accurate picture of profitability over time. Problem is your profit on paper can look wildly different from your cash on hand.
 
-Real example: you send a $10,000 invoice in December. Under cash basis, that's December revenue only if they pay in December. Under accrual, it's December revenue the moment the invoice exists, even if the check arrives in February. Both methods are legal. The IRS has rules about which businesses must use accrual (generally larger or inventory-heavy companies), so confirm this with a CPA.
+For example, suppose you send a $10,000 invoice in December. Under cash basis, that's December revenue only if they pay in December. Under accrual, it's December revenue the moment the invoice exists, even if the check arrives in February. Both methods are legal. The IRS has rules about which businesses must use accrual (generally larger or inventory-heavy companies), so confirm this with a CPA.
 
 Pick one method. Apply it consistently. Understand what your numbers actually tell you under that method.
 

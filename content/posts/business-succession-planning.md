@@ -46,7 +46,7 @@ Most people hear "succession planning" and picture a family drama. The oldest ki
 
 Here's what catches most owners off guard: succession planning is mostly just valuation work and legal documentation dressed up with a timeline. Know what your business is worth. Decide who gets it or buys it and under what terms. Get the legal structures in place to make that transfer clean and tax-efficient. Then build enough management capacity so the whole thing doesn't collapse the moment you step back.
 
-That framework covers 95% of it. Everything else is just execution.
+That framework covers most of it. Everything else is just execution.
 
 ## Getting Serious About Valuation First
 

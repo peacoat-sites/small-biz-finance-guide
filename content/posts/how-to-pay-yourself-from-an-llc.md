@@ -58,7 +58,7 @@ If your LLC has elected S-corp status, you're in a different situation. And if y
 
 Here's the basic structure: as an S-corp, you pay yourself a W-2 salary first. That salary must be "reasonable" for the work you're doing, the IRS has audited S-corps specifically because owners were setting artificially low salaries to minimize payroll taxes. Don't play games here. Research what someone in your role, your industry, your geography would realistically earn. Then pay yourself that. Whatever profit remains after your salary, operating expenses, and taxes can come out as a shareholder distribution, which is not subject to self-employment tax.
 
-Worked example: A marketing consultant runs a single-member LLC taxed as an S-corp. Net profit this year is around $180,000. She pays herself a $90,000 W-2 salary (reasonable for a senior marketing consultant in her metro area). The remaining $90,000 comes out as a distribution. Self-employment taxes apply to the $90,000 salary only. Compared to paying SE tax on the full $180,000, the savings can be meaningful, though the exact amount depends on her deductions, state, and other factors. Run the actual numbers with a CPA before assuming this is always worth it. The payroll administration has a cost too, typically $50 to $150 per month depending on your provider.
+For example, suppose a marketing consultant runs a single-member LLC taxed as an S-corp with a net profit of around $180,000. Suppose she pays herself a $90,000 W-2 salary, assuming that is reasonable for her role and metro area, and takes the remaining $90,000 as a distribution. Payroll taxes would apply to the $90,000 salary only. Compared with paying SE tax on the full $180,000, the savings could be meaningful, though the exact amount would depend on her deductions, state, and other factors. Run the actual numbers with a CPA before assuming this is always worth it. The payroll administration has a cost too, typically $50 to $150 per month depending on your provider.
 
 Running S-corp payroll requires actual payroll software or a payroll service: Gusto ($46/month plus $6 per person is roughly what you'll pay for a single-employee setup currently), QuickBooks Payroll, or ADP Run. You'll need to file quarterly payroll tax returns (Form 941), handle federal and state withholdings, and issue yourself a W-2 in January. It's doable, but it's not zero work.
 
@@ -83,7 +83,7 @@ This is a common mistake for new self-employed business owners. Paying everythin
 
 The Consumer Financial Protection Bureau's small business resources have helpful frameworks for thinking about cash flow management, which dovetails directly with the "when and how much to draw" question, worth a read if you're in the early stages of building your system.
 
-## A Few Real-World Scenarios
+## A Few Example Scenarios
 
 For example, if a freelance designer with a single-member LLC earns $75,000 in net profit but takes only $55,000 in draws, she still owes taxes on all $75,000, because the $20,000 left in the account does not reduce her tax bill. Working with a CPA to set up quarterly estimated payments based on projected income helps avoid a surprise tax bill in April and any underpayment penalty.
 

@@ -58,7 +58,7 @@ This is where most first-year business owners stumble. If you expect to owe more
 
 The due dates don't always match the IRS schedule. Some states align with federal deadlines; others don't. Missing one doesn't trigger an audit, but it does trigger underpayment penalties, which compound if you ignore them. Check your specific state's Department of Revenue website for exact dates. The [IRS small business tax center](https://www.irs.gov/businesses/small-businesses-self-employed) has federal guidance, but state rules are set separately.
 
-**Example:** A sole proprietor in Colorado expects $80,000 in net business profit for the year. Colorado's flat income tax rate is currently 4.4%. Estimated state tax due: roughly $3,520 for the year, split across four quarterly payments of about $880 each. If that owner makes no estimated payments and pays the full $3,520 in April, Colorado will assess an underpayment penalty on the late portions. The penalty rate is relatively modest, but it's money paid for no reason.
+**Example:** For example, suppose a sole proprietor in Colorado expects $80,000 in net business profit for the year, and Colorado's flat income tax rate is 4.4%. Applying that rate to the full profit, estimated state tax would be roughly $3,520 for the year, or four quarterly payments of about $880 each. If that owner made no estimated payments and paid the full $3,520 in April, Colorado could assess an underpayment penalty on the late portions, which would be money paid for no reason.
 
 ## Multi-State Situations: The Apportionment Problem
 

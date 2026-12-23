@@ -55,12 +55,6 @@ A common pitfall is switching insurers mid-year without verifying that your new 
 
 More people than realize it. The traditional list includes accountants, lawyers, doctors, architects, engineers, and consultants. But the category has expanded significantly. As of June 2026, marketing agencies, software developers, real estate professionals, HR consultants, financial advisors, and even recruiting and staffing firms commonly carry it. If you give advice, produce work product, or manage a process on someone else's behalf, you have E&O exposure.
 
-**A freelance graphic designer, $1,800/year policy** → Client claimed a logo she delivered was too similar to an existing trademark, creating rebranding costs. The client demanded $40,000. The insurer settled for $22,000. Designer paid her deductible of $2,500 and moved on. Without coverage, she'd likely have paid out of pocket or spent more fighting it.
-
-**A 5-person IT consulting firm, $4,200/year policy** → A software implementation went sideways. Client alleged the firm's misconfiguration caused two weeks of billing system downtime, claiming $180,000 in lost revenue. The case settled for $75,000 after eight months of legal proceedings. Defense costs alone were $28,000. Policy covered it.
-
-**A solo financial coach (not a licensed RIA), skipped E&O** → A client followed her investment-adjacent advice and lost money when markets shifted. The coach argued she wasn't a licensed advisor and couldn't be liable. That argument didn't stop the lawsuit, and without coverage, she paid $12,000 in legal fees before the case was dismissed. She bought a policy the next month.
-
 The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) include guidance on professional service liability that's worth a read if you're in any kind of financial services-adjacent business, even if you're not a registered advisor.
 
 ---

@@ -51,11 +51,11 @@ You need cash to cover your personal expenses while the business ramps. Here's t
 - Month 1-2: Zero revenue (you're still pitching). Burn rate: $2,000/month personal expenses
 - Month 3: First client signed. Revenue starts in month 4
 - Month 4-6: Revenue ramps slowly, $3,000, $5,000, $7,000
-- What breaks most people: They hit month 3 out of cash because working capital wasn't in the budget
+- A common problem: Running out of cash around month 3 because working capital wasn't in the budget
 
 **Working capital you actually need:** 6-12 months of personal burn rate = $12,000-$24,000
 
-Most founders estimate consulting launches for $8,500. They do. But they need $20,000-$30,000 total to survive to profitability.
+Many founders budget only for launch costs, such as $8,500 for a consulting firm. The total needed to survive to profitability can be much higher, such as $20,000-$30,000.
 
 ### The Math
 

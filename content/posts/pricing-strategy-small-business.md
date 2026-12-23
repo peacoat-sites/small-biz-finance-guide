@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most small business owners set their prices once, early on, usually in a panic, and then never touch them again. A common pattern: a new owner checks what competitors charge, cuts their rate by 10% to "win business," and treats that number as fixed. Two years later, with costs climbed and 60-hour weeks spent grinding, the business feels like a treadmill. The price was the problem from day one. They just didn't realize it.
+Many small business owners set their prices once, early on, often in a hurry, and then rarely revisit them. For example, suppose a new owner checks what competitors charge, cuts that rate by 10% to "win business," and treats the number as fixed. If costs then climb while the price stays put, the owner can end up working long hours for less and less, and the business starts to feel like a treadmill.
 
 Pricing matters more to your bottom line than marketing or hiring decisions. A 10% rate increase, with nothing else changing, typically does more for your bottom line than a 10% bump in sales volume because you're not adding costs alongside that revenue. Yet it gets treated like an afterthought, or worse, as some fixed law of nature.
 
@@ -81,7 +81,7 @@ This is where pricing gets interesting, because buyers often react to price in w
 
 Buyers don't evaluate price in a vacuum. They evaluate it against a reference point, and that reference is often the first number they see. Economists call this anchoring, and it's one of the most reliable findings in behavioral economics. Show someone an expensive option first, and the mid-tier option suddenly looks reasonable by comparison. This is why pricing pages list the premium tier first.
 
-Odd numbers versus round numbers also shifts perception. $997 reads differently than $1,000, not just because it's cheaper. Research has shown repeatedly that odd-number pricing gets associated with discounts and deals, while round numbers signal confidence and premium positioning. If you want to be seen as premium, $2,000 often communicates that better than $1,997.
+Odd numbers versus round numbers can also shift perception. $997 reads differently than $1,000, not just because it's cheaper. Odd-number pricing is often associated with discounts and deals, while round numbers tend to signal confidence and premium positioning. If you want to be seen as premium, $2,000 may communicate that better than $1,997.
 
 The number of tiers you offer matters too. Barry Schwartz's work on the "paradox of choice" shows that too many options create friction and indecision. Most service businesses do well with two or three tiers. More than four and you start losing people.
 

@@ -43,7 +43,7 @@ A solid startup template has to include:
 - An "ending cash balance" row that jumps out at you
 - A way to run downside scenarios without starting from scratch
 
-That last piece kills 90% of free templates. When your revenue assumption is off by 30% (and early on, it will be), you need to see the damage in under two minutes. Not after reformatting a dozen cells.
+That last piece is where many free templates fall short. When your revenue assumption is off (and early on, it will be), you need to see the damage in a couple of minutes. Not after reformatting a dozen cells.
 
 ## The Structure That Actually Works
 

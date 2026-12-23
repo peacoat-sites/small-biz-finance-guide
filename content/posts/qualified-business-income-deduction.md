@@ -82,7 +82,7 @@ If you're bumping against the income thresholds, there are legitimate strategies
 
 Charitable contributions and other deductions that reduce taxable income also affect the overall cap. This is the kind of planning that ideally happens in October or November, not April 14th.
 
-One real note from practice: if you're an S corp owner, paying yourself a reasonable salary while keeping distributions higher can actually improve your QBI deduction, since the salary itself doesn't count as QBI. This is legitimate but "reasonable compensation" has IRS teeth attached, so don't get creative. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) won't cover S corp compensation strategy, but they're solid for broader financial literacy if you're newer to running a business.
+If you're an S corp owner, paying yourself a reasonable salary while keeping distributions higher can improve your QBI deduction, since the salary itself doesn't count as QBI. This is legitimate but "reasonable compensation" has IRS teeth attached, so don't get creative. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) won't cover S corp compensation strategy, but they're solid for broader financial literacy if you're newer to running a business.
 
 The expiration question is real. If the deduction sunsets at the end of 2025 as currently scheduled, planning around it becomes even more time-sensitive. Consult a CPA on timing strategies before then.
 

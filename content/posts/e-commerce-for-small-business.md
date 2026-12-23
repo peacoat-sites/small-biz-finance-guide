@@ -62,7 +62,7 @@ The payment processor choice also affects conversion. Offering PayPal alongside 
 
 Pricing your shipping wrong is one of the fastest ways to destroy profitability. Free shipping is powerful for conversion, but it isn't free for you. If your average order is $35 and your average shipping cost is $7, that's a 20% margin hit before you've accounted for packaging.
 
-**Example:** Assume you sell 300 orders a month at $40 average order value. Gross revenue is $12,000. If you offer free shipping and your average shipping cost is $6.50, you're absorbing $1,950 in shipping per month. At $22,800 annually, that's a real number. Build it into your product pricing if you're going to offer it, don't just bolt it on and hope.
+**Example:** Assume you sell 300 orders a month at $40 average order value. Gross revenue is $12,000. If you offer free shipping and your average shipping cost is $6.50, you're absorbing $1,950 in shipping per month. At $23,400 annually, that's a real number. Build it into your product pricing if you're going to offer it, don't just bolt it on and hope.
 
 USPS, UPS, and FedEx all offer discounted rates for small businesses. Shopify Shipping, ShipStation, and Pirateship are tools that give you access to commercial rates even at low volume. Pirateship in particular is worth a look for businesses under 500 shipments a month; it passes through USPS Commercial Plus pricing with no monthly fee.
 

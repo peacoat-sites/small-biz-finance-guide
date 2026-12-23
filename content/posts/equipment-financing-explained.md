@@ -71,7 +71,7 @@ For leases, ask specifically:
 - Who pays for maintenance, insurance, and property taxes on the equipment?
 - Is there an early termination clause and what does it cost?
 
-That last one has hurt a lot of people. For example, a printing company that needs to upgrade equipment 18 months into a 60-month lease can face a costly surprise. The early termination penalty was effectively the remaining payments minus a small discount. They were locked in for years.
+That last one deserves close attention. For example, suppose a printing company needs to upgrade equipment 18 months into a 60-month lease. If the early termination penalty is the remaining payments minus a small discount, leaving early could cost almost as much as staying for the full term.
 
 The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) have useful guidance on reading financial contracts carefully. If you're dealing with complex lease terms, spending $300 on an hour with a CPA or business attorney before signing is absolutely worth it.
 
