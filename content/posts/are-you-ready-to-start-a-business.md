@@ -19,3 +19,8 @@ This quick quiz walks through your habits, your savings buffer, who's got your b
 {{< quiz >}}
 
 Readiness isn't something you're born with. It's something you build. Founders who start in the "not ready yet" bucket can close the gaps piece by piece over the next few months. Your score here isn't a verdict. It's a starting point. When you're ready to move forward, our beginner guides are right there.
+
+## Further reading
+
+- [Publication 583, Starting a Business and Keeping Records (IRS)](https://www.irs.gov/publications/p583)
+- [Find a Small Business Development Center (SBA)](https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc)

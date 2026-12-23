@@ -68,6 +68,12 @@ Start with the SE tax number from the calculator. Add your estimated federal inc
 
 More detail on this topic? Check out our guides on small business tax deductions and bookkeeping basics for entrepreneurs.
 
+## Further reading
+
+- [Publication 505, Tax Withholding and Estimated Tax (IRS)](https://www.irs.gov/publications/p505)
+- [About Schedule SE, Self-Employment Tax (IRS)](https://www.irs.gov/forms-pubs/about-schedule-se-form-1040)
+- [Self-Employment Tax: Social Security and Medicare (IRS)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
+
 ## Disclaimer
 
 This tool is for educational purposes only and does not constitute tax or financial advice. Tax laws change frequently and individual situations vary. Consult a licensed CPA or tax professional before making tax planning decisions.

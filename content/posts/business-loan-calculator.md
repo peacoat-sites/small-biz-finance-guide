@@ -62,6 +62,10 @@ If the total interest figure looks high, consider making extra principal payment
 
 For more on qualifying for financing, see our guides on small business loan types and how to build business credit from scratch.
 
+## Further reading
+
+- [Small Business Lending Resources (CFPB)](https://www.consumerfinance.gov/compliance/compliance-resources/small-business-lending-resources/)
+
 ## Disclaimer
 
 This calculator is for informational and educational purposes only. It does not constitute financial advice. Loan terms, fees, and qualification requirements vary by lender. Always review the full loan agreement and consult a qualified financial professional before committing to any financing.

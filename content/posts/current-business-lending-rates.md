@@ -37,3 +37,9 @@ The spread between the Fed Funds Rate and the 10-Year Treasury is also worth a g
 These figures come straight from a public Federal Reserve dataset and refresh on their own, so the page shows the same live benchmark to every reader and links back to the source. Use it to sanity-check any financing offer: if a lender's "great rate" is several points over the benchmark your loan should track, that gap is the real cost, and it is worth asking about before you sign.
 
 The Small Biz Finance Guide Editorial Team is a CPA who writes about small-business financing and cash flow at Small Biz Finance Guide.
+
+## Further reading
+
+- [7(a) Loans (SBA)](https://www.sba.gov/funding-programs/loans/7a-loans)
+- [Fund Your Business (SBA)](https://www.sba.gov/business-guide/plan-your-business/fund-your-business)
+- [Small Business Lending Resources (CFPB)](https://www.consumerfinance.gov/compliance/compliance-resources/small-business-lending-resources/)
