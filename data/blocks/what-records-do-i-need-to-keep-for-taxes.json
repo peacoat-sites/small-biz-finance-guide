@@ -1,0 +1,15 @@
+{
+ "steps": {
+  "title": "Build a tax records filing system",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Make a folder per year",
+   "Capture receipts same day",
+   "Reconcile accounts monthly",
+   "",
+   "Back up twice",
+   ""
+  ],
+  "watch": {}
+ }
+}
