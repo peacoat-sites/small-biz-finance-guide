@@ -2,7 +2,7 @@
 title: "Cyber Liability Insurance: What Small Businesses Need"
 date: 2026-06-09T23:04:54.658166+00:00
 draft: false
-description: "Protect your small business from costly data breaches and cyberattacks with cyber liability insurance. Compare coverage options, costs, and find the best policy"
+description: "Protect your small business from costly data breaches and cyberattacks with cyber liability insurance."
 image: "/img/heroes/3949101.jpg"
 categories: ["Insurance"]
 tags: ["insurance", "risk management"]

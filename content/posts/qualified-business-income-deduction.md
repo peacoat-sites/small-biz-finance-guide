@@ -2,7 +2,7 @@
 title: "Qualified Business Income Deduction: How to Maximize Your QBI"
 date: 2026-06-12T23:06:02.378135+00:00
 draft: false
-description: "Learn how the qualified business income deduction lets eligible self-employed and small business owners deduct up to 20% of QBI to reduce their federal tax bill"
+description: "See how the qualified business income deduction lets eligible self-employed people and small business owners deduct up to 20% of QBI."
 image: "/img/heroes/11069121.jpg"
 categories: ["Taxes"]
 tags: ["tax deductions", "taxes", "self-employment tax"]

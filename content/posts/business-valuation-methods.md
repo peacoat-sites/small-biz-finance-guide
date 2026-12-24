@@ -2,7 +2,7 @@
 title: "Business Valuation Methods Every Small Business Owner Should Know"
 date: 2026-05-19T02:50:33.615517+00:00
 draft: false
-description: "Discover the top business valuation methods used by experts. Learn how to accurately determine your companys worth using proven approaches for smarter financial"
+description: "Discover the top business valuation methods used by experts to accurately determine your company's worth."
 image: "/img/heroes/8292795.jpg"
 categories: ["Strategy"]
 tags: ["business valuation", "business sale"]

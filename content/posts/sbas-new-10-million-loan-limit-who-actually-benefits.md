@@ -2,7 +2,7 @@
 title: "SBA's New $10 Million Loan Limit: Who Actually Benefits"
 date: 2026-06-23T22:54:31.868530+00:00
 draft: false
-description: "Discover how the SBA's new $10 million loan limit impacts small businesses, which industries qualify, and whether this funding increase truly helps entrepreneur"
+description: "Discover how the SBA's new $10 million loan limit affects small businesses and which industries qualify for this funding increase."
 image: "/img/heroes/4386451.jpg"
 categories: ["trending"]
 tags: ["sba loans", "business loans"]

@@ -2,7 +2,7 @@
 title: "Kalshi Pitches Prediction Market Hedges to Small Businesses"
 date: 2026-12-04T10:53:49.280213+00:00
 draft: false
-description: "Kalshi offers prediction market hedging solutions for small businesses to manage risk and uncertainty. Learn how traders can protect operations using contract d"
+description: "Kalshi offers prediction market hedging solutions for small businesses to manage risk and uncertainty."
 image: "/img/heroes/7309456.jpg"
 categories: ["trending"]
 tags: ["risk management", "online business"]

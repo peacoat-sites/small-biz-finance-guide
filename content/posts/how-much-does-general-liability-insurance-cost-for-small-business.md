@@ -2,7 +2,7 @@
 title: "What Small Business Liability Insurance Really Costs"
 date: 2026-06-05T12:21:44.369650+00:00
 draft: false
-description: "Find out how much general liability insurance costs for small businesses. Get average pricing, key cost factors, and tips to help you find the best coverage at "
+description: "Find out how much general liability insurance costs for small businesses."
 image: "/img/heroes/7731329.jpg"
 categories: ["Insurance"]
 tags: ["insurance", "risk management"]

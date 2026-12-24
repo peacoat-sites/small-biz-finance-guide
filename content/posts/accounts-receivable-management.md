@@ -2,7 +2,7 @@
 title: "Accounts Receivable Goal Examples for Small Businesses"
 date: 2026-05-22T22:03:27.478750+00:00
 draft: false
-description: "Discover effective accounts receivable management strategies to improve cash flow, reduce outstanding debts, and streamline your billing process for business su"
+description: "Discover effective accounts receivable strategies to improve cash flow, reduce outstanding debts, and streamline your billing for business success."
 image: "/img/heroes/6328860.jpg"
 categories: ["Cash Flow"]
 tags: ["invoicing", "cash flow"]

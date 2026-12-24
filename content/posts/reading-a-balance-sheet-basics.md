@@ -2,7 +2,7 @@
 title: "Balance Sheet Basics Every Owner Should Know"
 date: 2026-05-23T19:58:16.613740+00:00
 draft: false
-description: "Learn how to read a balance sheet with this beginner-friendly guide covering assets, liabilities, and equity to help you understand any companys financial healt"
+description: "Learn how to read a balance sheet with this beginner-friendly guide covering assets, liabilities, and equity."
 image: "/img/heroes/7111590.jpg"
 categories: ["Accounting"]
 tags: ["financial statements", "bookkeeping"]

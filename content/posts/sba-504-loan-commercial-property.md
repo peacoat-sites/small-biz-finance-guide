@@ -2,7 +2,7 @@
 title: "How SBA 504 Loans Help Small Businesses Buy Property"
 date: 2026-05-24T10:53:15.514614+00:00
 draft: false
-description: "Discover how SBA 504 loans can help you finance commercial property with low down payments, fixed rates, and long terms. Learn eligibility rules and how to appl"
+description: "Discover how SBA 504 loans can help you finance commercial property with low down payments, fixed rates, and long terms."
 image: "/img/heroes/33719770.jpg"
 categories: ["Financing"]
 tags: ["sba loans", "business loans"]

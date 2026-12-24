@@ -2,7 +2,7 @@
 title: "USDA Loans for Rural Startups: Your Complete Guide"
 date: 2026-05-19T13:21:06.746051+00:00
 draft: false
-description: "Explore USDA business loans for rural areas. Learn about eligibility, loan amounts, interest rates, and how to apply for funding to grow your rural business tod"
+description: "Explore USDA business loans for rural areas and learn about eligibility, loan amounts, interest rates, and how to apply for funding."
 image: "/img/heroes/11802281.jpg"
 categories: ["Financing"]
 tags: ["business loans", "startup funding"]

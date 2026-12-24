@@ -2,7 +2,7 @@
 title: "Compare Small Business Loan Rates and Save"
 date: 2026-05-26T12:34:17.847045+00:00
 draft: false
-description: "Compare business loan interest rates from top lenders to find the best deal for your company. Discover rates, terms, and tips to secure affordable financing tod"
+description: "Compare business loan interest rates from top lenders to find the best deal for your company."
 image: "/img/heroes/29457610.jpg"
 categories: ["Financing"]
 tags: ["lending rates", "business loans"]

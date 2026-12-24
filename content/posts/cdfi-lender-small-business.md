@@ -2,7 +2,7 @@
 title: "How CDFI Lenders Help Small Businesses Grow"
 date: 2026-05-25T21:52:10.632914+00:00
 draft: false
-description: "Discover how CDFI lenders support small businesses with affordable loans and flexible financing. Learn eligibility requirements, benefits, and how to apply for "
+description: "Discover how CDFI lenders support small businesses with affordable loans and flexible financing."
 image: "/img/heroes/2475273.jpg"
 categories: ["Financing"]
 tags: ["business loans", "startup funding"]

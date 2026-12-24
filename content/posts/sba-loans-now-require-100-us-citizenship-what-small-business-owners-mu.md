@@ -2,7 +2,7 @@
 title: "SBA Loans Now Require 100% U.S. Citizenship: What Small Business Owners Must Know"
 date: 2026-06-17T23:08:37.551016+00:00
 draft: false
-description: "Learn how new SBA loan citizenship requirements affect your small business. Discover eligibility rules, what documents you need, and how to prepare your applica"
+description: "Learn how new SBA loan citizenship requirements affect your small business."
 image: "/img/heroes/8292879.jpg"
 categories: ["trending"]
 tags: ["sba loans", "compliance"]

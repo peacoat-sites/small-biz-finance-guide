@@ -2,7 +2,7 @@
 title: "Free Accounting Software That Scales With Your Business"
 date: 2026-06-10T23:15:31.528308+00:00
 draft: false
-description: "Discover how Wave accounting free software helps small businesses manage invoices, expenses, and finances effortlessly. Try this powerful, completely free tool "
+description: "Discover how Wave accounting free software helps small businesses manage invoices, expenses, and finances effortlessly."
 image: "/img/heroes/16695382.jpg"
 categories: ["Accounting"]
 tags: ["accounting software", "invoicing", "bookkeeping"]

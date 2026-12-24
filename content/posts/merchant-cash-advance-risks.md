@@ -2,7 +2,7 @@
 title: "The Hidden Costs of Merchant Cash Advances"
 date: 2026-06-13T22:45:55.256911+00:00
 draft: false
-description: "Discover the hidden dangers of merchant cash advances, including high factor rates, daily repayments, and debt cycles that could seriously damage your business "
+description: "Discover the hidden dangers of merchant cash advances, including high factor rates, daily repayments, and debt cycles that could damage your business."
 image: "/img/heroes/31916807.jpg"
 categories: ["Financing"]
 tags: ["business loans", "cash flow", "lending rates"]

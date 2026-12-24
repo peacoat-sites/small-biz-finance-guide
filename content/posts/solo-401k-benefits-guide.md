@@ -2,7 +2,7 @@
 title: "Solo 401k: The Self-Employed Retirement Plan That Cuts Taxes"
 date: 2026-06-07T22:47:34.287188+00:00
 draft: false
-description: "Discover the powerful tax advantages and high contribution limits of a Solo 401k plan, helping self-employed individuals maximize retirement savings and grow we"
+description: "Discover the powerful tax advantages and high contribution limits of a Solo 401k plan for self-employed individuals."
 image: "/img/heroes/7821708.jpg"
 categories: ["Benefits"]
 tags: ["retirement plans", "taxes", "tax deductions"]
