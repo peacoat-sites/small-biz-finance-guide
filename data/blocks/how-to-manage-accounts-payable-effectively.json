@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Process a vendor bill",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Set one intake point",
+   "Log the invoice immediately",
+   "Verify against documents",
+   "Get approval",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "Skip verification and you pay for things you never got.",
+   "4": "One person enters or approves bills, a different person releases payment."
+  }
+ }
+}
