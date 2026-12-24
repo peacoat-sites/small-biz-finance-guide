@@ -47,7 +47,7 @@ Here's the order that works:
 {{< ib "steps" >}}
 1. **One intake point.** Pick a single email address (like bills@yourcompany.com) and tell every vendor to use it. Forward paper bills there or scan them the day they arrive. What goes wrong: owners keep receiving invoices on personal email, and those are the ones that get missed.
 2. **Log it immediately.** Record vendor, invoice number, amount, invoice date, due date, and what it was for. Duplicate invoice numbers are your first catch for double billing.
-3. **Verify.** Compare the invoice to the [purchase order](/purchase-order-financing/), the delivery receipt or work completed, and the agreed price. Three documents agreeing is called a three-way match. For small recurring bills like rent or software, a quick check against the contract or last month's amount is enough.
+3. **Verify.** Compare the invoice to the purchase order, the delivery receipt or work completed, and the agreed price. Three documents agreeing is called a three-way match. For small recurring bills like rent or software, a quick check against the contract or last month's amount is enough.
 4. **Approve.** Someone with authority signs off, in writing or in your system. Set a dollar threshold: below it, a manager approves; above it, the owner does.
 5. **Schedule payment.** Pay by the due date, using the method that costs least and leaves a record. ACH is usually cheapest. Checks are slow and easy to lose. Cards give float but often carry vendor surcharges.
 6. **Record and file.** Mark the bill paid, match it to the bank transaction, and keep the invoice with the payment confirmation.
