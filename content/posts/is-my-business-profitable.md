@@ -1,5 +1,5 @@
 ---
-title: "Is My Business Profitable: Key Metrics to Check"
+title: "Is My Business Profitable? Key Metrics to Check"
 date: 2026-12-25T01:58:03.050010+00:00
 draft: false
 description: "Learn how to determine if your business is actually profitable by analyzing revenue, expenses, and key financial metrics that matter."
