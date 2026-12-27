@@ -1,7 +1,7 @@
 ---
 title: "How to Pay Yourself From an LLC: 5 Methods Explained"
 date: 2026-07-10T22:40:17.279972+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-27T19:30:00Z
 draft: false
 description: "Learn the smartest ways to pay yourself from an LLC, from owner's draws to salaries. Avoid tax mistakes and choose the right method for your business."
 image: "/img/heroes/5717846.jpg"
@@ -75,7 +75,7 @@ The C-corp column is included for completeness, but very few small LLCs elect C-
 
 ## The Tax Side You Can't Ignore
 
-This is the part that surprises people most. When you're a default LLC (not S-corp, not C-corp), you're considered self-employed. That means you owe self-employment tax on your net business income, currently 15.3% on the first $168,600 of net earnings (as of 2026, though the Social Security wage base adjusts annually, so verify the current figure with the IRS or your CPA). Half of that SE tax is deductible on your personal return, which softens the blow a little.
+This is the part that surprises people most. When you're a default LLC (not S-corp, not C-corp), you're considered self-employed. That means you owe self-employment tax on your net business income, currently 15.3%. The 12.4% Social Security part applies to the first [$184,500 of net earnings in 2026](https://www.irs.gov/instructions/i1040sse) and [$192,300 in 2027](https://www.irs.gov/taxtopics/tc751). The 2.9% Medicare part has no cap. Half of that SE tax is deductible on your personal return, which softens the blow a little.
 
 You'll also owe estimated quarterly taxes. If you don't pay them, you'll owe penalties when you file. The due dates are typically April 15, June 15, September 15, and January 15, though those shift when they fall on weekends or holidays. The U.S. Small Business Administration has good plain-language guidance on this if you want a starting point, and the IRS's own Publication 505 covers the withholding and estimated tax mechanics in detail.
 

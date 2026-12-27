@@ -23,7 +23,7 @@ author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-27T19:30:00Z
 ---
 Last April you filed taxes as a sole proprietor, watched that self-employment tax line hit 15.3% stacked on top of income tax, and thought: wait, wouldn't an LLC have been cheaper? Maybe a friend told you to "just form one." Maybe you read something online that made it sound bulletproof. The reality's messier, and getting it wrong costs real money either way.
 
@@ -39,7 +39,7 @@ So when someone says they formed an LLC for tax savings, they might've gotten le
 
 ## The Self-Employment Tax Problem Both Structures Share
 
-This is the line item that stings. Self-employment tax right now is 15.3%: 12.4% for Social Security (capped at around $168,600 of income in 2024) and 2.9% for Medicare with no ceiling. As a sole proprietor or default single-member LLC, you pay it on your entire net profit.
+This is the line item that stings. Self-employment tax right now is 15.3%: 12.4% for Social Security (on the first [$184,500 of net earnings in 2026](https://www.irs.gov/instructions/i1040sse) and [$192,300 in 2027](https://www.irs.gov/taxtopics/tc751)) and 2.9% for Medicare with no ceiling. As a sole proprietor or default single-member LLC, you pay it on your entire net profit.
 
 Say your business clears $80,000. You're looking at roughly $11,300 in self-employment tax before income tax even enters the picture. You do get to deduct half that SE tax on your 1040, which helps a little. Doesn't eliminate it though.
 
