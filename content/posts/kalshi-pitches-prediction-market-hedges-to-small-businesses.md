@@ -57,7 +57,7 @@ Also keep in mind the platform's main business, because most of the trading on K
 
 ## Tax and bookkeeping questions to ask first
 
-Nothing in the research addresses how these contracts are taxed or booked, so don't assume. Whether a premium is a deductible business expense, how a payout is treated, and whether a position counts as a hedge for tax purposes are questions for a tax professional before you trade, not after. Keep clean records either way. A [bookkeeping checklist](/small-business-bookkeeping-checklist/) can help you track these transactions separately from operating cash.
+Don't assume you know how these contracts are taxed or booked. Whether a premium is a deductible business expense, how a payout is treated, and whether a position counts as a hedge for tax purposes are questions for a tax professional before you trade, not after. Keep clean records either way. A [bookkeeping checklist](/small-business-bookkeeping-checklist/) can help you track these transactions separately from operating cash.
 
 ## A sensible way to size this up
 

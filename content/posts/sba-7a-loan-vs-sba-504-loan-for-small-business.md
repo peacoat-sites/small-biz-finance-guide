@@ -56,7 +56,7 @@ The [U.S. Small Business Administration](https://www.sba.gov/) breaks down both 
 | Feature | SBA 7(a) | SBA 504 |
 | --- | --- | --- |
 | Primary Use | Working capital, equipment, business acquisition, debt refinance, real estate, multiple purposes | Owner-occupied commercial real estate and large equipment only |
-| Maximum Loan Amount | $5 million | Not specified in article |
+| Maximum Loan Amount | $5 million | [$5.5 million](https://www.sba.gov/funding-programs/loans/504-loans) |
 | Loan Term | Up to 10 years (most purposes); up to 25 years (real estate) | 10, 20, or 25 years |
 | Rate Type | Variable (default); some fixed options available | Fixed rate (CDC portion) |
 | Funding Structure | Single lender | Three-party: borrower (10% down), bank (50%), CDC (40%) |
