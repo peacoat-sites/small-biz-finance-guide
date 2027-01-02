@@ -105,10 +105,10 @@
 /authors/sarah-johnson /about/ 301
 /best-small-business-grants-for-startups-2026/ /small-business-grants-available/ 301
 /best-small-business-grants-for-startups-2026 /small-business-grants-available/ 301
-/categories/hr/page/2/ / 301
-/categories/hr/page/2 / 301
-/categories/trending/page/3/ / 301
-/categories/trending/page/3 / 301
+/categories/hr/page/2/ /categories/hr/ 301
+/categories/hr/page/2 /categories/hr/ 301
+/categories/trending/page/3/ /categories/trending/ 301
+/categories/trending/page/3 /categories/trending/ 301
 /how-to-form-an-llc/ /llc-cost-by-state/ 301
 /how-to-form-an-llc /llc-cost-by-state/ 301
 /point-of-sale-system-guide/ /small-business-bookkeeping-checklist/ 301
@@ -129,18 +129,18 @@
 /tags/20 / 301
 /tags/2024/ / 301
 /tags/2024 / 301
-/tags/23/ / 301
-/tags/23 / 301
-/tags/7a/ / 301
-/tags/7a / 301
+/tags/23/ /the-small-business-tax-cut-act-wants-to-raise-your-qbi-deduction-to-23/ 301
+/tags/23 /the-small-business-tax-cut-act-wants-to-raise-your-qbi-deduction-to-23/ 301
+/tags/7a/ /sba-7a-loan-explained/ 301
+/tags/7a /sba-7a-loan-explained/ 301
 /tags/business/page/7/ / 301
 /tags/business/page/7 / 301
-/tags/buy-sell/ / 301
-/tags/buy-sell / 301
-/tags/c-corp/ / 301
-/tags/c-corp / 301
-/tags/credit/page/2/ / 301
-/tags/credit/page/2 / 301
+/tags/buy-sell/ /business-succession-planning/ 301
+/tags/buy-sell /business-succession-planning/ 301
+/tags/c-corp/ /categories/business-structure/ 301
+/tags/c-corp /categories/business-structure/ 301
+/tags/credit/page/2/ /categories/credit/ 301
+/tags/credit/page/2 /categories/credit/ 301
 /tags/guide/page/2/ / 301
 /tags/guide/page/2 / 301
 /tags/loan/page/2/ / 301
@@ -149,14 +149,14 @@
 /tags/mid-year / 301
 /tags/no-tax-on-overtime/ / 301
 /tags/no-tax-on-overtime / 301
-/tags/pass-through/ / 301
-/tags/pass-through / 301
+/tags/pass-through/ /qualified-business-income-deduction/ 301
+/tags/pass-through /qualified-business-income-deduction/ 301
 /tags/revenue-based/ / 301
 /tags/revenue-based / 301
 /tags/rise/ / 301
 /tags/rise / 301
-/tags/s-corp/ / 301
-/tags/s-corp / 301
+/tags/s-corp/ /categories/business-structure/ 301
+/tags/s-corp /categories/business-structure/ 301
 /tags/small/page/4/ / 301
 /tags/small/page/4 / 301
 /tags/start/ / 301
@@ -169,10 +169,10 @@
 # 2026-12-13: old URLs still requested (GA4 404 report)
 /tags/agent/ / 301
 /tags/agent / 301
-/tags/corp/ / 301
-/tags/corp / 301
-/tags/proprietor/ / 301
-/tags/proprietor / 301
+/tags/corp/ /categories/business-structure/ 301
+/tags/corp /categories/business-structure/ 301
+/tags/proprietor/ /llc-vs-sole-proprietorship-taxes/ 301
+/tags/proprietor /llc-vs-sole-proprietorship-taxes/ 301
 # 2026-12-14: old URLs still requested (GA4 404 report)
 /tags/xero/ / 301
 /tags/xero / 301
@@ -183,21 +183,21 @@
 /tags/facility/ / 301
 /tags/facility / 301
 # 2026-12-15: old URLs still requested (GA4 404 report)
-/tags/equipment/ / 301
-/tags/equipment / 301
+/tags/equipment/ /equipment-financing-explained/ 301
+/tags/equipment /equipment-financing-explained/ 301
 /tags/software/ / 301
 /tags/software / 301
-/tags/hedges/ / 301
-/tags/hedges / 301
+/tags/hedges/ /kalshi-pitches-prediction-market-hedges-to-small-businesses/ 301
+/tags/hedges /kalshi-pitches-prediction-market-hedges-to-small-businesses/ 301
 /tags/se-tax/ / 301
 /tags/se-tax / 301
 # 2026-12-16: old URLs still requested (GA4 404 report)
 /how-much-does-it-cost-to-start-an-llc/ /llc-cost-by-state/ 301
 /how-much-does-it-cost-to-start-an-llc /llc-cost-by-state/ 301
-/tags/federal-funds-rate/ / 301
-/tags/federal-funds-rate / 301
-/tags/rural/ / 301
-/tags/rural / 301
+/tags/federal-funds-rate/ /current-business-lending-rates/ 301
+/tags/federal-funds-rate /current-business-lending-rates/ 301
+/tags/rural/ /usda-business-loans-rural/ 301
+/tags/rural /usda-business-loans-rural/ 301
 /tags/self-employment/ / 301
 /tags/self-employment / 301
 # auto 2026-12-18: old URLs still requested (GA4 404 report)
@@ -215,12 +215,12 @@
 /how-to-set-up-payroll-for-small-business-first-employee /payroll-tax-obligations-small-business/ 301
 /invoice-financing-explained/ / 301
 /invoice-financing-explained / 301
-/net-30-vendor-accounts/ / 301
-/net-30-vendor-accounts / 301
+/net-30-vendor-accounts/ /business-credit-building-tips/ 301
+/net-30-vendor-accounts /business-credit-building-tips/ 301
 /overtime-rules-small-business/ / 301
 /overtime-rules-small-business / 301
-/pass-through-taxation-explained/ / 301
-/pass-through-taxation-explained / 301
+/pass-through-taxation-explained/ /categories/taxes/ 301
+/pass-through-taxation-explained /categories/taxes/ 301
 # byline consolidation 2026-12-18
 /amanda-pierce/ /editorial-team/ 301
 /amanda-pierce /editorial-team/ 301
@@ -302,14 +302,14 @@
 /key-man-insurance-small-business / 301
 /llc-vs-s-corp-which-is-better/ /llc-vs-scorp-quiz/ 301
 /llc-vs-s-corp-which-is-better /llc-vs-scorp-quiz/ 301
-/sba-loan-requirements-guide/ / 301
-/sba-loan-requirements-guide / 301
+/sba-loan-requirements-guide/ /sba-7a-loan-explained/ 301
+/sba-loan-requirements-guide /sba-7a-loan-explained/ 301
 /schedule-c-explained/ /small-business-bookkeeping-checklist/ 301
 /schedule-c-explained /small-business-bookkeeping-checklist/ 301
 /startup-business-loan-no-revenue/ /can-i-get-a-business-loan-with-bad-credit/ 301
 /startup-business-loan-no-revenue /can-i-get-a-business-loan-with-bad-credit/ 301
-/vehicle-deduction-small-business/ / 301
-/vehicle-deduction-small-business / 301
+/vehicle-deduction-small-business/ /categories/taxes/ 301
+/vehicle-deduction-small-business /categories/taxes/ 301
 /why-small-business-borrowers-should-lock-in-rates-before-july-29/ /can-i-get-a-business-loan-with-bad-credit/ 301
 /why-small-business-borrowers-should-lock-in-rates-before-july-29 /can-i-get-a-business-loan-with-bad-credit/ 301
 # auto 2026-12-20: old URLs still requested (GA4 404 report)
@@ -328,8 +328,8 @@
 /how-to-use-bonus-depreciation-right-now-before-year-end /how-to-stack-bonus-depreciation-and-section-179-under-the-obbba/ 301
 /retirement-plan-for-self-employed/ /solo-401k-benefits-guide/ 301
 /retirement-plan-for-self-employed /solo-401k-benefits-guide/ 301
-/the-fed-signals-no-cuts-in-2026-what-small-business-borrowers-should-d/ / 301
-/the-fed-signals-no-cuts-in-2026-what-small-business-borrowers-should-d / 301
+/the-fed-signals-no-cuts-in-2026-what-small-business-borrowers-should-d/ /current-business-lending-rates/ 301
+/the-fed-signals-no-cuts-in-2026-what-small-business-borrowers-should-d /current-business-lending-rates/ 301
 # old URLs still requested (GA4, 2026-12-21)
 /gusto-payroll-review/ /payroll-tax-obligations-small-business/ 301
 /gusto-payroll-review /payroll-tax-obligations-small-business/ 301
@@ -338,8 +338,8 @@
 /business-credit-card-vs-personal-credit-card-for-llc/ /business-credit-building-tips/ 301
 /business-credit-card-vs-personal-credit-card-for-llc /business-credit-building-tips/ 301
 # auto 2026-12-22: old URLs still requested (GA4 404 report)
-/group-health-insurance-options/ / 301
-/group-health-insurance-options / 301
+/group-health-insurance-options/ /shop-marketplace-small-business/ 301
+/group-health-insurance-options /shop-marketplace-small-business/ 301
 # 2026-12-23: old article addresses still requested
 /data-breach-small-business-costs/ /cyber-liability-insurance-small-business/ 301
 /data-breach-small-business-costs /cyber-liability-insurance-small-business/ 301
@@ -355,3 +355,9 @@
 /invoicing-tips-for-small-business /accounts-receivable-management/ 301
 /peo-for-small-business/ /small-business-employee-benefits/ 301
 /peo-for-small-business /small-business-employee-benefits/ 301
+
+# 2027-01-01 closest live page for removed addresses
+/best-retirement-plan-for-small-business-owner-solo-401k-vs-sep-ira /solo-401k-benefits-guide/ 301
+/best-retirement-plan-for-small-business-owner-solo-401k-vs-sep-ira/ /solo-401k-benefits-guide/ 301
+/payroll-basics-small-business /payroll-tax-obligations-small-business/ 301
+/payroll-basics-small-business/ /payroll-tax-obligations-small-business/ 301

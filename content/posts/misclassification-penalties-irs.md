@@ -23,12 +23,12 @@ faqs:
    a: "The worker's preference is irrelevant for IRS purposes. If the economic reality of the relationship meets the criteria for employment, you're liable for the taxes regardless of what the worker wanted or agreed to."
  - q: "Should I file Form SS-8 to ask the IRS to determine a worker's status?"
    a: "Be careful with this one. Form SS-8 is a formal request for a determination, and once filed, it puts the IRS on notice and starts a process that can't easily be stopped. Talking to a CPA before filing is advisable. In most situations, getting professional advice first and making a defensible classification is a better approach than inviting IRS scrutiny proactively."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 ---
 
 Picture a business owner who has paid six contractors for three years. They are good people who do reliable work, and nothing has ever gone wrong. Then a letter arrives from the IRS saying two of them are actually employees. Suddenly the owner faces back payroll taxes, interest, and penalties that could add up to more than the business earned in profit in a single year. The owner did nothing they believed was wrong, and that is the danger. Good intentions and a clean working relationship do not protect you if the facts point to an employee.
 
-Worker misclassification is one of the most expensive accidental mistakes a small business can make, and the IRS has been actively increasing enforcement pressure on it. This isn't a niche compliance issue. It's a trap that catches well-meaning owners because the rules are legitimately confusing, and the penalties are severe in a way that feels disproportionate until the logic behind them is understood.
+Worker misclassification is one of the most expensive accidental mistakes a small business can make. This isn't a niche compliance issue. It's a trap that catches well-meaning owners because the rules are legitimately confusing, and the penalties are severe in a way that feels disproportionate until the logic behind them is understood.
 
 ## What the IRS Is Looking For
 

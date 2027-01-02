@@ -79,7 +79,7 @@ Work with a commercial insurance broker, not a captive agent tied to one carrier
 
 When you get a quote, ask specifically: what underlying policies does this umbrella sit over? What are the minimum retained limits I have to maintain? Are there any industry-specific exclusions? The exclusions section is where bad surprises live.
 
-If you want to go deeper on commercial insurance structuring before your broker meeting, "Business Insurance Explained" by various independent authors, or a solid overview like *The Small Business Owner's Manual* by Joe Kennedy [(available on Amazon, and the site may earn a commission on purchases made through affiliate links)](https://www.amazon.com) can help you ask better questions.
+If you want to go deeper on commercial insurance structuring before your broker meeting, "Business Insurance Explained" by various independent authors, or a solid overview like *The Small Business Owner's Manual* by Joe Kennedy can help you ask better questions.
 
 ---
 

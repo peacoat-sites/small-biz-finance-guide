@@ -16,14 +16,14 @@ faqs:
  - q: "Is Wave secure enough to trust with my bank login?"
    a: "Wave uses Plaid for bank connections, which is the same third-party service used by apps like Venmo and Robinhood. Your bank credentials aren't stored by Wave directly. It's a reasonable level of security for a small business, though if you're uncomfortable with any third-party bank connection, you can always opt to import transactions manually via CSV instead."
  - q: "How does Wave compare to QuickBooks Simple Start?"
-   a: "QuickBooks Simple Start runs about $35 per month. For that, you get slightly better bank rules automation, more robust customer support, and a cleaner mobile app. If your books are simple, Wave does 90% of what Simple Start does for free. If you're growing past the freelancer/sole proprietor stage or need to share books with a bookkeeper regularly, the QuickBooks ecosystem is worth the money."
+   a: "QuickBooks Simple Start is a paid monthly subscription, and Intuit lists the current price on its website. For that, you get slightly better bank rules automation, more robust customer support, and a cleaner mobile app. If your books are simple, Wave covers most of what Simple Start does for free. If you're growing past the freelancer/sole proprietor stage or need to share books with a bookkeeper regularly, the QuickBooks ecosystem is worth the money."
  - q: "Can my accountant access my Wave books?"
    a: "Yes. You can add an accountant as a 'collaborator' under Settings, and they'll get their own login with access to your books. Most accountants who work with small businesses are familiar with Wave, though some strongly prefer QuickBooks because that's what their own workflows are built around. Worth asking before you commit."
 author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:55:47+00:00
 ---
 Most free accounting software for small business is either deliberately hamstrung or masquerading as "free forever" before the paywall hits. Wave is different.
 
@@ -85,7 +85,7 @@ Also, if you need project tracking, time-based billing with detailed timesheets,
 
 ## Who This Is Actually For
 
-Wave works for freelancers, consultants, sole proprietors, and small LLCs with under $500,000 annual revenue and no employees or maybe one or two. It's also a reasonable starting point for a brand-new business that doesn't know what it needs yet. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) consistently emphasize that clean financial records from day one prevent most of the cash flow and tax problems that kill early-stage businesses, and Wave gets you there without a $30-50 monthly subscription eating into your early margins.
+Wave works for freelancers, consultants, sole proprietors, and small LLCs with under $500,000 annual revenue and no employees or maybe one or two. It's also a reasonable starting point for a brand-new business that doesn't know what it needs yet. The [Consumer Financial Protection Bureau's small business resources](https://www.consumerfinance.gov/) consistently emphasize that clean financial records from day one prevent most of the cash flow and tax problems that kill early-stage businesses, and Wave gets you there without a monthly subscription eating into your early margins.
 
 If you want to go deeper on setting up books from scratch, Mike Piper's [*Accounting Made Simple*](https://www.amazon.com/Accounting-Made-Simple-Mike-Piper/dp/0981454224?tag=contentportfo-20) (that's an affiliate link) costs about $12 and pairs nicely with Wave for owners who want to understand what they're recording and why.
 

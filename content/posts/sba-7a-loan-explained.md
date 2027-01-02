@@ -23,7 +23,7 @@ author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 ---
 You walk into a bank asking about a small business loan. The banker smiles, nods, and eventually mentions something called an "SBA 7(a) loan" as if you should already know what that means. Maybe you nod back. Most people do. Then they go home, search the internet, and find articles full of bureaucratic language that explain the program without ever explaining what it actually means for *your* business, *your* bank account, and the decision in front of you right now. That's the gap this article closes.
 
@@ -50,7 +50,7 @@ What lenders consistently evaluate:
 - **Credit score.** Most want 650 or above. Some preferred SBA lenders want 680+. Below 620 makes this a hard conversation.
 - **Time in business.** Two years is the practical minimum. Less than that, and you're steering toward [SBA microloans](/sba-microloan-program/) or alternative lenders.
 - **Debt Service Coverage Ratio (DSCR).** This is net operating income divided by total debt payments. Lenders want to see at least 1.25, meaning the business generates $1.25 for every $1.00 it owes. Below that, the application stalls.
-- **Collateral.** The SBA doesn't require it for loans under $25,000. Above that, lenders are expected to take available collateral, including business and personal assets. An SBA loan does not mean unsecured.
+- **Collateral.** The SBA [does not require collateral](https://www.sba.gov/partners/lenders/7a-loan-program/types-7a-loans) on 7(a) loans of $50,000 or less. On loans from $50,001 to $500,000, lenders follow the collateral rules they use for similar loans without an SBA guarantee, and a loan should not be declined only because collateral falls short. Plan on pledging business assets, and sometimes personal ones, on larger loans.
 - **Personal guarantee.** Anyone owning 20% or more of the business is typically required to personally guarantee the loan. That is non-negotiable in most cases.
 
 A business can be solid but still face rejection if personal finances are disorganized or revenue isn't properly documented. The business health matters, but so does your full financial picture.
@@ -68,7 +68,7 @@ A business can be solid but still face rejection if personal finances are disorg
 | Minimum Credit Score | 650 (some lenders prefer 680+) |
 | Minimum Time in Business | 2 years (practical standard) |
 | Minimum Debt Service Coverage Ratio | 1.25x |
-| Collateral Required (loans >$25,000) | Yes, business and personal assets |
+| Collateral | [Not required by the SBA](https://www.sba.gov/partners/lenders/7a-loan-program/types-7a-loans) at $50,000 or less; lender rules apply above that |
 | Personal Guarantee (20%+ ownership) | Required in most cases |
 | Typical Approval Timeline | 60-90 days |
 | Program Start Year | 1953 |

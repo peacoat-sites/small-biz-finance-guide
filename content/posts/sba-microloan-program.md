@@ -23,7 +23,7 @@ author: "Small Biz Finance Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Small Biz Finance Guide Editorial Team is the single byline for every article on Small Biz Finance Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 ---
 You've got a business idea, a solid plan, and maybe $8,000 in the bank. The bank says no. The credit card limit won't cover what you need. And every SBA loan guide you find online talks about $250,000 minimums and two years of tax returns like you're already a mid-size operation. If that's where you are right now, the SBA Microloan program is probably the most relevant funding option you haven't looked at closely enough.
 
@@ -55,7 +55,7 @@ What you do need is a business plan or at least a clear explanation of what the 
 | SBA 7(a) Loan | Typically 7-10% annually | Up to $5 million | Established small businesses with proven history |
 | SBA 504 Loan | Typically 5-9% annually | Up to $5 million | Real estate and equipment purchases |
 
-Microloan interest rates run between 8% and 13% annually in most cases, though rates are set by the individual intermediary and can vary. Loan terms max out at six years. The shorter the term and lower the amount, the faster you're back to operating without debt service.
+Microloan interest rates run between 8% and 13% annually in most cases, though rates are set by the individual intermediary and can vary. The [longest term the SBA allows is seven years](https://www.sba.gov/funding-programs/loans/microloans). The shorter the term and lower the amount, the faster you're back to operating without debt service.
 
 Put that against a [merchant cash advance](/merchant-cash-advance-risks/), which can carry an effective annual rate north of 50%, or a business credit card at 20% to 29%. The Microloan isn't cheap money. But it's clean money with a fixed schedule and no surprise fees hiding in the fine print.
 

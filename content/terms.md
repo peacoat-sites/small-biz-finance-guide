@@ -31,7 +31,7 @@ All content on this Site, including articles, images, graphics, and design, is t
 
 ## 4. Affiliate Disclosure
 
-This Site participates in the **Amazon Services LLC Associates Program** and may display ads through **Google AdSense**. We may earn commissions when you click affiliate links and make purchases. This does not affect the price you pay, and affiliate relationships do not influence our editorial content or recommendations.
+This Site may display ads through **Google AdSense**. This site does not currently carry affiliate links. If that changes, we will say so here and next to the links.
 
 ---
 

@@ -85,7 +85,7 @@ Odd numbers versus round numbers can also shift perception. $997 reads different
 
 The number of tiers you offer matters too. Barry Schwartz's work on the "paradox of choice" shows that too many options create friction and indecision. Most service businesses do well with two or three tiers. More than four and you start losing people.
 
-Three books are worth reading if you want to dig into the research. *Pricing Strategy* by Tim Smith and *The Psychology of Price* by Leigh Caldwell are dense but useful. You can find them [on Amazon](https://www.amazon.com) (the site may earn a small commission on purchases through links). For something more practical and immediate, *The Win Without Pitching Manifesto* by Blair Enns is specific to service businesses and reframes how you think about pricing confidence.
+Three books are worth reading if you want to dig into the research. *Pricing Strategy* by Tim Smith and *The Psychology of Price* by Leigh Caldwell are dense but useful. For something more practical and immediate, *The Win Without Pitching Manifesto* by Blair Enns is specific to service businesses and reframes how you think about pricing confidence.
 
 ---
 
